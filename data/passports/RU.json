@@ -3,9 +3,9 @@
   "passport": "RU",
   "source_title": "Visa requirements for Russian citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-  "source_revision": "1384050331",
-  "source_timestamp": "2026-11-06T08:29:33Z",
-  "generated_at": "2026-11-11T14:51:40.862922+00:00",
+  "source_revision": "1388593630",
+  "source_timestamp": "2026-11-28T23:29:52Z",
+  "generated_at": "2026-11-30T15:39:20.803701+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "90 days within any 365-day period.\nAlthough officially no visa is required, at least a Double Entry Schengen visa is required to enter Andorra since it has no own airport facility.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -35,7 +35,7 @@
       "notes": "90 days within any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -51,7 +51,7 @@
       "notes": "e-Visa : Visitors must arrive at Kabul International (KBL).\nCitizens of Russia residing in other countries might be eligible for an e-Visa\nDue to safety concerns, the Russian government advises its citizens not to visit Afghanistan.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -65,7 +65,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -79,7 +79,7 @@
       "notes": "Holders of valid UK, US and Canadian visas and/or residency permits do not require a visa for 3 months.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -93,7 +93,7 @@
       "notes": "Visa-free entry for up to 90 days for valid USA, United Kingdom or Schengen Member State ('C' or 'D' visa) visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -107,7 +107,7 @@
       "notes": "180 days in a year.\nInternal ID valid.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -121,7 +121,7 @@
       "notes": "30 days per trip, but no more than 90 days within any 1 calendar year for tourism purposes only.\nVisitors must have a return/onward ticket and a hotel reservation confirmation.\nAn International Certificate of Vaccination is required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -135,7 +135,7 @@
       "notes": "90 days within any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -149,7 +149,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -163,7 +163,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -177,7 +177,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -191,7 +191,7 @@
       "notes": "Holders of a valid visa issued by a Schengen Member State ('C' or 'D' visa), Ireland or United Kingdom do not require a visa for 90 days for each territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -205,7 +205,7 @@
       "notes": "90 days within one calendar year period.\nEntry denied to those of Armenian descent.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -219,7 +219,7 @@
       "notes": "30 days within any 60-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -233,7 +233,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -247,7 +247,7 @@
       "notes": "Visitors can apply to extend their stay when in the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -261,7 +261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -275,7 +275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -289,7 +289,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -305,7 +305,7 @@
       "notes": "Visas can be issued on arrival for a stay up to 1 month.\nVisa can be extended for an additional two weeks.\ne-Visa issued for 14 days, extendable once.\n/\n 1 month",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -321,7 +321,7 @@
       "notes": "Passengers holding an entry authorisation letter from the authorities may obtain a visa on arrival for a maximum stay of 1 month.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -335,7 +335,7 @@
       "notes": "Must have an international vaccination certificate.\nThree types of electronic visa are offered: the e-Visa valid for 30 days for a single entry (50 EUR), the e-Visa valid for 30 days for several (multiple) entries (75 EUR), and the e-Visa valid for 90 days to make several (multiple) entries (100 EUR).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -349,7 +349,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -363,7 +363,7 @@
       "notes": "Holders of a multiple-entry visa issued by Canada, USA or the United Kingdom valid for at least 45 days beyond the period of intended stay in Bermuda do not require a visa for 3 months.\nVisa-free for a maximum stay of 3 months if transiting through the United Kingdom.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -377,7 +377,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -391,7 +391,7 @@
       "notes": "90 days within any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -405,7 +405,7 @@
       "notes": "Holders of a valid visa issued by a Schengen Member State ('C' or 'D' visa), Ireland or United Kingdom do not require a visa for 90 days for each territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -419,7 +419,7 @@
       "notes": "Holders of a valid visa issued by a Schengen Member State ('C' or 'D' visa), Ireland or United Kingdom do not require a visa for 90 days for each territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -433,7 +433,7 @@
       "notes": "Holders of a valid visa issued by a Schengen Member State ('C' or 'D' visa), Ireland or United Kingdom do not require a visa for 90 days for each territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -447,7 +447,7 @@
       "notes": "Extension of stay possible for additional 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -461,7 +461,7 @@
       "notes": "Extension of stay is possible.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -475,7 +475,7 @@
       "notes": "Visitors are required to book with a registered tour operator in Bhutan.\nThe Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023 to August 31, 2027, the SDF is 100 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -489,7 +489,7 @@
       "notes": "Extension to the visa-free period must be applied for in advance.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -503,7 +503,7 @@
       "notes": "Russian citizens have many of the same rights and entitlements as Belarusian citizens.\nInternal ID valid.\nUnlimited stay",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -517,7 +517,7 @@
       "notes": "90 days within a 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -531,7 +531,7 @@
       "notes": "US permanent resident card (Green card) holders can enter visa-free.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -545,21 +545,23 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "CF",
       "destination_name": "Central African Republic",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "evisa",
+      "alternative_statuses": [
+        "visa_required"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "Multiple entry visa valid for 1 year upon arrival into the Central African Republic is mandatory.\neVisa website exists, however it's operating in a \"Test mode\" and claims that \"electronic visa processing is currently not possible\"",
+      "notes": "Multiple entry visa valid for 1 year upon arrival into the Central African Republic is mandatory.\neVisa portal exists, however it's operating in a \"Test mode\" and claims that \"electronic visa processing is currently not possible\"",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -573,7 +575,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -587,7 +589,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -601,7 +603,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -615,7 +617,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -629,7 +631,7 @@
       "notes": "Extension of stay is possible for additional 90 days for a fee.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -643,7 +645,7 @@
       "notes": "May apply online.\nPre-arranged visa can be picked up on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -657,7 +659,7 @@
       "notes": "From September 15, 2025 to 31 December 2027, Russian national ordinary passport holders can travel to China for business, tourism, family visits, transit and exchange and visit purposes for up to 30 days without a visa under the newly announced visa waiver program.\n240-hour (10-day) visa-free transit to a third country or region (including Hong Kong, Macau or Taiwan) using any mode of transport. Must have a confirmed onward ticket/itinerary, and enter through 1 of 64 approved ports.\n* During which, may freely travel within the 24 provinces permitted for visa-free transit and engage in tourism, business, and visits.\n24-hour visa-free transit to a third country or region (including Hong Kong, Macau, and Taiwan), is available at most international airports, without leaving the airport.\n* Travellers who need to leave the airport may obtain a temporary entry permit from immigration.\n5-day port visa (Visa on Arrival) for Shenzhen if arriving at designated ports of entry from Hong Kong by land or sea, for stays within Shenzhen.\n3-day port visa (Visa on Arrival) if arriving in Zhuhai or Xiamen at designated ports of entry, for stays within the respective city.\n15-day visa-free entry for cruise ship passengers in tour groups, if arriving at any cruise port along China's coastline, including but not limited to Tianjin; Dalian; Shanghai; Lianyungang; Wenzhou; Zhoushan; Xiamen; Qingdao; Guangzhou; Shenzhen; Beihai; Haikou; Sanya. May further travel inland to all regions of coastal provinces (and equivalents) and Beijing.\nMay apply for a port visa (Visa on Arrival) if travelling for an urgent, qualified reason. Prior clearance for port visa is highly recommended or may be denied boarding by airlines.\nVisa not required for 15 days for travelling as part of an accredited tour group (5 ~ 50 people).\nMay visit Suifenhe without a visa for up to 15 days if travelling with at least one companion.\nResidents of Amur Oblast may visit Heihe without a visa for a day.\n30 days visa-free on Hainan Island through travel agencies provided that nationals of Russia arriving on a direct flight from third countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -671,7 +673,7 @@
       "notes": "Extendable up to 180-day stay within 1-year period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -685,7 +687,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -699,7 +701,7 @@
       "notes": "90 days within any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -713,7 +715,7 @@
       "notes": "Must register online at least five days prior to arrival.\nVisitors must pay the Airport Security Fee (TSA) before visiting. The cost is 3,400 CVE (approx. 31 EUR) and can be paid via the online platform (EASE).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -727,7 +729,7 @@
       "notes": "Holders of a valid visa issued by a Schengen Member State ('C' or 'D' visa), Ireland, USA or United Kingdom do not require a visa for 90 days for each territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -741,7 +743,7 @@
       "notes": "90 days within any 180-day period for valid Schengen Member State visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -755,7 +757,7 @@
       "notes": "From 19 September 2022, Russian citizens are banned from entering Czech Republic for tourism, business, sports or culture",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -769,7 +771,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -783,7 +785,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -797,7 +799,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -811,7 +813,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -825,7 +827,7 @@
       "notes": "May extended stay for a fee.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -839,7 +841,7 @@
       "notes": "Persons may be denied entry if entering with a passport containing visas or stamps issued by Israel.\nVisitors on tours organized to some southern regions by an approved travel agency may obtain a visa on arrival for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -853,7 +855,7 @@
       "notes": "Extension of stay is possible.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -867,7 +869,7 @@
       "notes": "From 19 September 2022, Russian citizens are banned from entering Estonia for tourism, business, sports or culture.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -883,7 +885,7 @@
       "notes": "e-Visa issued for 30 days.\nExtension of stay is possible.\nVisa-free for tourists arriving at Sharm El Sheikh, Saint Catherine or Taba airports and remaining in the Sinai resorts for a maximum stay of 15 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -897,7 +899,7 @@
       "notes": "Pre-arranged visa can be picked up on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -911,7 +913,7 @@
       "notes": "From July 12, 2025, Russian citizens will need an airport transit visa to transit through Spanish airports",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -927,7 +929,7 @@
       "notes": "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.\ne-Visa holders must arrive via Addis Ababa Bole International Airport.\ne-Visa is available for 30 or 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -941,7 +943,7 @@
       "notes": "From 30 September 2022, Russian citizens are banned from entering Finland for tourism.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -955,7 +957,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -969,7 +971,7 @@
       "notes": "Visa not required for transit and cruise ship passengers",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -983,7 +985,7 @@
       "notes": "Extension of stay is possible up to 60 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -997,7 +999,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1011,7 +1013,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1025,7 +1027,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1039,7 +1041,7 @@
       "notes": "e-Visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1053,7 +1055,7 @@
       "notes": "24-hours visa-free visit :\n* When in transit to/from Australia, Canada, New Zealand or USA, or\n* If holder of residence permit issued by Australia, Canada, New Zealand or USA, or\n* If holder of certain EEA or Switzerland visas, or\n* If holder of certain Irish visas.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1067,7 +1069,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1081,7 +1083,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1095,7 +1097,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1109,7 +1111,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1123,7 +1125,7 @@
       "notes": "Pre-arranged emergency visa can be picked up on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1137,7 +1139,7 @@
       "notes": "Visa required to come into Gibraltar except:\nPersons holding a Gibraltar Civilian Registration Card;\nPersons holding an EU Residence permit;\nPersons holding a Schengen visa;\nA UK residence permit or UK visa does not entitle the holder to enter Gibraltar.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1151,7 +1153,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1165,7 +1167,7 @@
       "notes": "Listed under \"Countries With Visa Exemption Agreement\" by Gambia Immigration Department.\nHowever, visa exemption agreement signed in 2017 only covers service and diplomatic passports",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1179,7 +1181,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1193,7 +1195,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1207,7 +1209,7 @@
       "notes": "e-Visa holders must arrive via Malabo International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1221,7 +1223,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1235,7 +1237,7 @@
       "notes": "Pre-arrival permit from the Commissioner required (72 hours / 1 month for 110 / 160 pounds sterling).",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1249,7 +1251,7 @@
       "notes": "Extension of stay is possible for 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1263,7 +1265,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1277,7 +1279,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1291,7 +1293,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1305,7 +1307,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1319,7 +1321,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1333,7 +1335,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1347,7 +1349,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1361,7 +1363,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1375,7 +1377,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1389,7 +1391,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1403,7 +1405,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1417,7 +1419,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1431,7 +1433,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1445,7 +1447,7 @@
       "notes": "Due to safety concerns, the Russian government advises its citizens not to visit Iraq.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1461,7 +1463,7 @@
       "notes": "Visa not required for 15 days for travelling as part of an accredited tour group (5 ~ 50 people).\nCitizens of Russia who have already made an application, at least two days before arrival, at the Iranian Ministry of Foreign Affair's e-Visa website and present the submission notification at the airport's visa desk may obtain a visa on arrival.\nAdmission will be refused:\n* to women not wearing Islamic head cover, scarf, long sleeves or stockings.\n* to holders of passports containing an Israeli visa/stamp in the last 12 months.\n14 day visa-free on Kish and Qeshm Islands.\nExtension of stay is possible twice for 30 days for a total of up to 90 days.\n/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1475,7 +1477,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1489,7 +1491,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1503,7 +1505,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1517,7 +1519,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1531,7 +1533,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1545,7 +1547,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.\nCan also be entered on an East Africa tourist visa issued by Rwanda or Uganda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1559,7 +1561,7 @@
       "notes": "90 days within any 180-day period.\nInternal ID valid.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1575,7 +1577,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1589,7 +1591,7 @@
       "notes": "90 days within any 12-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1603,7 +1605,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1617,7 +1619,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1631,7 +1633,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1645,21 +1647,23 @@
       "notes": "A maximum total stay of 90 days within any 180-day period.\nThe validity period of a K-ETA is 3 years from the date of approval.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "KW",
       "destination_name": "Kuwait",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "visa_on_arrival",
+      "alternative_statuses": [
+        "evisa"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "Pre-arranged visa can be picked up on arrival.",
+      "notes": "Visa regime was simplified in November 2026",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1673,7 +1677,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1687,7 +1691,7 @@
       "notes": "90 days within any 180-day period.\nInternal ID valid.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1701,7 +1705,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1715,7 +1719,7 @@
       "notes": "1 month extendable for 2 additional months.\nGranted free of charge at Beirut International Airport or any other port of entry if there is no Israeli visa or seal, holding a telephone number, an address in Lebanon, and a non refundable return or circle trip ticket.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1729,7 +1733,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1743,7 +1747,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1759,7 +1763,7 @@
       "notes": "Electronic Travel Authorization subject to granting/issuing free of charge.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1773,21 +1777,23 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "LS",
       "destination_name": "Lesotho",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "evisa",
+      "alternative_statuses": [
+        "visa_required"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "Obtaining a visa online via email might be possible",
+      "notes": "A possibility of obtaining a visa online via email is reported",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1801,7 +1807,7 @@
       "notes": "From 19 September 2022, Russian citizens are banned from entering Lithuania for tourism, business, sports or culture.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1815,7 +1821,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1829,7 +1835,7 @@
       "notes": "From 19 September 2022, Russian citizens are banned from entering Latvia for tourism, business, sports or culture.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1843,7 +1849,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1857,7 +1863,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1871,7 +1877,7 @@
       "notes": "Open border with France.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1885,7 +1891,7 @@
       "notes": "90 days within any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1899,7 +1905,7 @@
       "notes": "Visa required from November 1, 2026.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1913,7 +1919,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1929,7 +1935,7 @@
       "notes": "For stays of 61 to 90 days, the visa fee is 59 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1943,7 +1949,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1957,21 +1963,23 @@
       "notes": "Visa-free entry for up to 15 days for valid USA, United Kingdom or Schengen Member State (multiple 'C' visa) visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "ML",
       "destination_name": "Mali",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "evisa",
+      "alternative_statuses": [
+        "visa_required"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": null,
+      "notes": "Obtaining visa online is possible",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1985,7 +1993,7 @@
       "notes": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.\ne-Visa is available for both tourism (allowed stay is 28 days) or business (allowed stay is 70 days) purposes.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -1999,7 +2007,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2013,7 +2021,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2027,7 +2035,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2041,7 +2049,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2055,7 +2063,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2069,7 +2077,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2083,7 +2091,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2097,7 +2105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2111,7 +2119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2125,7 +2133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2139,7 +2147,7 @@
       "notes": "Electronic permit gives the right to enter the country only by air.\n180 days for valid Canada, Japan, USA, United Kingdom or a Schengen Member State visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2153,7 +2161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2167,7 +2175,7 @@
       "notes": "Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 48 USD.\nExtension of stay is possible for 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2181,7 +2189,7 @@
       "notes": "90 days within 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2195,7 +2203,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2209,7 +2217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2223,7 +2231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2237,7 +2245,7 @@
       "notes": "Tourist card must be obtained on arrival, subject to a fee.\nExtension of stay is possible for additional 30 days for a fee.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2251,7 +2259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2265,7 +2273,7 @@
       "notes": "From 29 May 2024, Russian citizens are banned from entering Norway for tourism.\nVisa-free access to the Kirkenes area for 15 days for holders of border traffic permit.\nVisa-free access for Schengen Residents including tourism.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2279,7 +2287,7 @@
       "notes": "Permit issued by the local police required for staying for less than 24 hours and permit issued by the Norwegian police for staying for more than 24 hours.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2293,7 +2301,7 @@
       "notes": "Unlimited period under Svalbard Treaty.\nPractically, flights or ferries to Svalbard depart from Norway. Hence double entry Schengen visa would be required to go and come back from Svalbard to mainland Norway.\nNonetheless, Svalbard has port facilities with border control. Visiting on private boat possible, but subject to prior notification.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2309,7 +2317,7 @@
       "notes": "Extension of stay is possible of up to 150 days.\nBusiness travellers can obtain a visa on arrival for a maximum stay of 5 years, subject to a fee and a license issued by the Ministry of Industry.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2323,7 +2331,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2337,7 +2345,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2351,7 +2359,7 @@
       "notes": "May apply online (Online Visitor Visa).\nAlso referred to as eVisa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2365,7 +2373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2379,7 +2387,7 @@
       "notes": "Extension of stay is possible.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2393,7 +2401,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2407,7 +2415,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2421,7 +2429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2435,7 +2443,7 @@
       "notes": "A visa on arrival is available for a maximum stay of 59 days.\nExtension of stay is only possible for those who obtained a visa on arrival, to a maximum of 1 year.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2449,7 +2457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2463,7 +2471,7 @@
       "notes": "From 19 September 2022, Russian citizens are banned from entering Poland for tourism, business, sports or culture.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2477,7 +2485,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2491,7 +2499,7 @@
       "notes": "14 days visa-free and landing fee USD 35 or tax of USD 5 if not going ashore.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2505,7 +2513,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2519,7 +2527,7 @@
       "notes": "Arrival by sea to Gaza Strip not allowed.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2533,7 +2541,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2547,7 +2555,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2561,7 +2569,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2575,7 +2583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2589,7 +2597,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2603,7 +2611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2617,7 +2625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2633,7 +2641,7 @@
       "notes": "A visa on arrival is available for 30 days.\nCan also be entered on an East Africa Tourist Visa issued by Kenya or Uganda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2647,7 +2655,7 @@
       "notes": "Visa-free for 90 days within one calendar year period.\nVisa is required to perform Hajj or Umrah during the Hajj season.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2661,7 +2669,7 @@
       "notes": "Pre-arranged visa can be picked up on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2675,7 +2683,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2689,7 +2697,7 @@
       "notes": "Pre-arranged visa can be picked up on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2703,7 +2711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2719,7 +2727,7 @@
       "notes": "May obtain online e-Service through eligible through authorized travel agencies or through local sponsors (Singapore citizen or permanent residents).\nAllowed visa-free transit for 96 hours.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2733,7 +2741,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2747,7 +2755,7 @@
       "notes": "From May 2015, the Ascension Island Government does not issue entry visas including e-Visa to nationals of Russia.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2761,7 +2769,7 @@
       "notes": "Permission to land required for 15/30 pounds sterling (yacht/ship passenger) for Tristan da Cunha Island or 20 pounds sterling for Gough Island, Inaccessible Island or Nightingale Islands.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2775,7 +2783,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2789,7 +2797,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2805,7 +2813,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2819,7 +2827,7 @@
       "notes": "In late 2021, visa abolishing agreement was signed\nBoth Timatic and Russian Ministry of Foreign Affairs however still state that visa is required\nNonetheless, San Marino carries out no border formalities and maintains an open border with Italy",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2833,7 +2841,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2847,7 +2855,7 @@
       "notes": "Due to safety concerns, the Russian government advises its citizens not to visit Somalia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2861,7 +2869,7 @@
       "notes": "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.\nMultiple entry e-Visa is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2875,7 +2883,7 @@
       "notes": "Obtainable online 30 days single entry for 100 USD, 90 days multiple entry for 200 USD and 180 days multiple entry for 350 USD.\nPrinted visa authorization must be presented at the time of travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2889,7 +2897,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2903,7 +2911,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2917,7 +2925,7 @@
       "notes": "Holders of a valid visa issued by a Schengen Member State ('C' or 'D' visa), Ireland or United Kingdom do not require a visa for 90 days for each territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2931,7 +2939,7 @@
       "notes": "Due to safety concerns, the Russian government advises its citizens not to visit Syria.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2945,7 +2953,7 @@
       "notes": "Extension of stay is possible for additional 30 days in total.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2959,7 +2967,7 @@
       "notes": "Russian passport holders who are lawful residents of the United Kingdom, United States of America or Canada, or who are holders of a valid visa permitting their travel to any of these three countries, may be granted leave to enter the Islands without a Turks and Caicos Islands visa.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2973,7 +2981,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -2987,7 +2995,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3001,7 +3009,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3015,7 +3023,7 @@
       "notes": "Unlimited",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3029,7 +3037,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3043,21 +3051,23 @@
       "notes": "Visa on arrival is only available at the Presidente Nicolau Lobato International Airport or at the Dili Sea Port.\nExtension of stay is possible for up to 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "TM",
       "destination_name": "Turkmenistan",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "evisa",
+      "alternative_statuses": [
+        "visa_required"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\nWhen transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+      "notes": "It's possible to obtain the visa fully online via eVisa portal operating for tour agencies and/or event organisers\nAn eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.\n10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\nWhen transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3071,7 +3081,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3085,7 +3095,7 @@
       "notes": "Extension of stay is possible for additional 5 months.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3099,7 +3109,7 @@
       "notes": "60 days during one trip, no more than 90 days within any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3113,7 +3123,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3127,7 +3137,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3141,7 +3151,7 @@
       "notes": "Temporary regime until July 6, 2027\nEarlier visa-free regime was suspended in 2022",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3157,7 +3167,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3171,7 +3181,7 @@
       "notes": "Due to the Russian invasion of Ukraine, obtaining a visa has become very difficult, with some exceptions.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3185,7 +3195,7 @@
       "notes": "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3199,7 +3209,7 @@
       "notes": "Residents of the Chukotka Autonomous Okrug in Russia who are members of the indigenous population do not need a visa to visit Alaska if they have relatives (blood relatives, members of the same tribe, native people who have similar language and cultural heritage) in Alaska. Entry points are in Gambell and Nome. Individuals must be invited by a relative in Alaska, must notify local authorities at least ten days before traveling to Alaska, and must leave Alaska within 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3213,7 +3223,7 @@
       "notes": "90 days within any 180-day period.\nExtension of stay is possible for additional 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3227,7 +3237,7 @@
       "notes": "Unlimited",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3241,7 +3251,7 @@
       "notes": "Open border with Italy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3255,7 +3265,7 @@
       "notes": "Can be extended stay for a fee.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3269,21 +3279,23 @@
       "notes": "90 days within any 180-day period.\nExtension of stay is possible for additional 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "VG",
       "destination_name": "British Virgin Islands",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "evisa",
+      "alternative_statuses": [
+        "visa_required"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": null,
+      "notes": "Obtaining a visa online via email is possible",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3297,7 +3309,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3311,7 +3323,7 @@
       "notes": "30 day visa-free on Phú Quốc.\nA single entry e-Visa is available for 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3325,7 +3337,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3339,7 +3351,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3353,7 +3365,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3367,7 +3379,7 @@
       "notes": "90 days; internal ID can be used.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3381,7 +3393,7 @@
       "notes": "Visa is not required (in theory) for holders of a valid Laissez-Passer issued by United Nations Organizations, NATO, OSCE, Council of Europe or European Union, holders of valid travel documents issued by EU Member and Schengen States, United States of America, Canada, Australia and Japan based on the 1951 Convention on Refugee Status or the 1954 Convention on the Status of Stateless Persons, as well as holders of valid travel documents for foreigners (max. 15 days stay).",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3395,7 +3407,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3409,7 +3421,7 @@
       "notes": "Freedom of movement. Internal ID can be used.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3423,7 +3435,7 @@
       "notes": "30 days for 30 USD, payable on arrival.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3437,7 +3449,7 @@
       "notes": "Registration required after 24 hours.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3451,21 +3463,23 @@
       "notes": "Undefined visa regime in the Western Sahara controlled territory.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
       "destination": "YE",
       "destination_name": "Yemen",
       "area": null,
-      "status": "visa_required",
-      "alternative_statuses": [],
+      "status": "evisa",
+      "alternative_statuses": [
+        "visa_required"
+      ],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "Due to safety concerns, the Russian government advises its citizens not to visit Yemen.\nSeparately, Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
+      "notes": "It's possible to obtain the visa fully online via eVisa portal operating for tour agencies and/or event organisers\nDue to safety concerns, the Russian government advises its citizens not to visit Yemen.\nSeparately, Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3479,7 +3493,7 @@
       "notes": "Visa-free for 3 months within any 6-month period for each territory for holders a valid multiple-entry Schengen Member State 'C' visa issued by a French consular authority. The validity period of the visa must be between 6 months and 5 years.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3493,7 +3507,7 @@
       "notes": "Extension of stay possible for additional 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3509,7 +3523,7 @@
       "notes": "For those travelling to Zambia for business, the maximum stay is 30 days in any 1-year period.\nTourists are allowed 90 days in any 1-year period.\nAlso eligible for a universal visa allowing access to Zimbabwe.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     },
     {
       "passport": "RU",
@@ -3525,7 +3539,7 @@
       "notes": "For those travelling to Zimbabwe for business, a visa on arrival can also be issued for a maximum stay of 30 days.\nAlso eligible for a universal visa allowing access to Zambia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1384050331"
+      "source_revision": "1388593630"
     }
   ]
 }

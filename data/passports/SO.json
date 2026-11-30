@@ -3,9 +3,9 @@
   "passport": "SO",
   "source_title": "Visa requirements for Somali citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-  "source_revision": "1366722288",
-  "source_timestamp": "2026-07-29T20:02:05Z",
-  "generated_at": "2026-11-11T14:51:58.745898+00:00",
+  "source_revision": "1388046146",
+  "source_timestamp": "2026-11-26T11:58:50Z",
+  "generated_at": "2026-11-30T15:39:38.729570+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -35,7 +35,7 @@
       "notes": "May apply online.\nMay apply also using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -49,7 +49,7 @@
       "notes": "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.\ne-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -77,7 +77,7 @@
       "notes": "Holders of a valid visa issued by the United Kingdom do not require a visa.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -91,7 +91,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -133,7 +133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -147,7 +147,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -161,21 +161,21 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
       "destination": "AU",
       "destination_name": "Australia",
       "area": null,
-      "status": "admission_refused",
+      "status": "special",
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -217,7 +217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -245,7 +245,7 @@
       "notes": "Applicants may apply for visa upon arrival as no Bangladeshi diplomatic missions are available in Somalia. Visa issuance at discretion of Bangladeshi authorities. Valid for 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -259,7 +259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -273,7 +273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -287,7 +287,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -301,7 +301,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -315,7 +315,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -329,7 +329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -343,7 +343,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -357,7 +357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -373,7 +373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -387,7 +387,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -401,7 +401,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -415,7 +415,7 @@
       "notes": "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.\ne-Visa applicant is also subject to pay Sustainable Development Fee",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -429,7 +429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -443,7 +443,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -457,7 +457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -471,7 +471,7 @@
       "notes": "Somali passports are not recognized as valid travel documents to enter Canada, as there is no authority in Somalia that is recognised by the Canadian Government as being competent to issue passports on behalf of Somalia and thus Canadian immigration authorities will not endorse visas in Somali passports. If a valid visa is issued to a Somali national, it may be placed in a single-use travel document if they do not have travel documents from another country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -485,7 +485,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -499,7 +499,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -513,7 +513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -527,7 +527,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -541,7 +541,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -555,7 +555,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -569,7 +569,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -583,7 +583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -597,7 +597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -611,7 +611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -625,7 +625,7 @@
       "notes": "Holders of a valid multiple-entry visa of any member state of the Schengen Area, Canada, or the United States may enter Cost Rica without a visa for maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -639,7 +639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -653,7 +653,7 @@
       "notes": "Visa on arrival at Sal, Boa Vista, São Vicente or Santiago international airports.\nRequirement to register online 5 days before arrival\nAlso pay the airport security fee of CVE 3400 either online or on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -667,7 +667,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -681,7 +681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -695,7 +695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -709,7 +709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -723,7 +723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -737,7 +737,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -751,7 +751,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -765,7 +765,7 @@
       "notes": "Holders of a valid visa or a residence permit of any member state of the Schengen Area, Canada, Cyprus, Ireland, the United Kingdom or the United States may enter the Dominican Republic without a visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -779,7 +779,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -793,7 +793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -807,7 +807,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -821,7 +821,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -835,7 +835,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -849,7 +849,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -865,7 +865,7 @@
       "notes": "e-Visa holders must arrive via Addis Ababa Bole International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -879,7 +879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -893,7 +893,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -907,7 +907,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -921,7 +921,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -935,7 +935,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -949,7 +949,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -963,7 +963,7 @@
       "notes": "Includes overseas departments of Unofficial_flag_of_Guadeloupe_(local).svg Guadeloupe and Martinique Martinique and overseas collectivities of Flag_of_Saint_Barthélemy_(local).svg Saint Barthélemy and Flag_of_France.svg Saint Martin.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -977,7 +977,7 @@
       "notes": "Electronic visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -991,7 +991,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1005,7 +1005,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1019,7 +1019,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1033,7 +1033,7 @@
       "notes": "Visa is not required for up to 90 days if holding a valid visa or residency permit from EEA Member State, Australia, Bermuda, Canada, GCC member state, Japan, Korea (Rep.), New Zealand, Switzerland, USA or United Kingdom",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1047,7 +1047,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1061,7 +1061,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1075,7 +1075,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1089,7 +1089,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1103,7 +1103,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1117,7 +1117,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1131,7 +1131,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1145,7 +1145,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1159,7 +1159,7 @@
       "notes": "Pre-arrival permit from the Commissioner required (72 hours/1 month for 110/160 pounds sterling).",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1173,7 +1173,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1187,7 +1187,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1201,7 +1201,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1215,7 +1215,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1229,7 +1229,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1243,7 +1243,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1257,7 +1257,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1271,7 +1271,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1285,7 +1285,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1299,7 +1299,7 @@
       "notes": "Somali citizens are subject to the ''calling visa'' category, a designation applied to nationals considered to have specific vulnerabilities or risks related to ideology, politics, economy, society, culture, security, or immigration.\nPrior approval from the Directorate General of Immigration in Jakarta is required before applying for a visa.\nIn addition to holding a visa, travelers must obtain a reference letter from the Directorate General of Immigration and present the invitation letter submitted with their visa application before traveling to Indonesia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1313,7 +1313,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1327,7 +1327,7 @@
       "notes": "Confirmation from Israeli Foreign Ministry is required before a visa is issued.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1341,7 +1341,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1355,7 +1355,7 @@
       "notes": "Special permit required.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1369,7 +1369,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1383,7 +1383,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1397,7 +1397,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1411,7 +1411,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1425,7 +1425,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1439,7 +1439,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1453,7 +1453,7 @@
       "notes": "Eligible for an e-Visa if residing in one these countries: : Australia, Brazil, Cambodia, Canada, India, Saudi Arabia, Singapore, South Africa, Taiwan, United Arab Emirates, United Kingdom, United States.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1467,7 +1467,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1481,7 +1481,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1497,7 +1497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1511,7 +1511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1553,7 +1553,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1567,7 +1567,7 @@
       "notes": "Multiple-entry visa may be granted to Palestinians who entered South Korea 4 or more times within the last 2 years, or 10 or more visits in total (one of those 10 visits should be within the last 2 years).\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1581,7 +1581,7 @@
       "notes": "e-Visa can be obtained for holders of a Residence Permit issued by a GCC member state under the following conditions:\nTo be 18 years old and over.\nThe residence permit for a GCC state must be valid for at least another 3 months.\nTo be accompanied by the sponsor of the residence permit if the sponsor is an individual.\nDoes not apply to holders of a GCC Student Visa and Non-Skilled Worker Visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1595,7 +1595,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1609,7 +1609,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1625,7 +1625,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1639,7 +1639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1653,7 +1653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1667,7 +1667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1683,7 +1683,7 @@
       "notes": "Electronic Travel Authorization can also be obtained on arrival.\n30 days extendable to 6 months.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1697,7 +1697,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1711,7 +1711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1725,7 +1725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1739,7 +1739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1753,7 +1753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1767,7 +1767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1781,7 +1781,7 @@
       "notes": "May apply for an e-Visa if holding a valid visa or a residency document issued by one of the following countries: Schengen Area, Australia, Canada, Ireland, New Zealand, United Kingdom, United States, Cyprus, Japan, United Arab Emirates.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1795,7 +1795,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1809,7 +1809,7 @@
       "notes": "Visa not required if holding a valid visa/residence permit that is issued by a European Union member state or one in the Schengen Area, Canada, Ireland, UK, US",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1823,7 +1823,7 @@
       "notes": "Visa not required for holders of a valid Australia, Japan, Canada, New Zealand, Ireland, US, UK or a Schengen Visa.\nHolders of residence permit in the United Arab Emirates may enter, in Montenegro for a duration of 10 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1839,7 +1839,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1853,7 +1853,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1867,7 +1867,7 @@
       "notes": "Visa is not required for stays up to 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1881,7 +1881,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1895,7 +1895,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1909,7 +1909,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1923,7 +1923,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1937,7 +1937,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1951,7 +1951,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1965,7 +1965,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1979,7 +1979,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -1993,7 +1993,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2007,7 +2007,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2021,7 +2021,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2035,7 +2035,7 @@
       "notes": "Visa is not required for Holders of a valid visa of Canada, US, UK or a Schengen State and permanent residence of Canada, Chile, Colombia, Schengen State, Japan, UK, US\nEntry may be refused by immigration officials for individuals who were previously denied a US visa, even if holding a valid Mexican visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2049,7 +2049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2063,7 +2063,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2077,7 +2077,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2091,7 +2091,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2105,7 +2105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2119,7 +2119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2133,7 +2133,7 @@
       "notes": "Visa on arrival if holding valid visa issued by United States, Canada, or Schengen member state",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2147,7 +2147,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2161,7 +2161,7 @@
       "notes": "Includes Bonaire, Sint Eustatius and Saba Saba.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2175,7 +2175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2189,7 +2189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2203,7 +2203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2217,7 +2217,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2231,7 +2231,7 @@
       "notes": "Holders of Somali passports are de facto excluded from New Zealand, as there is no authority in Somalia that is recognised by the New Zealand Government as being competent to issue passports on behalf of Somalia, and New Zealand immigration authorities will therefore not endorse visas in Somali passports. Somali citizens may travel on a New Zealand Certificate of Identity, or the passport of another country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2245,7 +2245,7 @@
       "notes": "Holders of a GCC state resident permit can get a 28 days visa on arrival that costs 5 Omani Riyals.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2259,7 +2259,7 @@
       "notes": "Visa is not required for holders of a multiple-entry visa valid for at least 6 months at the time of entry or permanent residency issued by Australia, Canada, European Union, Japan, Singapore, South Korea, US, UK.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2273,7 +2273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2287,7 +2287,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2301,7 +2301,7 @@
       "notes": "May apply for an e-visa under the type of \"Tourist - Own Itinerary\".",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2315,7 +2315,7 @@
       "notes": "Residents of the United Arab Emirates may obtain an eVisa through the official Philippine eVisa website. A valid Emirati residence visa must be shown upon an eVisa application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2329,7 +2329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2343,7 +2343,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2357,7 +2357,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2371,7 +2371,7 @@
       "notes": "14 days visa free and landing fee 35 USD or tax of 5 USD if not going ashore.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2385,7 +2385,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2399,7 +2399,7 @@
       "notes": "Arrival by sea to Gaza Strip not allowed.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2413,7 +2413,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2427,7 +2427,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2441,7 +2441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2455,7 +2455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2469,7 +2469,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2483,7 +2483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2497,7 +2497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2511,7 +2511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2525,7 +2525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2539,7 +2539,7 @@
       "notes": "Tourist visa on arrival for holders of a valid multiple entry visa from US, UK or Schengen area, under the condition that the multiple entry visa has been used at least once, proving that by showing the entry and exit stamps of the country of issuance.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2553,7 +2553,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2567,7 +2567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2581,7 +2581,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2595,7 +2595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2609,7 +2609,7 @@
       "notes": "Conditions applies or if a regular advanced visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2623,7 +2623,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2637,7 +2637,7 @@
       "notes": "3 months within any year period",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2651,7 +2651,7 @@
       "notes": "Permission to land required for 15/30 pounds sterling (yacht/ship passenger) for Tristan da Cunha Island or 20 pounds sterling for Gough Island, Inaccessible Island or Nightingale Islands.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2665,7 +2665,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2679,7 +2679,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2693,7 +2693,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2707,7 +2707,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2721,7 +2721,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2735,7 +2735,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2749,7 +2749,7 @@
       "notes": "Obtainable online\nPrinted visa authorization must be presented at the time of travel",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2763,7 +2763,7 @@
       "notes": "Visa is obtained online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2777,7 +2777,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2791,7 +2791,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2805,7 +2805,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2819,7 +2819,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2833,7 +2833,7 @@
       "notes": "Holders of a valid visa issued by Canada, United Kingdom or the USA do not required a visa for a maximum stay of 90 days.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2847,7 +2847,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2861,7 +2861,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2875,7 +2875,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2889,7 +2889,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2903,7 +2903,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2917,7 +2917,7 @@
       "notes": "At Presidente Nicolau Lobato International Airport or the Dili Sea Port only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2931,7 +2931,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2945,7 +2945,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2959,7 +2959,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2973,7 +2973,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -2987,7 +2987,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3001,7 +3001,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3015,7 +3015,7 @@
       "notes": "Somali citizens are subject to special visa requirements and may only visit Taiwan under specific conditions, including official invitations, business activities, medical treatment, family visits, or participation in approved events.\nThose visiting Taiwan on business must be interviewed by a Taiwanese consular officer, and their sponsors must submit a letter of guarantee to the Bureau of Consular Affairs in Taiwan.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3029,7 +3029,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3043,7 +3043,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3057,7 +3057,7 @@
       "notes": "May apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3071,7 +3071,7 @@
       "notes": "Effective June 9, 2025, U.S. visas will no longer be issued to citizens of 12 countries, with certain exemptions.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3085,7 +3085,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3099,7 +3099,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3113,7 +3113,7 @@
       "notes": "Open borders but ''de facto'' follows Italian visa policy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3127,7 +3127,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3141,7 +3141,7 @@
       "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3155,7 +3155,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3169,7 +3169,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3183,7 +3183,7 @@
       "notes": "Visa free for 30 days when visiting Phú Quốc",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3197,7 +3197,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3211,7 +3211,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3225,7 +3225,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3239,7 +3239,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3253,7 +3253,7 @@
       "notes": "Do not need a visa a holder of a valid biometric residence permit issued by one of the Schengen member states or a valid multi-entry Schengen Visa, a holder of a valid Laissez-Passer issued by United Nations Organizations, NATO, OSCE, Council of Europe or European Union a holder of a valid travel documents issued by EU Member and Schengen States, United States of America, Canada, Australia and Japan based on the 1951 Convention on Refugee Status or the 1954 Convention on the Status of Stateless Persons, as well as holders of valid travel documents for foreigners (max. 15 days stay)",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3267,7 +3267,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3281,7 +3281,7 @@
       "notes": "Multiple entry visa to Russia and three day prior notification are required to enter South Ossetia.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3295,7 +3295,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3309,7 +3309,7 @@
       "notes": "Registration required after 24h.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3323,7 +3323,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3337,7 +3337,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3351,7 +3351,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3365,7 +3365,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     },
     {
       "passport": "SO",
@@ -3379,7 +3379,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Somali_citizens",
-      "source_revision": "1366722288"
+      "source_revision": "1388046146"
     }
   ]
 }

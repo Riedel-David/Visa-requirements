@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Austrian_citizens",
   "source_revision": "1374271270",
   "source_timestamp": "2026-09-10T23:32:33Z",
-  "generated_at": "2026-11-11T14:49:26.901608+00:00",
+  "generated_at": "2026-11-30T15:37:04.365973+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -1999,8 +1999,8 @@
       "status": "evisa",
       "alternative_statuses": [],
       "allowed_stay_days": 90,
-      "allowed_stay_raw": "90 days\n*The Liberia Visa on Arrival (VoA) allows travelers to obtain a Visa upon arrival in Liberia by plane. Travelers must pre-apply for the visa online.",
-      "notes": "*The Liberia Visa on Arrival (VoA) allows travelers to obtain a Visa upon arrival in Liberia by plane. Travelers must pre-apply for the visa online.",
+      "allowed_stay_raw": "90 days\n*The Liberia Visa on Arrival (VoA) allows travelers to obtain a Visa upon arrival in Liberia by plane. Travelers must pre-apply for the visa online. The platform is availabe for citizens of countries where Liberia does not have an embassy.",
+      "notes": "*The Liberia Visa on Arrival (VoA) allows travelers to obtain a Visa upon arrival in Liberia by plane. Travelers must pre-apply for the visa online. The platform is availabe for citizens of countries where Liberia does not have an embassy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Austrian_citizens",
       "source_revision": "1374271270"
@@ -3404,9 +3404,9 @@
       "area": null,
       "status": "visa_required",
       "alternative_statuses": [],
-      "allowed_stay_days": 10,
-      "allowed_stay_raw": "* 10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\n* When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
-      "notes": ".\n* When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+      "allowed_stay_days": null,
+      "allowed_stay_raw": "* An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.\n* 10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\n* When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+      "notes": "* An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.\n* 10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\n* When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Austrian_citizens",
       "source_revision": "1374271270"

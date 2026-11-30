@@ -3,9 +3,9 @@
   "passport": "PG",
   "source_title": "Visa requirements for Papua New Guinean citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-  "source_revision": "1371197129",
-  "source_timestamp": "2026-08-25T03:54:32Z",
-  "generated_at": "2026-11-11T14:51:31.763725+00:00",
+  "source_revision": "1388402399",
+  "source_timestamp": "2026-11-28T01:31:16Z",
+  "generated_at": "2026-11-30T15:39:11.782185+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "Andorra imposes no visa requirements on its visitors, however entry is only possible through land border crossings with France or Spain, multiple entry Schengen area visa required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -35,7 +35,7 @@
       "notes": "May apply using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -49,7 +49,7 @@
       "notes": "e-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -77,7 +77,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -91,7 +91,7 @@
       "notes": "Visa is not required for Holders of a valid multiple-entry Schengen, UK or US visa has been previously used once or residence permit of Schengen, UK, US or UAE 10 years.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -133,7 +133,7 @@
       "notes": "The AVE (High Speed Travel) is open to Papua New Guinean citizens holding valid, current ordinary passports traveling to Argentina for tourism. To do so, they must hold a valid category B2/J/B1/O/P (P1-P2-P3)/E/H-1B visa issued by the United States of America.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -147,7 +147,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -175,7 +175,7 @@
       "notes": "May apply online (Online Visitor e600 visa).\nTransit visa is not required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -217,7 +217,7 @@
       "notes": "30 days visa free if hold a valid multiple entry visa or resident permit of the European Union, Schengen Area member states, and United States",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -245,7 +245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -259,7 +259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -273,7 +273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -287,7 +287,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -303,7 +303,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -319,7 +319,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -333,7 +333,7 @@
       "notes": "Must have an international vaccination certificate.\nThree types of electronic visa are offered: the e-Visa valid for 30 days for a single entry (50 EUR), the e-Visa valid for 30 days for several (multiple) entries (75 EUR), and the e-Visa valid for 90 days to make several (multiple) entries (100 EUR).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -347,7 +347,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -361,7 +361,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -375,7 +375,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -389,7 +389,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -403,7 +403,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -417,7 +417,7 @@
       "notes": "The Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023 to August 31, 2027, the SDF is 100 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -431,7 +431,7 @@
       "notes": "90 days per calendar year.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -445,7 +445,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -459,7 +459,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -473,7 +473,7 @@
       "notes": "ETA required if arriving by air. On arrival from land or overseas.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -487,7 +487,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -501,7 +501,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -515,7 +515,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -529,7 +529,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -543,7 +543,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -557,7 +557,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -571,7 +571,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -585,7 +585,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -599,7 +599,7 @@
       "notes": "24-hour visa-free transit through any international airports of China, allows domestic travel through different airports.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -613,7 +613,7 @@
       "notes": "90 days - extendable up to 180-days stay within a one-year period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -627,7 +627,7 @@
       "notes": "90 days visa free if hold a valid, multiple-entry visa or residence permit issued by the European Union member states, EFTA member states, Canada, the United Kingdom or the United States",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -641,7 +641,7 @@
       "notes": "Can be extended up to 90 days with a fee.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -655,7 +655,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -669,7 +669,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -683,7 +683,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -697,7 +697,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -711,7 +711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -725,7 +725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -739,7 +739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -753,7 +753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -767,7 +767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -781,7 +781,7 @@
       "notes": "Visitors on tours organized to some southern regions by an approved travel agency may obtain a visa on arrival for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -795,7 +795,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -809,7 +809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -823,7 +823,7 @@
       "notes": "Visa fee is 30 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -837,7 +837,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -851,7 +851,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -865,7 +865,7 @@
       "notes": "e-Visa holders must arrive via Addis Ababa Bole International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -879,7 +879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -893,7 +893,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -907,7 +907,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -921,7 +921,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -935,7 +935,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -949,7 +949,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -963,7 +963,7 @@
       "notes": "Includes overseas departments of Guadeloupe and Martinique and overseas collectivities of Saint Barthélemy and Saint Martin.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -977,7 +977,7 @@
       "notes": "e-Visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -991,7 +991,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1005,7 +1005,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1019,7 +1019,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1033,7 +1033,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1047,7 +1047,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1061,21 +1061,21 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
       "destination": "GI",
       "destination_name": "Gibraltar",
       "area": null,
-      "status": "visa_free",
+      "status": "visa_required",
       "alternative_statuses": [],
-      "allowed_stay_days": 180,
-      "allowed_stay_raw": "6 months",
-      "notes": null,
+      "allowed_stay_days": null,
+      "allowed_stay_raw": null,
+      "notes": "De facto part of the Schengen Area as of July 15, 2026.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1089,7 +1089,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1103,7 +1103,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1117,7 +1117,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1131,7 +1131,7 @@
       "notes": "Must arrive via Malabo International Airport",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1145,7 +1145,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1159,7 +1159,7 @@
       "notes": "Pre-arrival permit from the Commissioner required (72 hours/1 month for 110/160 pounds sterling).",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1173,7 +1173,7 @@
       "notes": "90 days visa free if hold a valid visa issued by Canada, the United States or a Schengen member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1187,7 +1187,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1201,7 +1201,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1215,7 +1215,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1229,7 +1229,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1243,7 +1243,7 @@
       "notes": "90 days visa free if hold a valid visa issued by Canada, the United States or a Schengen member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1257,7 +1257,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1271,7 +1271,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1285,7 +1285,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1299,7 +1299,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1313,7 +1313,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1327,7 +1327,7 @@
       "notes": "90 days within any 6-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1341,7 +1341,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1355,7 +1355,7 @@
       "notes": "Special permit required.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1369,7 +1369,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1383,7 +1383,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1397,7 +1397,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1411,7 +1411,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1425,7 +1425,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1439,7 +1439,7 @@
       "notes": "Visa on arrival if they have a residence permit issued by any country of the European Union, any country of the Gulf Cooperation Council, Australia, Canada, Iceland, Liechtenstein, Norway, Switzerland or have a Permanent Resident Card (Green Card) issued by the US.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1453,7 +1453,7 @@
       "notes": "Eligible for an e-Visa if residing in one these countries : Australia, Brazil, Cambodia, Canada, India, Saudi Arabia, Singapore, South Africa, Taiwan, United Arab Emirates, United Kingdom, United States.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1467,7 +1467,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1481,7 +1481,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1497,7 +1497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1511,7 +1511,7 @@
       "notes": "90 days within any 12-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1553,7 +1553,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1567,7 +1567,7 @@
       "notes": "Multiple-Entry Visa may be granted to who entered South Korea 4 or more times within the last 2 years, or 10 or more visits in total (one of those 10 visits should be within the last 2 years).\nMay apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1581,7 +1581,7 @@
       "notes": "e-Visa can be obtained for holders of a Residence Permit issued by a GCC member state under the following conditions:\nTo be 18 years old and over.\nThe residence permit for a GCC state must be valid for at least another 3 months.\nTo be accompanied by the sponsor of the residence permit if the sponsor is an individual.\nDoes not apply to holders of a GCC Student Visa and Non-Skilled Worker Visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1595,7 +1595,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1609,7 +1609,7 @@
       "notes": "Kazakhstan e-Visa\n* E-Visa can be issued only if there is a valid invitation from the Kazakh side.\n* To apply for an e-Visa, you need an invitation number received from the inviting Kazakh side.\n* The issued electronic visa must be printed out for presentation at the state border crossing and on the territory of the Republic of Kazakhstan.\n* E-Visa gives the right to enter / exit the Republic of Kazakhstan only through the international airports of Astana and Almaty.\n* E-Visas are not issued to foreigners with whom children travel together.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1625,7 +1625,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1639,7 +1639,7 @@
       "notes": "In addition to a visa, an approval should be obtained from the Immigration department of the General Directorate of General Security (La Surete Generale).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1653,7 +1653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1667,7 +1667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1683,7 +1683,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1697,7 +1697,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1711,7 +1711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1725,7 +1725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1739,7 +1739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1753,7 +1753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1767,7 +1767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1781,7 +1781,7 @@
       "notes": "May apply for an e-Visa if holding a valid visa or a residency document issued by one of the following countries: Schengen Area, Australia, Canada, Ireland, New Zealand, United Kingdom, United States a residency document issued by Cyprus, Japan, United Arab Emirates.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1795,7 +1795,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1809,7 +1809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1823,7 +1823,7 @@
       "notes": "30 days visa free if hold a valid issued by the Schengen area, Australia, Japan, Canada, New Zealand, Ireland, the United States or the United Kingdom",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1839,7 +1839,7 @@
       "notes": "For stays of 61 to 90 days, the visa fee is 59 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1853,7 +1853,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1867,7 +1867,7 @@
       "notes": "15 days visa free if Hold a valid Type \"C\" multiple-entry visa for the Schengen Area or a temporary/permanent residence permit of an EU Member State or a country signatory of the Schengen Agreement",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1881,7 +1881,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1895,7 +1895,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1909,7 +1909,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1923,7 +1923,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1937,7 +1937,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1951,7 +1951,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1960,12 +1960,12 @@
       "area": null,
       "status": "visa_free",
       "alternative_statuses": [],
-      "allowed_stay_days": 180,
-      "allowed_stay_raw": "6 months",
+      "allowed_stay_days": null,
+      "allowed_stay_raw": null,
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1979,7 +1979,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -1993,7 +1993,7 @@
       "notes": "180 days per calendar year for tourism visits and a maximum stay of 120 days per calendar year for business visits.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2007,7 +2007,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2021,7 +2021,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2035,7 +2035,7 @@
       "notes": "180 days visa free if hold both a valid visa or permanent residence issued by Canada, Schengen Area, Japan, the United Kingdom or the United States, and only permanent residence issued by Colombia and Chile.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2049,7 +2049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2065,7 +2065,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2079,7 +2079,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2093,7 +2093,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2107,7 +2107,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2121,7 +2121,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2135,7 +2135,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2149,7 +2149,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2163,7 +2163,7 @@
       "notes": "Includes Bonaire, Sint Eustatius and Saba.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2177,7 +2177,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2193,7 +2193,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2207,7 +2207,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2221,7 +2221,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2235,7 +2235,7 @@
       "notes": "International Visitor Conservation and Tourism Levy not required.\nMay transit without visa if transit is through Auckland Airport and for no longer than 24 hours, subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.\nHolders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2249,7 +2249,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2263,7 +2263,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2277,7 +2277,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2291,7 +2291,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2305,7 +2305,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2319,7 +2319,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2333,7 +2333,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2347,7 +2347,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2361,7 +2361,7 @@
       "notes": "14 days visa free and landing fee 35 USD or tax of 5 USD if not going ashore.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2375,7 +2375,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2389,7 +2389,7 @@
       "notes": "Arrival by sea to Gaza Strip not allowed.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2403,7 +2403,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2417,7 +2417,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2431,7 +2431,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2445,7 +2445,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2459,7 +2459,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2473,7 +2473,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2487,7 +2487,7 @@
       "notes": "90 days within any 180-day period. Transfers allowed.\n90 days visa free if hold a valid visa or permanent residence of the Cyprus, Ireland, Schengen Area member states, United Kingdom or the United States",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2501,7 +2501,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2515,7 +2515,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2529,7 +2529,7 @@
       "notes": "Tourist visa on arrival for holders of a valid multiple entry visa from US, UK or Schengen area, under the condition that the multiple entry visa has been used at least once, proving that by showing the entry and exit stamps of the country of issuance.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2543,7 +2543,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2557,7 +2557,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2571,7 +2571,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2585,7 +2585,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2599,7 +2599,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2613,7 +2613,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2627,7 +2627,7 @@
       "notes": "3 months within any year period.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2641,7 +2641,7 @@
       "notes": "Permission to land required for 15/30 pounds sterling (yacht/ship passenger) for Tristan da Cunha Island or 20 pounds sterling for Gough Island, Inaccessible Island or Nightingale Islands.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2655,7 +2655,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2669,7 +2669,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2685,7 +2685,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2699,7 +2699,7 @@
       "notes": "San Marino imposes no visa requirements on its visitors, however entry is only possible through land border crossing with Italy, multiple entry Schengen area visa required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2713,7 +2713,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2727,7 +2727,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2741,7 +2741,7 @@
       "notes": "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.\nMultiple entry e-Visa is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2755,7 +2755,7 @@
       "notes": "Obtainable online.\nPrinted visa authorization must be presented at the time of travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2769,7 +2769,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2783,7 +2783,7 @@
       "notes": "In cases where a visa cannot be issued due to unexpected circumstances or force majeure, visitors may apply for a visa through the Special Entry Permit (PEI).\n90 days visa free if hold a valid visa issued by Canada, the United States or a Schengen member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2797,7 +2797,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2811,7 +2811,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2825,7 +2825,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2839,7 +2839,7 @@
       "notes": "Holders of a valid visa issued by Canada, United Kingdom or the USA do not required a visa for a maximum stay of 90 days.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2853,7 +2853,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2867,7 +2867,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2881,7 +2881,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2895,7 +2895,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2909,7 +2909,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2923,7 +2923,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2937,7 +2937,7 @@
       "notes": "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2951,7 +2951,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2965,7 +2965,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2979,7 +2979,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -2993,7 +2993,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3007,7 +3007,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3021,7 +3021,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3035,7 +3035,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3049,7 +3049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3063,7 +3063,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3077,7 +3077,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3091,7 +3091,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3105,7 +3105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3119,7 +3119,7 @@
       "notes": "Vatican imposes no visa requirements on its visitors, however entry is only possible through land border crossing with Italy, multiple entry Schengen area visa required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3133,7 +3133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3147,7 +3147,7 @@
       "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3161,7 +3161,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3175,7 +3175,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3189,7 +3189,7 @@
       "notes": "30 days visa free when visit Phu Quoc Island.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3203,7 +3203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3217,7 +3217,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3231,7 +3231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3245,7 +3245,7 @@
       "notes": "Tourists from all countries (except Georgia) can visit Abkhazia for a period not exceeding 24 hours as part of an organized tourist group.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3259,7 +3259,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3273,7 +3273,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3287,7 +3287,7 @@
       "notes": "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3301,7 +3301,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3315,7 +3315,7 @@
       "notes": "Registration required after 24h.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3329,7 +3329,7 @@
       "notes": "Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3343,7 +3343,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3357,7 +3357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3371,7 +3371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     },
     {
       "passport": "PG",
@@ -3387,7 +3387,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1371197129"
+      "source_revision": "1388402399"
     }
   ]
 }

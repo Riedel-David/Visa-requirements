@@ -1,36 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "last_checked_at": "2026-11-23T14:47:58Z",
+  "last_checked_at": "2026-11-30T15:36:47Z",
   "last_run_status": "partial",
-  "dataset_version": "data-2026-11-23",
+  "dataset_version": "data-2026-11-30",
   "passports_total": 200,
   "passports_stale": [
     {
-      "passport": "CN",
+      "passport": "CO",
       "reason": "cooling_off",
-      "latest_seen_revision": 1387231926,
-      "data_revision": 1384593921,
+      "latest_seen_revision": 1388846104,
+      "data_revision": 1372507812,
       "consecutive_runs": 1
     },
     {
-      "passport": "IN",
+      "passport": "MK",
       "reason": "cooling_off",
-      "latest_seen_revision": 1387292838,
-      "data_revision": 1383572374,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "PH",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1387289543,
-      "data_revision": 1378380327,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "UA",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1387150628,
-      "data_revision": 1379568084,
+      "latest_seen_revision": 1388704417,
+      "data_revision": 1383975342,
       "consecutive_runs": 1
     }
   ]

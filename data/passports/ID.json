@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "ID",
   "source_title": "Visa requirements for Indonesian citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-  "source_revision": "1378378474",
-  "source_timestamp": "2026-10-04T05:27:25Z",
-  "generated_at": "2026-10-30T12:03:35.982386+00:00",
+  "source_revision": "1384060342",
+  "source_timestamp": "2026-11-06T09:50:33Z",
+  "generated_at": "2026-11-30T15:38:13.343220+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "There are no visa requirements for entry into Andorra, but it can only be accessed by passing through France or Spain. A multiple-entry Schengen visa is required to re-enter either France or Spain when leaving Andorra.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -35,7 +35,7 @@
       "notes": "May apply using 'Smart service'.\nVisa on arrival available for Indonesian ordinary passport holders that hold valid residence permit issued by USA, EU Member States, United Kingdom, Australia, Japan, Singapore, South Korea, Canada, or New Zealand.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -49,7 +49,7 @@
       "notes": "e-Visa : Visitors must arrive at Kabul International (KBL).\nVisitors may apply for an e-Visa in other countries, excluding some countries of residence (include Indonesia).\nAs of November 2020, due to safety concerns, Indonesian government advises its citizens not to visit Afghanistan.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -63,7 +63,7 @@
       "notes": "A visa-exemption agreement was signed on 27 August 2021.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -77,7 +77,7 @@
       "notes": "Nationals of Indonesia holding a valid, multiple-entry Schengen, UK, or US visa; A residence permit from a Schengen member state; or a 10-year residence permit of the UAE are permitted to enter Albania without a visa for 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -93,7 +93,7 @@
       "notes": "Visa on arrival is available for holders of a valid sticker visa or resident card issued by Australia, Canada, GCC countries, Japan, New Zealand, Russia, South Korea, EU or Schengen Area member states, United Kingdom or United States.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -107,7 +107,7 @@
       "notes": "30 days per trip, but no more than 90 days within any 1 calendar year for tourism purposes only.\nVisitors must have a return/onward ticket and a hotel reservation confirmation.\nAn International Certificate of Vaccination is required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -121,7 +121,7 @@
       "notes": "A maximum of 90 days of stay per period. Electronic Travel Authorization (AVE) is available for holders of US B2 visa (with at least 3 months of validity left) at a fee of 50 USD, for a stay of up to 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -135,7 +135,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -149,7 +149,7 @@
       "notes": "An Online Visitor visa can be obtained.\nTransit visa is not required.\nAustralian visitor visa is granted up to 3 years for tourism purpose and up to 5 years for business purpose for nationals of Indonesia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -165,7 +165,7 @@
       "notes": "e-Visa option is also available for Indonesian citizens for maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -179,7 +179,7 @@
       "notes": "Visa requirement is waived for valid multiple-entry Schengen visa or residency permit holders, with a maximum of 15 days of stay.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -193,7 +193,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -207,7 +207,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -221,7 +221,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -235,7 +235,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -249,7 +249,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -265,7 +265,7 @@
       "notes": "e-Visa application required.\nOnly Nationals of Indonesia holding a Schengen, United Arab Emirates, United Kingdom, United States of America or Saudi Arabia visa (except Hajji/Umroh visa) are eligible to obtain visa on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -281,7 +281,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -295,7 +295,7 @@
       "notes": "Must have an international vaccination certificate.\nThree types of electronic visa are offered: the e-Visa valid for 30 days for a single entry (50 EUR), the e-Visa valid for 30 days for several (multiple) entries (75 EUR), and the e-Visa valid for 90 days to make several (multiple) entries (100 EUR).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -309,7 +309,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -323,7 +323,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -337,7 +337,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -351,7 +351,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -365,7 +365,7 @@
       "notes": "The Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023 to August 31, 2027, the SDF is 100 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -379,7 +379,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -395,7 +395,7 @@
       "notes": "Indonesian citizens must arrive and depart via Minsk National Airport and are not on flights to or from Russia since these are regarded as the Union State internal flights with no border controls.\nIndonesian citizens must also have plane tickets with confirmation of a departure date within 30 days and medical insurance in the amount of at least €10,000.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -409,7 +409,7 @@
       "notes": "Visa requirement is waived for valid, multiple-entry Canada, US and Schengen visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -423,7 +423,7 @@
       "notes": "A Transit Without Visa (TWOV) is available if the Indonesian national holds a valid US visa, is traveling on an approved airline, and enters through an approved Canadian airport. However, nationals may not leave the airport during their stopover.\nCanada Visitor Visa issued to nationals of Indonesia is valid up to 10 years or until the passport expiry whichever shorter.\nStarting 26 May 2026, Indonesian visitors who have either held a Canadian visa in the last 10 years or who \"currently hold a valid United States non-immigrant visa\" can now apply for an eTA for up to 6 months instead of a visa when travelling to Canada by air.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -437,7 +437,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -451,7 +451,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -465,7 +465,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -479,7 +479,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -493,7 +493,7 @@
       "notes": "e-Visa holders must enter through Félix-Houphouët-Boigny International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -507,7 +507,7 @@
       "notes": "Nationals of Indonesia are eligible to extend for additional 90 days for a total maximum stay of 150 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -521,7 +521,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -535,7 +535,7 @@
       "notes": "240-hour (10-day) visa-free transit to a third country or region (including Hong Kong, Macau or Taiwan) using any mode of transport. Must have a confirmed onward ticket/itinerary, and enter through 1 of 64 approved ports.\n* During which, may freely travel within the 24 provinces permitted for visa-free transit and engage in tourism, business, and visits.\n24-hour visa-free transit to a third country or region (including Hong Kong, Macau, and Taiwan), is available at most international airports, without leaving the airport.\n* Travellers who need to leave the airport may obtain a temporary entry permit from immigration.\n5-day port visa (Visa on Arrival) for Shenzhen if arriving at designated ports of entry from Hong Kong by land or sea, for stays within Shenzhen.\n3-day port visa (Visa on Arrival) if arriving in Zhuhai or Xiamen at designated ports of entry, for stays within the respective city.\n15-day visa-free entry for cruise ship passengers in tour groups, if arriving at any cruise port along China's coastline, including but not limited to Tianjin; Dalian; Shanghai; Lianyungang; Wenzhou; Zhoushan; Xiamen; Qingdao; Guangzhou; Shenzhen; Beihai; Haikou; Sanya. May further travel inland to all regions of coastal provinces (and equivalents) and Beijing.\nMay apply for a port visa (Visa on Arrival) if travelling for an urgent, qualified reason. Prior clearance for port visa is highly recommended or may be denied boarding by airlines.\nVisa not required when arriving and departing from Haikou Meilan International Airport, Hainan.\nPassengers traveling as tourists can obtain a visa on arrival at Shenzhen Bao'an International Airport, Shenzen, for a maximum stay of 5 days. They must not leave Shenzhen during their stay. This is commonly done by entering Shenzhen from Hong Kong through the Lo Wu border crossing where VoA formalities are done.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -549,7 +549,7 @@
       "notes": "Can be extended to a maximum of 180 days within a 1-year period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -563,7 +563,7 @@
       "notes": "Visa requirement is waived for US and Canada visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -577,7 +577,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -591,7 +591,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -605,7 +605,7 @@
       "notes": "Nationals of Indonesia holding a valid, double or multiple-entry Schengen visa or a residence permit from a Schengen member state are permitted to enter Cyprus without a visa for 90 days within any 180-day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -619,7 +619,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -633,7 +633,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -647,7 +647,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -661,7 +661,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -675,7 +675,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -689,7 +689,7 @@
       "notes": "Visa is not required for nationals of Indonesia holding Canada, Ireland, United States, United Kingdom or Schengen visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -703,7 +703,7 @@
       "notes": "Persons may be denied entry if entering with a passport containing visas or stamps issued by Israel.\nVisitors on tours organized to some southern regions by an approved travel agency may obtain a visa on arrival for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -717,7 +717,7 @@
       "notes": "Extendable stay.\nGalapagos : A maximum of 60 days of stay; Visitors must pre-register to receive a 20 USD Transit Control Card (TCT).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -731,7 +731,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -745,7 +745,7 @@
       "notes": "Passengers with a valid and used visa issued by Australia, Canada, Japan, New Zealand, USA, United Kingdom or a Schengen Member State can obtain a visa on arrival for a maximum stay of 30 days.\nAs of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Egypt.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -759,7 +759,7 @@
       "notes": "A maximum of 30 days of stay from the day of arrival.\nExtendable at the Immigration Office in Asmara.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -773,7 +773,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -789,7 +789,7 @@
       "notes": "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.\ne-Visa holders must arrive via Addis Ababa Bole International Airport.\ne-Visa is available for 30 or 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -803,7 +803,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -817,7 +817,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -831,7 +831,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -845,7 +845,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -859,7 +859,7 @@
       "notes": "e-Visa holders must arrive through Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -873,7 +873,7 @@
       "notes": "24-hour visa-free transit:\n* when in transit to/from Australia, Canada, New Zealand or USA,\n* or if holder of residence permit issued by Australia, Canada, New Zealand or USA,\n* or if holder of certain EEA or Switzerland visas,\n* or if holder of certain Irish visas.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -887,7 +887,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -901,7 +901,7 @@
       "notes": "An e-Visa will be valid for 120 days with the right to stay in Georgia up to 30 days during the validity period.\nVisa may be substituted with a valid visa or residence permit issued by USA, UK, Japan, Canada, Australia, New Zealand, Israel, South Korea, Schengen, and GCC countries, whose holders may be granted visa-free entry for 90 days in any 180 days. The visa and other documentation must be presented at the border.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -915,7 +915,7 @@
       "notes": "Visa on arrival or an emergency entry visa may be obtained.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -929,7 +929,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -943,7 +943,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -957,7 +957,7 @@
       "notes": "Required if travelling from a country with risk of yellow fever.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -971,7 +971,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -985,7 +985,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -999,7 +999,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1013,7 +1013,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1027,7 +1027,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1041,7 +1041,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1055,7 +1055,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1069,7 +1069,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1083,7 +1083,7 @@
       "notes": "Visa is issued free of charge for nationals of Indonesia.\nNationals of Indonesia with a valid UK standard visitor visa, if they have first entered the United Kingdom and been granted a stay of 180 days in the United Kingdom, are visa exempt for a maximum stay of 90 days in Ireland (Rep.) or until the end of the period of stay granted in the United Kingdom, whichever is shorter. Not applicable to short-stay visas issued for the purpose of transit, marriage or to enter into a civil partnership, and to long-term student visas.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1097,7 +1097,7 @@
       "notes": "Confirmation from Israeli Foreign Ministry is required before a visa is issued.\nAs of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Israel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1111,7 +1111,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.\ne-Visa is issued free of charge with validity up to 5 years for nationals of Indonesia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1125,7 +1125,7 @@
       "notes": "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Iraq.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1139,7 +1139,7 @@
       "notes": "Maximum stay of 15 days within any 180-day period as a tourist.\nAs of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Iran.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1153,7 +1153,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1167,7 +1167,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1181,7 +1181,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1197,7 +1197,7 @@
       "notes": "Visa can be obtained upon arrival, at a fee of 40 JOD.\nThe visa is obtainable at most international ports of entry and land border crossings, except Allenby Bridge.\nAs of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Jordan.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1211,7 +1211,7 @@
       "notes": "Visa exemption is valid only if registered either through Japanese consulates or through the JAVES online portal.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1225,7 +1225,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1241,7 +1241,7 @@
       "notes": "Visa on arrival or e-Visa is for every types of passport.\nVisa on arrival is available at Manas International Airport.\ne-Visa holders must arrive via Manas International Airport or Osh Airport or through land crossings with China (at Irkeshtam or Torugart), Kazakhstan (at Ak-jol, Ak-Tilek, Chaldybar, or Chon-Kapka), Tajikistan (at Bor-Dobo, Kulundu, or Kyzyl-Bel), or Uzbekistan (at Dostuk).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1255,7 +1255,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1269,7 +1269,7 @@
       "notes": "90 days within any 12-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1283,7 +1283,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1297,7 +1297,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1311,7 +1311,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1325,7 +1325,7 @@
       "notes": "Visa not required for a maximum stay of 30 days if the traveler:\n* Holds a visa issued by Australia, Canada, USA or New Zealand, and only if they transit from or to those countries via South Korea.\n* Arrives and departs from Jeju International Airport, Jeju Island, for tourism purposes.\nGroup tourists can only travel to the Gangwon-do region and the metropolitan area of South Korea, and the maximum stay is 15 days.\nStarting 28 May 2026 until December 2026, group travelers of 3 persons or more can enter South Korea without visa for maximum stay of 15 days if:\n* Travelers' names previously registered by travel agents authorized by the South Korean government, reviewed and accepted by South Korean Ministry of Justice, and\n* The travelers enter and depart South Korea through the same flight or ship booking.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1339,7 +1339,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1353,7 +1353,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1367,7 +1367,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1381,7 +1381,7 @@
       "notes": "In addition to a visa, an approval should be obtained from the immigration department of the General Directorate of General Security.\nAs of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Lebanon.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1395,7 +1395,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1409,7 +1409,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1425,7 +1425,7 @@
       "notes": "ETA is issued free of charge for nationals of Indonesia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1439,7 +1439,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1453,7 +1453,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1467,7 +1467,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1481,7 +1481,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1495,7 +1495,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1509,7 +1509,7 @@
       "notes": "As of March 2015, due to safety concerns, Indonesian government advises its citizens not to visit Libya.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1523,7 +1523,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1537,7 +1537,7 @@
       "notes": "There are no visa requirements for entry into Monaco, but it can only be accessed by passing through France or Mediterranean sea. A multiple-entry Schengen visa is required to re-enter either France when leaving Monaco.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1551,7 +1551,7 @@
       "notes": "A letter of invitation is required.\nCitizens holding a residence permit or a valid visa issued by one of the member states of the European Union or one of the parties to the Schengen Agreement can apply for an e-Visa without an invitation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1565,7 +1565,7 @@
       "notes": "Holders of travel documents containing a valid Schengen visa, a valid visa of the United States of America, United Kingdom, Ireland, as well as residence permits from those countries, may enter and stay in, or transit through, the territory of Montenegro for up to 30 days, but no longer than the expiration of their visa if the validity period is shorter than 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1581,7 +1581,7 @@
       "notes": "For stays of 61 to 90 days, the visa fee is 59 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1595,7 +1595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1609,7 +1609,7 @@
       "notes": "Visa is not needed for holders of a multiple-entry Schengen visa (type C) valid for at least 5 (five) days beyond the intended stay in the Republic of North Macedonia, or for holders of permanent residence in an EU Member State or a country signatory to the Schengen Agreement. Eligible individuals may stay no longer than 15 (fifteen) days upon every entry into the territory of the Republic of North Macedonia as long as the total length of stay does not exceed 90 days in any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1623,7 +1623,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1637,7 +1637,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1651,7 +1651,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1665,7 +1665,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1679,7 +1679,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1693,7 +1693,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1707,7 +1707,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1723,7 +1723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1737,7 +1737,7 @@
       "notes": "Visa requirement is waived for valid US, Canada, Japan, UK or Schengen visa holders.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1751,7 +1751,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1765,7 +1765,7 @@
       "notes": "Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 48 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1779,7 +1779,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1793,7 +1793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1807,7 +1807,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1821,7 +1821,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1835,7 +1835,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1849,7 +1849,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1865,7 +1865,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1879,7 +1879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1893,7 +1893,7 @@
       "notes": "May transit without visa if transit is through Auckland Airport and for no longer than 24 hours, subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.\nHolders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1909,7 +1909,7 @@
       "notes": "/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1923,7 +1923,7 @@
       "notes": "Visa requirement is waived for multiple-entry, 1 year valid USA, Australia, Canada or UK visa holders. Schengen visa holders are also included in this category.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1937,7 +1937,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1953,7 +1953,7 @@
       "notes": "Available at Gurney Airport, Mount Hagen Airport, Port Moresby Airport and Tokua Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1967,7 +1967,7 @@
       "notes": "A single or multiple entry eVisa for stays of up to 59 days is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1981,7 +1981,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -1995,7 +1995,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2009,7 +2009,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2023,7 +2023,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2037,7 +2037,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2051,7 +2051,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2065,7 +2065,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2079,7 +2079,7 @@
       "notes": "30 days within period of 1 year.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2093,7 +2093,7 @@
       "notes": "72-hour visa-free visit to St. Petersburg, if travelling using St. Peter Line.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2107,7 +2107,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2121,7 +2121,7 @@
       "notes": "Passengers and first-degree family members of passengers with a tourist or business visa issued by USA, United Kingdom, or a Schengen Member State traveling as tourists can obtain a visa on arrival for a maximum stay of 90 days. The visa must have been used at least once and should have an entry stamp of the issuing country. Passengers are allowed a total stay of 90 days within a period of 12 months.\nTravellers holding Umroh Visa can now travel outside Medina and Mekkah for tourism purposes.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2135,7 +2135,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2149,7 +2149,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2163,7 +2163,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2177,7 +2177,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2191,7 +2191,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2205,7 +2205,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2219,7 +2219,7 @@
       "notes": "90 days within any 180-day period in the Schengen Area.\nSchengen Visa is now valid up to 5 years for nationals of Indonesia on second application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2235,7 +2235,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2249,7 +2249,7 @@
       "notes": "Only accessible via Italy, therefore a Schengen visa is required,",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2263,7 +2263,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2277,7 +2277,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2291,7 +2291,7 @@
       "notes": "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.\nMultiple entry e-Visa is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2305,7 +2305,7 @@
       "notes": "Obtainable online 30 days single entry for 100 USD, 90 days multiple entry for 200 USD and 180 days multiple entry for 350 USD.\nPrinted visa authorization must be presented at the time of travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2319,7 +2319,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2333,7 +2333,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2347,7 +2347,7 @@
       "notes": "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Syria.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2361,7 +2361,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2375,7 +2375,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2389,7 +2389,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2403,7 +2403,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2419,7 +2419,7 @@
       "notes": "60 days with e-Visa.\nVisitors to the GBAO (Gorno-Badakhshan Autonomous Oblast) must obtain special permission. This can be applied for through the e-Visa website.\n/ 60 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2433,7 +2433,7 @@
       "notes": "Extendable once.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2444,10 +2444,10 @@
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\nWhen transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
+      "notes": "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.\n10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.\nWhen transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2461,7 +2461,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2475,7 +2475,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2489,7 +2489,7 @@
       "notes": "30 days per entry. A maximum of 90 days of stay within a 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2503,7 +2503,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2517,7 +2517,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2533,7 +2533,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2547,7 +2547,7 @@
       "notes": "Agreement on mutual visa abolishment (30 days) was approved on 18 November 2020. Visa exemption (30 days) agreement was signed in Kyiv, Ukraine on 29 June 2022.\nThis have not yet to be ratified.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2561,7 +2561,7 @@
       "notes": "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2575,7 +2575,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2589,7 +2589,7 @@
       "notes": "No visa applications are considered further notice, this is yet to be confirmed whether it applies to every nationals that need a visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2603,7 +2603,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2617,7 +2617,7 @@
       "notes": "Only accessible via Italy, therefore a Schengen visa is required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2631,7 +2631,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2645,7 +2645,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2659,7 +2659,7 @@
       "notes": "90 days e-Visa also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2673,7 +2673,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2687,7 +2687,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2701,7 +2701,7 @@
       "notes": "Separately, Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).\nAs of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Yemen.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2715,7 +2715,7 @@
       "notes": "Indonesian passport holders may apply for instant South African electronic travel authorisation (ETA), provided the entry is via O.R. Tambo International Airport, Cape Town International Airport or Lanseria International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2729,7 +2729,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     },
     {
       "passport": "ID",
@@ -2745,7 +2745,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1378378474"
+      "source_revision": "1384060342"
     }
   ]
 }
