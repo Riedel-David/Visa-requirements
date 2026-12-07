@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "DK",
   "source_title": "Visa requirements for Danish citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-  "source_revision": "1378488454",
-  "source_timestamp": "2026-10-04T19:09:09Z",
-  "generated_at": "2026-10-30T12:02:59.761023+00:00",
+  "source_revision": "1389063196",
+  "source_timestamp": "2026-12-01T16:27:53Z",
+  "generated_at": "2026-12-07T15:34:35.332393+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -35,7 +35,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -49,7 +49,7 @@
       "notes": "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.\ne-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -77,7 +77,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -91,7 +91,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -105,7 +105,7 @@
       "notes": "Maximum 3 entries per calendar year\n30 days per trip, but no more than 90 days within any 1 calendar year for tourism purposes only.\nVisitors must have a return/onward ticket and a hotel reservation confirmation.\nAn International Certificate of Vaccination is required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -133,7 +133,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -147,7 +147,7 @@
       "notes": "90 days on each visit in 12-month period if granted.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -175,7 +175,7 @@
       "notes": "90 days within any 6-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -217,7 +217,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -245,7 +245,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -261,7 +261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -277,7 +277,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -291,7 +291,7 @@
       "notes": "Must have an international vaccination certificate.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -305,7 +305,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -319,7 +319,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -333,7 +333,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -347,7 +347,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -361,7 +361,7 @@
       "notes": "Must pay 100 USD per person per day for Sustainable Development Fee",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -375,7 +375,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -389,7 +389,7 @@
       "notes": "Visa-free until 31 December 2024.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -403,7 +403,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -419,7 +419,7 @@
       "notes": "eTA required if arriving by air.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -433,7 +433,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -447,7 +447,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -461,7 +461,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -475,7 +475,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -489,7 +489,7 @@
       "notes": "e-Visa can be picked up at the Port Bouet Airport in Abidjan. The eVisa is valid for 90 days and is issued within 48 hours.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -503,7 +503,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -517,7 +517,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -528,10 +528,10 @@
       "alternative_statuses": [],
       "allowed_stay_days": 30,
       "allowed_stay_raw": "30 days",
-      "notes": "Temporarily visa-free from 8 November 2024 to 31 December 2026.\n240-hour (10-day) visa-free transit to a third country or region (including Hong Kong, Macau or Taiwan) using any mode of transport. Must have a confirmed onward ticket/itinerary, and enter through 1 of 64 approved ports.\n* During which, may freely travel within the 24 provinces permitted for visa-free transit and engage in tourism, business, and visits.\n24-hour visa-free transit to a third country or region (including Hong Kong, Macau, and Taiwan), is available at most international airports, without leaving the airport.\n* Travellers who need to leave the airport may obtain a temporary entry permit from immigration.\n5-day port visa (Visa on Arrival) for Shenzhen if arriving at designated ports of entry from Hong Kong by land or sea, for stays within Shenzhen.\n3-day port visa (Visa on Arrival) if arriving in Zhuhai or Xiamen at designated ports of entry, for stays within the respective city.\n15-day visa-free entry for cruise ship passengers in tour groups, if arriving at any cruise port along China's coastline, including but not limited to Tianjin; Dalian; Shanghai; Lianyungang; Wenzhou; Zhoushan; Xiamen; Qingdao; Guangzhou; Shenzhen; Beihai; Haikou; Sanya. May further travel inland to all regions of coastal provinces (and equivalents) and Beijing.\nMay apply for a port visa (Visa on Arrival) if travelling for an urgent, qualified reason. Prior clearance for port visa is highly recommended or may be denied boarding by airlines.",
+      "notes": "Temporarily visa-free from 8 November 2024 to 31 December 2028.\n240-hour (10-day) visa-free transit to a third country or region (including Hong Kong, Macau or Taiwan) using any mode of transport. Must have a confirmed onward ticket/itinerary, and enter through 1 of 64 approved ports.\n* During which, may freely travel within the 24 provinces permitted for visa-free transit and engage in tourism, business, and visits.\n24-hour visa-free transit to a third country or region (including Hong Kong, Macau, and Taiwan), is available at most international airports, without leaving the airport.\n* Travellers who need to leave the airport may obtain a temporary entry permit from immigration.\n5-day port visa (Visa on Arrival) for Shenzhen if arriving at designated ports of entry from Hong Kong by land or sea, for stays within Shenzhen.\n3-day port visa (Visa on Arrival) if arriving in Zhuhai or Xiamen at designated ports of entry, for stays within the respective city.\n15-day visa-free entry for cruise ship passengers in tour groups, if arriving at any cruise port along China's coastline, including but not limited to Tianjin; Dalian; Shanghai; Lianyungang; Wenzhou; Zhoushan; Xiamen; Qingdao; Guangzhou; Shenzhen; Beihai; Haikou; Sanya. May further travel inland to all regions of coastal provinces (and equivalents) and Beijing.\nMay apply for a port visa (Visa on Arrival) if travelling for an urgent, qualified reason. Prior clearance for port visa is highly recommended or may be denied boarding by airlines.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -545,7 +545,7 @@
       "notes": "90 days - extendable up to 180-days stay within a 1-year period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -559,7 +559,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -573,7 +573,7 @@
       "notes": "Can be extended up to 90 days with a fee.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -587,7 +587,7 @@
       "notes": "Must register online at least five days prior to arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -601,7 +601,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -615,7 +615,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -629,7 +629,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -643,7 +643,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -657,7 +657,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -671,7 +671,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -685,7 +685,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -699,7 +699,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -713,7 +713,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -729,7 +729,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -743,7 +743,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -757,7 +757,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -773,7 +773,7 @@
       "notes": "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.\ne-Visa holders must arrive via Addis Ababa Bole International Airport.\ne-Visa is available for 30 or 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -787,7 +787,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -801,7 +801,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -815,7 +815,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -829,7 +829,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -843,7 +843,7 @@
       "notes": "Electronic visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -857,7 +857,7 @@
       "notes": "ETA UK (valid for 2 years when issued) required from 2 April 2025.\nAdults can use ePassport gates.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -871,7 +871,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -885,7 +885,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -899,7 +899,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -913,7 +913,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -927,7 +927,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -941,7 +941,7 @@
       "notes": "Must arrive via Malabo International Airport, processing fee 75 USD",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -955,7 +955,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -969,7 +969,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -983,7 +983,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -997,7 +997,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1011,7 +1011,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1025,7 +1025,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1039,7 +1039,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1053,7 +1053,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1067,7 +1067,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1081,7 +1081,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1095,7 +1095,7 @@
       "notes": "3 months for tourism only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1109,7 +1109,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1123,7 +1123,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1137,7 +1137,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1151,7 +1151,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1165,7 +1165,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1179,7 +1179,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1195,7 +1195,7 @@
       "notes": "Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings (except King Hussein/Allenby Bridge).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1209,7 +1209,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1223,7 +1223,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1237,7 +1237,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1253,7 +1253,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1267,7 +1267,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1281,7 +1281,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1295,7 +1295,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1309,7 +1309,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1323,7 +1323,7 @@
       "notes": "Danish citizens can enter South Korea as a short term visit (e.g., tours, visiting relatives or friends, attending simple meetings) up to 90 days without a visa, though you should remain aware of the quarantine requirements. You must also have an onward or return ticket. It is illegal to work on a tourist visa, whether as a teacher or in any other capacity.\nYou must be in possession of a Korea Electronic Travel Authorization (K-ETA) to enter Korea visa-free. You can complete your K-ETA application up to 24 hours before boarding your flight and it will be valid for 3 years from the date of approval. There is a small, non-refundable charge.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1339,7 +1339,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1353,7 +1353,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1369,7 +1369,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1383,7 +1383,7 @@
       "notes": "1 month extendable for 2 additional months\nGranted free of charge at Beirut International Airport or any other port of entry if there is no Israeli visa or seal, holding a telephone number, an address in Lebanon, and a non refundable return or circle trip ticket.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1397,7 +1397,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1411,7 +1411,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1427,7 +1427,7 @@
       "notes": "Sri Lanka introduced an ETA valid for 30 days.\n/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1441,7 +1441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1455,7 +1455,7 @@
       "notes": "44 days eVisa also available",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1469,7 +1469,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1483,7 +1483,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1497,7 +1497,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1511,7 +1511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1553,7 +1553,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1567,7 +1567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1583,7 +1583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1597,7 +1597,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1611,7 +1611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1625,7 +1625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1639,7 +1639,7 @@
       "notes": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.\ne-Visa available for both tourism (allowed stay is 28 days) or business (allowed stay is 70 days) purposes.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1653,7 +1653,7 @@
       "notes": "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1667,7 +1667,7 @@
       "notes": "Available at Nouakchott–Oumtounsy International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1681,7 +1681,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1695,7 +1695,7 @@
       "notes": "180 days per calendar year for tourism, 120 days per calendar year per business",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1709,7 +1709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1725,7 +1725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1739,7 +1739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1753,7 +1753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1767,7 +1767,7 @@
       "notes": "Travelers must register on the e-Visa platform at least 48 hours prior to travel and pay a processing fee of 650 MT.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1783,7 +1783,7 @@
       "notes": "Can be obtained online or on arrival for a fee of N$1,600 (approximately €82 / US$88).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1797,7 +1797,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1811,7 +1811,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1825,7 +1825,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1839,7 +1839,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1853,7 +1853,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1869,7 +1869,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1883,7 +1883,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1897,7 +1897,7 @@
       "notes": "International Visitor Conservation and Tourism Levy must be paid upon requesting an Electronic Travel Authority.\nHolders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure. Such travellers are not required to pay the International Visitor Conservation and Tourism Levy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1913,7 +1913,7 @@
       "notes": "/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1927,7 +1927,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1941,7 +1941,7 @@
       "notes": "90 days within any 6-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1955,7 +1955,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1969,7 +1969,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1983,7 +1983,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -1997,7 +1997,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2011,7 +2011,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2025,7 +2025,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2039,7 +2039,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2053,7 +2053,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2067,7 +2067,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2081,7 +2081,7 @@
       "notes": "90 days within any 6-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2095,7 +2095,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2111,7 +2111,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2127,7 +2127,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2141,7 +2141,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2155,7 +2155,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2169,7 +2169,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2183,7 +2183,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2197,7 +2197,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2211,7 +2211,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2225,7 +2225,7 @@
       "notes": "Freedom of movement.\nFreedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2241,7 +2241,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2255,7 +2255,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2269,7 +2269,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2283,7 +2283,7 @@
       "notes": "Available at Berbera, Borama, Burao, Erigavo and Hargeisa airports.\n30 days, available at Bosaso Airport, Galcaio Airport and Mogadishu Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2297,7 +2297,7 @@
       "notes": "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.\nMultiple entry e-Visa is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2311,7 +2311,7 @@
       "notes": "Obtainable online.\nPrinted visa authorization must be presented at the time of travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2325,7 +2325,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2339,7 +2339,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2353,7 +2353,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2367,7 +2367,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2381,7 +2381,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2395,7 +2395,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2409,7 +2409,7 @@
       "notes": "Can be extended for an additional 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2423,7 +2423,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2437,7 +2437,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2451,7 +2451,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2465,7 +2465,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2479,7 +2479,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2493,7 +2493,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2507,7 +2507,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2521,7 +2521,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2537,7 +2537,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2551,7 +2551,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2565,7 +2565,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2579,7 +2579,7 @@
       "notes": "ESTA is valid for 2 years from the date of issuance.\nESTA is also required when entering the country by cruise ship or land.\nA Form I-94 is required for entry into the United States by land. It carries a $30 fee and can be obtained either online or upon arrival.\nVisa required for nationals of VWP countries who have travelled or been present in Iran, Iraq, Libya, North Korea, Somalia, Sudan, Syria or Yemen at any time on or after 1 March 2011 or Cuba at any time on or after 12 January 2021, or nationals of VWP countries who are also nationals of Iran, Iraq, North Korea, Sudan or Syria. Exceptions apply if the travel was in military or diplomatic service of the VWP country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2593,7 +2593,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2607,7 +2607,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2621,7 +2621,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2635,7 +2635,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2649,7 +2649,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2663,7 +2663,7 @@
       "notes": "eVisa valid for 90 days is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2677,7 +2677,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2691,7 +2691,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2705,7 +2705,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2719,7 +2719,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2733,7 +2733,7 @@
       "notes": "Also eligible for a universal visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     },
     {
       "passport": "DK",
@@ -2749,7 +2749,7 @@
       "notes": "Also eligible for a universal visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Danish_citizens",
-      "source_revision": "1378488454"
+      "source_revision": "1389063196"
     }
   ]
 }

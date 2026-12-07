@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "PS",
   "source_title": "Visa requirements for Palestinian citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-  "source_revision": "1381156470",
-  "source_timestamp": "2026-10-20T09:51:36Z",
-  "generated_at": "2026-10-30T10:53:19.290095+00:00",
+  "source_revision": "1389868830",
+  "source_timestamp": "2026-12-06T05:07:18Z",
+  "generated_at": "2026-12-07T15:36:04.099152+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "Although no visa requirements exist, apply the relevant regulations of France or Spain, whichever must be transited to reach Andorra.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -35,7 +35,7 @@
       "notes": "May apply online.\nMay apply also using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -49,7 +49,7 @@
       "notes": "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.\ne-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -63,7 +63,7 @@
       "notes": "Palestinians with a visa or residency issued by Canada, USA, United Kingdom or a Schengen Member State can obtain a visa upon arrival that costs USD100 for a maximum of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -77,7 +77,7 @@
       "notes": "Visa is not required for Holders of a valid multiple-entry Schengen, UK or US visa has been previously used once or residence permit of Ireland, Schengen, UK, US or UAE 10 years.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -91,7 +91,7 @@
       "notes": "Palestinians with ordinary passports are required to hold a visa when travelling to Armenia.\nThe visa must be obtained in advance at the Embassies (Consulates) of Armenia by invitation only.\nInvitations can be submitted to the Ministry of Foreign Affairs by:\n# a legal entity registered in Armenia,\n# authorities of Armenia and foreign diplomatic representations, international organizations or their representatives accredited in Armenia.\nIndividuals must submit an invitation to the Migration and Citizenship Service of the Ministry of Internal Affairs of Armenia.\nThe invitation must be submitted by a person or legal entity interested in the applicant’s visit to Armenia.\nTemporary Visa Exemption for 180 days to Palestinians holding a valid residence permit issued by the USA, UK, European Union Member States, Schengen Area States and the GCC member state which supposed to be valid for at least six months from the date of entry into the Republic of Armenia, are exempt from the visa requirement starting from '''July1st ,2026 till July1st, 2027'''.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -133,7 +133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -147,7 +147,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -161,7 +161,7 @@
       "notes": "Palestinians are eligible to obtain a 30-day tourist Visa on Arrival if holding a residence permit issued by one of GCC state members. They must present their valid visa or residence permit along with their passport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -175,7 +175,7 @@
       "notes": "Visa isn't required with duration of stay of 30 days for holders of a valid multiple-entry visa issued by US, Ireland or a Schengen Member State.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -189,7 +189,7 @@
       "notes": "Visa is not required for a maximum stay of 24 hours if holding a cruise reservation confirmation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -217,7 +217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -245,7 +245,7 @@
       "notes": "Visa is not required for holders of a valid Schengen Member State Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -259,7 +259,7 @@
       "notes": "For tourism purpose only.\nMay obtain a 1 month Visa on Arrival if holding a residence permit issued by United States -(Green card holders) or one of GCC state members and if holding a visa issued by Saudi Arabia, USA, United Arab Emirates, United Kingdom or a Schengen Member State.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -275,7 +275,7 @@
       "notes": "Must hold an Entry Authorisation letter issued by the authorities of Burundi beforehand.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -289,7 +289,7 @@
       "notes": "Must have an international vaccination certificate.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -303,7 +303,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -317,7 +317,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -331,7 +331,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -345,7 +345,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -359,7 +359,7 @@
       "notes": "Visa fee is USD 40 per person and visa application may be processed within 5 business days with duration of stay of 90 days.\ne-Visa applicant is also subject to pay Sustainable Development Fee",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -373,7 +373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -387,7 +387,7 @@
       "notes": "Visa upon arrival at Minsk International Airport (MSQ) if having an invitation letter issued by a Belarusian tourist company or a medical/health organization.\nPalestinians with a valid visa issued by The Russian Federation can enter Belarus visa free but the visa must be valid for the period of intended stay in Belarus.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -401,7 +401,7 @@
       "notes": "Visa is not required for holders of a valid multiple-entry visa or permanent residence of Canada, Schengen or US.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -415,7 +415,7 @@
       "notes": "US permanent resident card (Green card) holders can enter visa free",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -429,7 +429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -443,7 +443,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -457,7 +457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -471,7 +471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -485,7 +485,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -499,7 +499,7 @@
       "notes": "May apply online\nPalestinians with an entry authorization issued by the Ministry of Foreign Affairs of Chile can obtain a visa upon arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -513,7 +513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -527,7 +527,7 @@
       "notes": "Visa on arrival for Macao.\nMay get a visa on arrival for 5 days at Shenzhen(SZX) airport.\nMay apply online forHong Kong .\nPalestinians who travel in a group organized by a Chinese international tour operator or a registered travel agency do not need a visa for a maximum of 6 days if they arrive from Hong Kong or Macao to take a trip to the Zhujiang Delta in Guangdong province; and arrive at/depart from Dongguan (DGM), Guangzhou (CAN), Huizhou (HUZ), Shantou (SWA), Shenzhen (SZX) or Zhuhai (ZUH).\nMight transit without a visa if holding an onward ticket for a flight within 24 hours through any international airports of China (except Ürümqi).\neligible to obtain a visa upon arrival at Shanghai Pudong (PVG) or Shanghai Hongqiao (SHA) if holding a Port eVisa Confirmation Letter issued by China.\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -541,7 +541,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -555,7 +555,7 @@
       "notes": "Holders of a valid multiple-entry visa of any member state of the Schengen Area, Canada, or the United States may enter Cost Rica without a visa for maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -569,7 +569,7 @@
       "notes": "May purchase Tourist Card prior on arrival if having valid multiple entries visas issued by United States, Canada, or Schengen Member State.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -583,7 +583,7 @@
       "notes": "As of Jan 1st 2026 its a must to register online before arrival\nAlso pay the airport security fee of CVE 3400 online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -597,7 +597,7 @@
       "notes": "Holders of valid double or multiple entry Schengen visa or Bulgarian, Croatian and Romanian national visa, as well as residence permits issued by Schengen Member States or by Bulgaria, Croatia and Romania, are not required to hold a short-stay visa to enter the Republic of Cyprus for a time period that does not exceed 90 days in any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -611,7 +611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -625,7 +625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -641,7 +641,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -655,7 +655,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -669,7 +669,7 @@
       "notes": "Palestinians can enter with a visa issued by Canada, USA, United Kingdom or a Schengen Member State for a maximum of 6 months.\nPalestinians with a confirmed onward ticket to a third country within 21 days or if they travel as a tourist do not need a visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -683,7 +683,7 @@
       "notes": "Holders of a valid visa or a residence permit of any member state of the Schengen Area, Canada, Cyprus, Ireland, the United Kingdom or the United States may enter the Dominican Republic without a visa.\ntravelers who wants to enter must submit an E-Ticket when enter/exit and present the QR code at immigration.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -694,10 +694,10 @@
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": "Visa Issuance for passengers with a boarding authorization traveling as tourists to cities in the south of Algeria (Timimoun, Ghardaia, Ilizi, Djanet or Tamanraset) can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation.",
+      "notes": "Visa Issuance for passengers with a boarding authorization traveling as tourists to Algeria can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -711,7 +711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -725,7 +725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -739,7 +739,7 @@
       "notes": "Visa Exemptions:\n* Female passengers with \"The Palestinian Authority\" normal passport.\n* Male passengers with \"The Palestinian Authority\" normal passport older than 40 years for a maximum stay of 30 days.\n* Male passengers with \"The Palestinian Authority\" normal passport: '''Requirement:''' for those transiting to the Gaza Strip, if the accepting carrier obtains confirmation that the Rafah border is open, prior to boarding; '''Requirement:''' for holders of an official invitation issued to participants of international and regional conferences; '''Requirement:''' for holders of Investment Authority approvals for those traveling on business, related to companies or projects in Egypt;\n* Wives of Egyptian nationals.\n* Sons and daughters born to an Egyptian father.\n* Sons and daughters of an Egyptian mother if born after 25 July 2004.\n** '''Information:''' Accepted proof of Egyptian nationality is: (copy of) a birth certificate, passport or national ID card of the relative.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -753,7 +753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -767,7 +767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -781,7 +781,7 @@
       "notes": "e-Visa holders must arrive via Addis Ababa Bole International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -795,7 +795,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -809,7 +809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -823,7 +823,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -837,7 +837,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -851,7 +851,7 @@
       "notes": "Electronic visa holders must arrive via Libreville International Airport.\nNew digital platform for issuing electronic tourist visas (e-Visas) in less than 48 hours, free of charge, for all applications submitted between July 1 and September 30, 2025.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -865,7 +865,7 @@
       "notes": "May apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -879,7 +879,7 @@
       "notes": "Visa is not required up to 24 hours if traveling as a Cruise ship passenger.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -893,7 +893,7 @@
       "notes": "Visa is not required for up to 90 days if holding a valid visa or residency permit from EEA Member State, Australia, Bermuda, Canada, GCC member state, Japan, Korea (Rep.), New Zealand, Switzerland, USA or United Kingdom.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -907,7 +907,7 @@
       "notes": "Visa applications to be processed within 5 working days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -921,7 +921,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -935,7 +935,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -949,7 +949,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -963,7 +963,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -977,7 +977,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -991,7 +991,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1005,7 +1005,7 @@
       "notes": "Palestinians traveling as tourists with an approval letter issued by Ministry of Home Affairs (Immigration Section) of Guyana can obtain a visa on arrival for a maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1019,7 +1019,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1033,7 +1033,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1047,7 +1047,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1061,7 +1061,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1075,7 +1075,7 @@
       "notes": "Non-extendable.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1089,7 +1089,7 @@
       "notes": "May apply online through AVATS Online Application facility",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1103,7 +1103,7 @@
       "notes": "Holders of passports issued by the Palestinian Authority can obtain only a '''one time''' exit \"permit\" from Israel that allows them to exit and return to Tel Aviv Airport. Other arrivals are deported to last airport of departure on their own cost. Palestinians are denied from returning to Palestine.\nPalestinians holding a BMC - Business Men Card, previously known as VIP card, are allowed to exit and return to Tel Aviv Airport upon previous coordination with COGAT.\nAuthorizations of Entry into Israel, their Passage between West Bank and the Gaza Strip and their Travel Abroad\nSee Palestinian freedom of movement.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1117,7 +1117,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1131,7 +1131,7 @@
       "notes": "May apply online Kurdistan region.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1147,7 +1147,7 @@
       "notes": "Arriving at Kish (KIH) or Qeshm (GSM) do not need a visa for a maximum of 14 days.\nCan obtain a visa on arrival at Mashhad International Airport (MHD), Tabriz International Airport (TBZ), Esfahan International Airport (IFN) and Bandar Abbas International Airport (BND) for a maximum of 30 days.\nPassengers who have already made an application, at least two days before arrival, at the Iranian Ministry of Foreign Affair's e-Visa website and present the submission notification at the airport's visa desk may obtain a visa on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1161,7 +1161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1175,7 +1175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1189,7 +1189,7 @@
       "notes": "Palestinians with a cruise reservation confirmation are visa exempted for a maximum stay of 72 hours.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1203,7 +1203,7 @@
       "notes": "1 month holders of normal passport issued for residents of West Bank.\n*This does not apply to passengers whose passport ID starts with 00.\n*Residents of the Gaza Strip must obtain a “non-impediment” permit from the Jordanian government beforehand to enter Jordan, and obtain a 'special transit visa' when transiting.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1217,7 +1217,7 @@
       "notes": "Eligible for an e-Visa if residing in one these countries : Australia, Brazil, Cambodia, Canada, India, Saudi Arabia, Singapore, South Africa, Taiwan, United Arab Emirates, United Kingdom, United States.\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1231,7 +1231,7 @@
       "notes": "Electronic Travel Authorisation (eTA)\nApplications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.\nCan also be entered on an East Africa tourist visa issued by Rwanda or Uganda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1245,7 +1245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1261,7 +1261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1275,7 +1275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1289,7 +1289,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1303,7 +1303,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1317,7 +1317,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1331,7 +1331,7 @@
       "notes": "Multiple-Entry Visa may be granted to Palestinians who entered South Korea 4 or more times within the last 2 years, or 10 or more visits in total (one of those 10 visits should be within the last 2 years).\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1345,7 +1345,7 @@
       "notes": "e-Visa can be obtained for holders of a Residence Permit issued by a GCC member state under the following conditions:\nTo be 18 years old and over.\nThe residence permit for a GCC state must be valid for at least another 3 months.\nTo be accompanied by the sponsor of the residence permit if the sponsor is an individual.\nDoes not apply to holders of a GCC Student Visa and Non-Skilled Worker Visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1359,7 +1359,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1373,7 +1373,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1387,7 +1387,7 @@
       "notes": "Holders of passports containing any Israeli visa or stamp will be refused entry.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1401,7 +1401,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1415,7 +1415,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1429,7 +1429,7 @@
       "notes": "Sri Lanka introduced an ETA valid for 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1443,7 +1443,7 @@
       "notes": "Must apply online for the visa on arrival.\nMay Apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1457,7 +1457,7 @@
       "notes": "eVISA Applications System Suspended. Email for online applications.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1471,7 +1471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1485,7 +1485,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1499,7 +1499,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1513,7 +1513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1527,7 +1527,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1541,7 +1541,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1555,7 +1555,7 @@
       "notes": "visa not required if holding a valid visa /residence permit that is issued by a European Union member state or Schengen Area, Canada, Ireland, UK, US",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1569,7 +1569,7 @@
       "notes": "Visa not required for holders of a valid Australia, Japan, Canada, New Zealand, Ireland, US, UK or a Schengen Visa.\nHolders of residence permit in the United Arab Emirates may enter, in Montenegro for a duration of 10 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1583,7 +1583,7 @@
       "notes": "Although Palestinians can apply online for the eVisa at the platform but holders of a Palestinian Authority passport are not allowed to enter and transit.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1597,7 +1597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1611,7 +1611,7 @@
       "notes": "Visa is not required for stays upto 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1625,7 +1625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1639,7 +1639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1653,7 +1653,7 @@
       "notes": "May obtain a visa on arrival at Ulaanbaatar (ULN) if traveling on business or on duty with a confirmation from Immigration Agency of Mongolia or Consular Department of the Ministry of Foreign Affairs of Mongolia stating that a visa has been approved before departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1667,7 +1667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1681,7 +1681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1695,7 +1695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1709,7 +1709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1723,7 +1723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1737,7 +1737,7 @@
       "notes": "Visa is not required for Holders of a valid visa of Canada, US, UK or a Schengen State and Permanent residence of Canada, Chile, Colombia, Schengen State, Japan, UK, US\nEntry may be refused by immigration officials for individuals who were previously denied a US visa, even if holding a valid Mexican visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1751,7 +1751,7 @@
       "notes": "The electronic Malaysia Digital Arrival Card must be submitted within three days before the date of arrival in Malaysia.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1767,7 +1767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1781,7 +1781,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1795,7 +1795,7 @@
       "notes": "Visa on arrival at Diori Hamani International Airport if a letter of invitation ('Visa Volant') issued by the Ministry of Interior is honored.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1809,7 +1809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1823,7 +1823,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1837,7 +1837,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1851,7 +1851,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1865,7 +1865,7 @@
       "notes": "Palestinians are required to acquire a Visa prior their arrival from their nearby Diplomatic missions (Embassies/consulates) of Nepal Government.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1879,7 +1879,7 @@
       "notes": "Applications can be submitted via email before departure",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1893,7 +1893,7 @@
       "notes": "Egyptian travel documents issued for Palestinian refugees that do not include an entry visa allowing the holder to enter Egypt are unacceptable, and visas will not be endorsed in them.\nHolders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1907,7 +1907,7 @@
       "notes": "Holders of a GCC state resident permit can get a 28 days visa on arrival that costs 5 Omani Riyals.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1921,7 +1921,7 @@
       "notes": "Visa is not required for holders of a multiple-entry visa valid for at least 6 months at the time of entry or permanent residency issued by Australia, Canada, European Union, Japan, Singapore, South Korea, US, UK.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1935,7 +1935,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1949,7 +1949,7 @@
       "notes": "May apply for an e-visa under the type of \"Tourist - Own Itinerary\".",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1963,7 +1963,7 @@
       "notes": "Only applicable to residents of the United Arab Emirates who hold valid Emirati residence visas.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1977,7 +1977,7 @@
       "notes": "Palestinians must register their personal information and temporary address in the nearest police station within 1 week after entering Pakistan. This is usually done by the sponsor (in case of a Visit Visa or Business Visa), or by the hotel management (in case of a Tourist Visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -1991,7 +1991,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2005,7 +2005,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2019,7 +2019,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2033,7 +2033,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2047,7 +2047,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2061,7 +2061,7 @@
       "notes": "Visa is not required for holders of a valid Schengen Member State Visa.\nMay Apply Online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2075,7 +2075,7 @@
       "notes": "Visa isn't required for holders of a valid visa issued by Switzerland, United Kingdom, USA or an EEA Member State or a residence permit issued by Switzerland, USA or an EEA Member State for a maximum of 90 days .",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2089,7 +2089,7 @@
       "notes": "May enter with a valid visa issued by Belarus which must be valid for the period of intended stay in Russia.\nVisa not required if visiting Saint Petersburg for up to 72 hours via the cruise St. Peter Line ferries, from Helsinki or Tallinn.\nMay apply online and then submit all the documents at the embassy to get the visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2105,7 +2105,7 @@
       "notes": "Can also be entered on an East Africa tourist visa issued by Kenya or Uganda",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2119,7 +2119,7 @@
       "notes": "Tourist visa on arrival and eVisa for holders of a valid multiple entry visa from US, UK or Schengen area, under the condition that the multiple entry visa has been used at least once, proving that by showing the entry and exit stamps of the country of issuance.\nEligible for an e-Visa or transit visa if holding a valid residence permit of no less than 3 months in a GCC country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2133,7 +2133,7 @@
       "notes": "Holding an onward ticket to a 3rd destination makes it possible to get a transit visa upon arrival for a period of 7 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2147,7 +2147,7 @@
       "notes": "Application submitted up to 30 days before travel",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2161,7 +2161,7 @@
       "notes": "May obtain a visa on arrival if married to a national of Sudan or prove that are of Sudanese origins from the father's side.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2175,7 +2175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2189,7 +2189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2203,7 +2203,7 @@
       "notes": "May apply online and then submit the printed application at Slovenian Embassy/consulate",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2217,7 +2217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2231,7 +2231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2245,7 +2245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2259,7 +2259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2273,7 +2273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2287,7 +2287,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2301,7 +2301,7 @@
       "notes": "Obtainable online\nPrinted visa authorization must be presented at the time of travel",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2315,7 +2315,7 @@
       "notes": "Holders of a visa or resident permit issued by the United States or a Schengen area member state do not require a visa for stays up to 15 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2329,7 +2329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2343,7 +2343,7 @@
       "notes": "Palestinians whose their Palestinian Authority Passport states that they were born in Algeria, Bahrain, Jordan, Kuwait, Lebanon, Mauritania, Morocco, Oman, Qatar, Saudi Arabia, Somalia, Sudan, Syria, Tunisia, United Arab Emirates or Yemen do not need a visa.\nNationals of countries without any Syrian representation can obtain a visa upon arrival,\nPalestinians with a residence permit issued by a GCC country state can obtain a visa upon arrival. They must have a valid address in Syria, a contact number and sufficient funds to cover their stay.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2357,7 +2357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2371,7 +2371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2385,7 +2385,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2399,7 +2399,7 @@
       "notes": "Thailand launched digital arrival card(TDAC) for visitors starting from May st 2025 that could be filled up to 3 days before the arrival date.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2413,7 +2413,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2427,7 +2427,7 @@
       "notes": "At Presidente Nicolau Lobato International Airport or the Dili Sea Port only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2441,7 +2441,7 @@
       "notes": "Eligible for a visa on arrival for a maximum stay of 10 days if having a letter of invitation issued by a company registered in Turkmenistan and approved by the Ministry of Foreign Affairs",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2455,7 +2455,7 @@
       "notes": "Holders of a residence permit issued by GCC Member States can obtain a visa on arrival for 15 days. The permit should be valid for at least 6 months from date of arrival and must have a confirmed hotel reservation also sufficient money to cover the stay.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2469,7 +2469,7 @@
       "notes": "If intending to visit Tonga for a period of not less than 30 days its required to obtain an entry permit issued by the Immigration Department of the Ministry of Foreign Affairs prior to arriving in Tonga",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2483,7 +2483,7 @@
       "notes": "e-Visa can be obtained if holding a multiple entry visa or a residence permit from any of the Schengen countries, USA, UK or Ireland.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2497,7 +2497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2511,7 +2511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2525,7 +2525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2539,7 +2539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2553,7 +2553,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2567,7 +2567,7 @@
       "notes": "Visa fee is 50 USD.\nCan also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2581,7 +2581,7 @@
       "notes": "Multiple Entry visa is given for a duration of 5 years.\nMay apply online\nAs of Sep 1st, 2025, holders of Palestinian Passports for Non Immigrant Visa applications will be rejected",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2595,7 +2595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2609,7 +2609,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2623,7 +2623,7 @@
       "notes": "Open borders but ''de facto'' follows Italian visa policy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2637,7 +2637,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2651,7 +2651,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2665,7 +2665,7 @@
       "notes": "Visa free for 30 days when visiting Phú Quốc",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2679,7 +2679,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2693,7 +2693,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2707,7 +2707,7 @@
       "notes": "Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2721,7 +2721,7 @@
       "notes": "South Africa’s ETA portal is now accessible, but not yet '''functional.'''\nCountries exempt from South African Visas.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2735,7 +2735,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     },
     {
       "passport": "PS",
@@ -2751,7 +2751,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palestinian_citizens",
-      "source_revision": "1381156470"
+      "source_revision": "1389868830"
     }
   ]
 }

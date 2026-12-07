@@ -1,12 +1,52 @@
 {
-  "CO": {
+  "AE": {
     "reason": "cooling_off",
     "consecutive_runs": 1,
-    "latest_seen_revision": 1388846104
+    "latest_seen_revision": 1389978512
+  },
+  "AU": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1390006724
+  },
+  "CN": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1389978521
+  },
+  "GE": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1389978498
+  },
+  "ME": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1389978502
   },
   "MK": {
     "reason": "cooling_off",
+    "consecutive_runs": 2,
+    "latest_seen_revision": 1389978499
+  },
+  "RS": {
+    "reason": "cooling_off",
     "consecutive_runs": 1,
-    "latest_seen_revision": 1388704417
+    "latest_seen_revision": 1390001931
+  },
+  "SK": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1390079723
+  },
+  "TW": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1389978853
+  },
+  "XK": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1389962693
   }
 }

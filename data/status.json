@@ -1,22 +1,78 @@
 {
   "schema_version": "1.0.0",
-  "last_checked_at": "2026-11-30T15:36:47Z",
+  "last_checked_at": "2026-12-07T15:33:40Z",
   "last_run_status": "partial",
-  "dataset_version": "data-2026-11-30",
+  "dataset_version": "data-2026-12-07",
   "passports_total": 200,
   "passports_stale": [
     {
-      "passport": "CO",
+      "passport": "AE",
       "reason": "cooling_off",
-      "latest_seen_revision": 1388846104,
-      "data_revision": 1372507812,
+      "latest_seen_revision": 1389978512,
+      "data_revision": 1388430525,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "AU",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1390006724,
+      "data_revision": 1386025783,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "CN",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1389978521,
+      "data_revision": 1387596370,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "GE",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1389978498,
+      "data_revision": 1381279083,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "ME",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1389978502,
+      "data_revision": 1388555481,
       "consecutive_runs": 1
     },
     {
       "passport": "MK",
       "reason": "cooling_off",
-      "latest_seen_revision": 1388704417,
+      "latest_seen_revision": 1389978499,
       "data_revision": 1383975342,
+      "consecutive_runs": 2
+    },
+    {
+      "passport": "RS",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1390001931,
+      "data_revision": 1387963917,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "SK",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1390079723,
+      "data_revision": 1374272143,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "TW",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1389978853,
+      "data_revision": 1385800009,
+      "consecutive_runs": 1
+    },
+    {
+      "passport": "XK",
+      "reason": "cooling_off",
+      "latest_seen_revision": 1389962693,
+      "data_revision": 1376371465,
       "consecutive_runs": 1
     }
   ]

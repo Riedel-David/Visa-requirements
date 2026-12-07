@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "CO",
   "source_title": "Visa requirements for Colombian citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-  "source_revision": "1372507812",
-  "source_timestamp": "2026-09-01T01:36:45Z",
-  "generated_at": "2026-10-30T10:51:41.712372+00:00",
+  "source_revision": "1388996360",
+  "source_timestamp": "2026-12-01T07:19:27Z",
+  "generated_at": "2026-12-07T15:34:26.086896+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -35,7 +35,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -49,7 +49,7 @@
       "notes": "e-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -77,7 +77,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -91,7 +91,7 @@
       "notes": "May apply for a visa on arrival only if holding a valid visa or valid permanent resident permit (resident card) issued by Australia, Belarus, Canada, Gulf Cooperation Council countries, Japan, New Zealand, Russia, Singapore, South Korea, European Union / Schengen Area member states, United Kingdom or United States",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -119,7 +119,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card.\nColombians can live and work legally in Argentina under the Mercosur (and Associated Members) immigration agreement with no requirement other than being a citizen at birth or a naturalized citizen for over 5 years, and passing a background check.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -133,7 +133,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -147,7 +147,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -161,7 +161,7 @@
       "notes": "Visa on Arrival for holders of a valid GCC state residence permit",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -175,7 +175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -203,7 +203,7 @@
       "notes": "Only Available if traveling from a country where there is no Bangladeshi Embassy / High Commission / Consulate.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -217,7 +217,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -245,7 +245,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -261,7 +261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -277,7 +277,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -291,7 +291,7 @@
       "notes": "Must have an international vaccination certificate.\nThree types of electronic visa are offered: the e-Visa valid for 30 days for a single entry (50 EUR), the e-Visa valid for 30 days for several (multiple) entries (75 EUR), and the e-Visa valid for 90 days to make several (multiple) entries (100 EUR).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -305,7 +305,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -319,7 +319,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -333,7 +333,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card.\nColombians can live and work legally in Brazil under the Mercosur (and Associated Members) immigration agreement with no requirement other than being a citizen at birth or a naturalized citizen for over 5 years, and passing a background check.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -347,7 +347,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -361,7 +361,7 @@
       "notes": "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.\nThe Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023 to August 31, 2027, the SDF is 100 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -375,7 +375,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -391,7 +391,7 @@
       "notes": "/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -405,7 +405,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -419,7 +419,7 @@
       "notes": "Visa not required if holding a Green Card from the U.S.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -433,7 +433,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -447,7 +447,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -461,7 +461,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -475,7 +475,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -489,7 +489,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -503,7 +503,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card, although Colombians need to hold a visa prior to travel if they want to reside and work in Chile.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -517,7 +517,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -531,7 +531,7 @@
       "notes": "24-hour visa-free transit is available at most international airports for travellers in transit to a third country or region (including Hong Kong, Macau, and Taiwan) within 24 hours, if they do not leave the airport.\n* Travellers who need to leave the airport may obtain a temporary entry permit from immigration.\n5-day Visa on Arrival (port visa) for Shenzhen if arriving at designated ports of entry from Hong Kong by land or sea, for stays within Shenzhen.\n3-day Visa on Arrival (port visa) if arriving in Zhuhai or Xiamen at designated ports of entry, for stays within the respective city.\n15-day visa-free entry for cruise ship passengers in tour groups, if arriving at any cruise port along China's coastline, including but not limited to Tianjin; Dalian; Shanghai; Lianyungang; Wenzhou; Zhoushan; Xiamen; Qingdao; Guangzhou; Shenzhen; Beihai; Haikou; Sanya. May further travel inland to all regions of coastal provinces (and equivalents) and Beijing.\nMay apply for a port visa on arrival if travelling for an urgent, qualified reason. Prior clearance for port visa is highly recommended or may be denied boarding by airlines.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -545,7 +545,7 @@
       "notes": "No visa required if holding a Multiple Entry Visa for the United States, Canada.\nMay transit without visa if transit is through San José Airport and for no longer than 12 hours.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -559,7 +559,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -573,7 +573,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -587,7 +587,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -601,7 +601,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -615,7 +615,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -629,7 +629,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -643,7 +643,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -657,7 +657,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -671,7 +671,7 @@
       "notes": "Extendable up to 120 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -685,7 +685,7 @@
       "notes": "Visitors on tours organized to some southern regions by an approved travel agency may obtain a visa on arrival for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -699,7 +699,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card.\nColombians can live and work legally in Ecuador under the Mercosur (and Associated Members) immigration agreement with no requirement other than being a citizen at birth or a naturalized citizen for over 5 years, and passing a background check.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -713,7 +713,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -729,7 +729,7 @@
       "notes": "Visa on arrival costs 30 USD for Single entry visa (Tourism).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -743,7 +743,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -757,7 +757,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -771,7 +771,7 @@
       "notes": "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.\ne-Visa holders must arrive via Addis Ababa Bole International Airport.\ne-Visa is available for 30 or 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -785,7 +785,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -799,7 +799,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -813,7 +813,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -827,7 +827,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -841,7 +841,7 @@
       "notes": "e-Visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -855,7 +855,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -869,7 +869,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -883,7 +883,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -897,7 +897,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -911,7 +911,7 @@
       "notes": "An entry clearance must be obtained from the Gambian Immigration prior to travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -925,7 +925,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -939,7 +939,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -953,7 +953,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -967,7 +967,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -981,7 +981,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -995,7 +995,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1009,7 +1009,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1023,7 +1023,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1037,7 +1037,7 @@
       "notes": "No visa required if holding a United States Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1051,7 +1051,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1067,7 +1067,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1081,7 +1081,7 @@
       "notes": "Visa exemption for holders of a valid short-stay visa issued by the United Kingdom, provided they have first entered the United Kingdom, travel directly to Ireland, and have been granted a stay of 180 days in the United Kingdom; permitted stay is up to 90 days or until the end of the United Kingdom stay, whichever is shorter.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1095,7 +1095,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1109,7 +1109,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1123,7 +1123,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1137,7 +1137,7 @@
       "notes": "Passengers can obtain an [https://e_visa.mfa.ir/en/ e-visa] before departure. A printed confirmation is required. Applications with status ''waiting for verification'' are not accepted. A hard copy of the grant notice must be presented at the visa-on-arrival counter.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1151,7 +1151,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1165,7 +1165,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1179,7 +1179,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1195,7 +1195,7 @@
       "notes": "Visa can be obtained upon arrival, it will cost a total of 40 JOD, obtainable at most international ports of entry and land border crossings. (except King Hussein/Allenby Bridge)",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1209,7 +1209,7 @@
       "notes": "Visa requirement effective on 1 February 2004.\nHolders of a residence permit in Australia, Brazil, Cambodia, Canada, India, Saudi Arabia, Singapore, South Africa, Taiwan, United Arab Emirates, United Kingdom, United States. can apply for a single entry e-visa individually. The duration of stay for these jurisdictions is up to 90 days (unless otherwise noted). e-Visa holder must arrive in Japan by air.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1223,7 +1223,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1237,7 +1237,7 @@
       "notes": "e-Visa holders must arrive via Manas International Airport or Osh Airport or through land crossings with China (at Irkeshtam and Torugart), Kazakhstan (at Ak-jol, Ak-Tilek, Chaldybar, Chon-Kapka), Tajikistan (at Bor-Dobo, Kulundu, Kyzyl-Bel) and Uzbekistan (at Dostuk).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1253,7 +1253,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1267,7 +1267,7 @@
       "notes": "90 days within any 12-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1281,7 +1281,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1295,7 +1295,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1309,21 +1309,21 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
       "destination": "KR",
       "destination_name": "South Korea",
       "area": null,
-      "status": "eta",
+      "status": "visa_free",
       "alternative_statuses": [],
       "allowed_stay_days": 90,
       "allowed_stay_raw": "90 days",
-      "notes": "The validity period of a K-ETA is 3 years from the date of approval.",
+      "notes": "e-Arrival Card required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1337,7 +1337,7 @@
       "notes": "e-Visa available via [https://evisa.moi.gov.kw/evisa/visaPubApp10.do?lng=eng official portal]. A printed confirmation is required and can be verified using the Kuwait Visa app.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1351,7 +1351,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1367,7 +1367,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1381,7 +1381,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1395,7 +1395,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1409,7 +1409,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1425,7 +1425,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1439,7 +1439,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1453,7 +1453,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1467,7 +1467,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1481,7 +1481,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1495,7 +1495,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1509,7 +1509,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1523,7 +1523,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1537,7 +1537,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1551,7 +1551,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1565,7 +1565,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1581,7 +1581,7 @@
       "notes": "For stays of 61 to 90 days, the visa fee is 59 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1595,7 +1595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1609,7 +1609,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1623,7 +1623,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1637,7 +1637,7 @@
       "notes": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.\ne-Visa is available for tourism only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1651,7 +1651,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1665,7 +1665,7 @@
       "notes": "Available at Nouakchott–Oumtounsy International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1679,7 +1679,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1693,7 +1693,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1707,7 +1707,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1721,7 +1721,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1735,7 +1735,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1749,7 +1749,7 @@
       "notes": "Extension not allowed.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1765,7 +1765,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1779,7 +1779,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1793,7 +1793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1807,7 +1807,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1821,7 +1821,7 @@
       "notes": "Visa exemption for nationals born in the Raizal territories of the Archipelago of San Andrés, Providencia and Santa Catalina, for stays of up to 90 days.\nVisa exemption for passengers whose place of birth is listed as El Salvador.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1835,7 +1835,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1849,7 +1849,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1865,7 +1865,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1879,7 +1879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1893,7 +1893,7 @@
       "notes": "May transit without visa if transit is through Auckland Airport and for no longer than 24 hours, subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.\nHolders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1909,7 +1909,7 @@
       "notes": "/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1923,7 +1923,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1937,7 +1937,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card.\nColombians can live and work legally in Peru under the Mercosur (and Associated Members) immigration agreement with no requirement other than being a citizen at birth or a naturalized citizen for over 5 years, and passing a background check.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1951,7 +1951,7 @@
       "notes": "Visitors may apply for a visa online under the \"Tourist - Own Itinerary\" category.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1965,7 +1965,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1979,7 +1979,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -1993,7 +1993,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2007,7 +2007,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2021,7 +2021,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2035,7 +2035,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card.\nColombians can live and work legally in Paraguay under the Mercosur (and Associated Members) immigration agreement with no requirement other than being a citizen at birth or a naturalized citizen for over 5 years, and passing a background check.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2049,7 +2049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2063,7 +2063,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2077,7 +2077,7 @@
       "notes": "30 days within any 1-year period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2091,7 +2091,7 @@
       "notes": "90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2107,7 +2107,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2121,7 +2121,7 @@
       "notes": "Visa on arrival available for holders of a valid visa issued by the United States, the United Kingdom, or a Schengen Member State, for stays of up to 90 days within a 12-month period, provided the visa has been used at least once and bears an entry stamp of the issuing country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2135,7 +2135,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2149,7 +2149,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2163,7 +2163,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2177,7 +2177,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2191,7 +2191,7 @@
       "notes": "Arrival Card is required.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2205,7 +2205,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2219,7 +2219,7 @@
       "notes": "90 days within any 180 day period in the Schengen Area.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2233,7 +2233,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2247,7 +2247,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2261,7 +2261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2275,7 +2275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2289,7 +2289,7 @@
       "notes": "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.\nMultiple entry e-Visa is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2303,7 +2303,7 @@
       "notes": "Obtainable online.\nPrinted visa authorization must be presented at the time of travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2317,7 +2317,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2331,7 +2331,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2345,7 +2345,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2359,7 +2359,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2373,7 +2373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2387,21 +2387,21 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
       "destination": "TH",
       "destination_name": "Thailand",
       "area": null,
-      "status": "visa_free",
+      "status": "evisa",
       "alternative_statuses": [],
       "allowed_stay_days": 60,
       "allowed_stay_raw": "60 days",
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2415,7 +2415,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2429,7 +2429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2443,7 +2443,7 @@
       "notes": "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2457,7 +2457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2471,7 +2471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2485,7 +2485,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2499,7 +2499,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2513,7 +2513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2529,7 +2529,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2543,7 +2543,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2557,7 +2557,7 @@
       "notes": "Determined at the port of entry.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2571,7 +2571,7 @@
       "notes": "Certain Colombian Government officials may be denied entry. Colombian citizens with valid U.S. visas may enter the United States with enhanced scrutiny.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2585,7 +2585,7 @@
       "notes": "Entry is allowed with a valid Colombian identity card.\nColombians can live and work legally in Uruguay under the Mercosur (and Associated Members) immigration agreement with no requirement other than being a citizen at birth or a naturalized citizen for over 5 years, and passing a background check.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2599,7 +2599,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2613,7 +2613,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2627,7 +2627,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2641,7 +2641,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2655,7 +2655,7 @@
       "notes": "e-Visa is valid for 90 days and multiple entry.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2669,7 +2669,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2683,7 +2683,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2697,21 +2697,21 @@
       "notes": "Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
       "destination": "ZA",
       "destination_name": "South Africa",
       "area": null,
-      "status": "visa_required",
+      "status": "eta",
       "alternative_statuses": [],
-      "allowed_stay_days": null,
-      "allowed_stay_raw": null,
-      "notes": null,
+      "allowed_stay_days": 90,
+      "allowed_stay_raw": "90 days",
+      "notes": "The ETA is valid for up to 6 months, allows multiple entries, and each stay is limited to 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2727,7 +2727,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     },
     {
       "passport": "CO",
@@ -2741,7 +2741,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1372507812"
+      "source_revision": "1388996360"
     }
   ]
 }
