@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-07T15:37:09.581271+00:00",
+  "generated_at": "2026-12-14T21:02:42.464765+00:00",
   "disclaimer": "Visa data is community-sourced from Wikipedia and may be incomplete, outdated or wrong. Always verify entry requirements with the official embassy or government source of the destination before travelling.",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -19,19 +19,19 @@
       "file": "passports/AE.json",
       "source_title": "Visa requirements for Emirati citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Emirati_citizens",
-      "source_revision": "1388430525",
-      "source_timestamp": "2026-11-28T04:40:28Z",
+      "source_revision": "1391111967",
+      "source_timestamp": "2026-12-12T11:38:10Z",
       "record_count": 250,
-      "last_changed": "2026-11-30T15:37:49.340180+00:00"
+      "last_changed": "2026-12-14T21:01:13.463982+00:00"
     },
     "AF": {
       "file": "passports/AF.json",
       "source_title": "Visa requirements for Afghan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Afghan_citizens",
-      "source_revision": "1376547486",
-      "source_timestamp": "2026-09-24T21:10:00Z",
+      "source_revision": "1391309524",
+      "source_timestamp": "2026-12-13T14:53:37Z",
       "record_count": 241,
-      "last_changed": "2026-11-11T14:49:17.747194+00:00"
+      "last_changed": "2026-12-14T21:00:40.408753+00:00"
     },
     "AG": {
       "file": "passports/AG.json",
@@ -55,10 +55,10 @@
       "file": "passports/AM.json",
       "source_title": "Visa requirements for Armenian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Armenian_citizens",
-      "source_revision": "1380688618",
-      "source_timestamp": "2026-10-17T07:24:46Z",
+      "source_revision": "1391309679",
+      "source_timestamp": "2026-12-13T14:54:54Z",
       "record_count": 204,
-      "last_changed": "2026-11-30T15:37:02.292082+00:00"
+      "last_changed": "2026-12-14T21:00:44.402082+00:00"
     },
     "AO": {
       "file": "passports/AO.json",
@@ -100,10 +100,10 @@
       "file": "passports/AZ.json",
       "source_title": "Visa requirements for Azerbaijani citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Azerbaijani_citizens",
-      "source_revision": "1378047507",
-      "source_timestamp": "2026-10-02T17:19:23Z",
+      "source_revision": "1391309806",
+      "source_timestamp": "2026-12-13T14:56:00Z",
       "record_count": 203,
-      "last_changed": "2026-11-30T15:37:05.313065+00:00"
+      "last_changed": "2026-12-14T21:00:45.424539+00:00"
     },
     "BA": {
       "file": "passports/BA.json",
@@ -127,10 +127,10 @@
       "file": "passports/BD.json",
       "source_title": "Visa requirements for Bangladeshi citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bangladeshi_citizens",
-      "source_revision": "1370800580",
-      "source_timestamp": "2026-08-23T04:14:34Z",
+      "source_revision": "1391309983",
+      "source_timestamp": "2026-12-13T14:57:28Z",
       "record_count": 194,
-      "last_changed": "2026-11-11T14:49:30.733431+00:00"
+      "last_changed": "2026-12-14T21:00:47.423998+00:00"
     },
     "BE": {
       "file": "passports/BE.json",
@@ -163,10 +163,10 @@
       "file": "passports/BH.json",
       "source_title": "Visa requirements for Bahraini citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bahraini_citizens",
-      "source_revision": "1389062207",
-      "source_timestamp": "2026-12-01T16:20:05Z",
+      "source_revision": "1391140200",
+      "source_timestamp": "2026-12-12T16:35:32Z",
       "record_count": 258,
-      "last_changed": "2026-12-07T15:33:57.491552+00:00"
+      "last_changed": "2026-12-14T21:00:46.438170+00:00"
     },
     "BI": {
       "file": "passports/BI.json",
@@ -190,19 +190,19 @@
       "file": "passports/BN.json",
       "source_title": "Visa requirements for Bruneian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bruneian_citizens",
-      "source_revision": "1384098300",
-      "source_timestamp": "2026-11-06T15:50:57Z",
+      "source_revision": "1391310364",
+      "source_timestamp": "2026-12-13T15:00:46Z",
       "record_count": 262,
-      "last_changed": "2026-11-11T14:49:42.789517+00:00"
+      "last_changed": "2026-12-14T21:00:53.442738+00:00"
     },
     "BO": {
       "file": "passports/BO.json",
       "source_title": "Visa requirements for Bolivian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bolivian_citizens",
-      "source_revision": "1356519429",
-      "source_timestamp": "2026-05-28T07:04:17Z",
+      "source_revision": "1391137548",
+      "source_timestamp": "2026-12-12T16:15:00Z",
       "record_count": 193,
-      "last_changed": "2026-11-30T15:37:15.324519+00:00"
+      "last_changed": "2026-12-14T21:00:50.438809+00:00"
     },
     "BR": {
       "file": "passports/BR.json",
@@ -226,10 +226,10 @@
       "file": "passports/BT.json",
       "source_title": "Visa requirements for Bhutanese citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Bhutanese_citizens",
-      "source_revision": "1373358597",
-      "source_timestamp": "2026-09-05T15:24:59Z",
+      "source_revision": "1391310114",
+      "source_timestamp": "2026-12-13T14:58:38Z",
       "record_count": 193,
-      "last_changed": "2026-11-11T14:49:36.798334+00:00"
+      "last_changed": "2026-12-14T21:00:49.416132+00:00"
     },
     "BW": {
       "file": "passports/BW.json",
@@ -253,10 +253,10 @@
       "file": "passports/BZ.json",
       "source_title": "Visa requirements for Belizean citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Belizean_citizens",
-      "source_revision": "1344952795",
-      "source_timestamp": "2026-03-23T13:52:52Z",
+      "source_revision": "1391071816",
+      "source_timestamp": "2026-12-12T05:15:53Z",
       "record_count": 260,
-      "last_changed": "2026-11-11T14:49:34.772804+00:00"
+      "last_changed": "2026-12-14T21:00:48.422879+00:00"
     },
     "CA": {
       "file": "passports/CA.json",
@@ -316,10 +316,10 @@
       "file": "passports/CL.json",
       "source_title": "Visa requirements for Chilean citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Chilean_citizens",
-      "source_revision": "1389044493",
-      "source_timestamp": "2026-12-01T13:36:31Z",
+      "source_revision": "1391307441",
+      "source_timestamp": "2026-12-13T14:36:00Z",
       "record_count": 270,
-      "last_changed": "2026-12-07T15:34:21.402111+00:00"
+      "last_changed": "2026-12-14T21:00:59.462714+00:00"
     },
     "CM": {
       "file": "passports/CM.json",
@@ -343,28 +343,28 @@
       "file": "passports/CO.json",
       "source_title": "Visa requirements for Colombian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Colombian_citizens",
-      "source_revision": "1388996360",
-      "source_timestamp": "2026-12-01T07:19:27Z",
+      "source_revision": "1391307596",
+      "source_timestamp": "2026-12-13T14:37:17Z",
       "record_count": 193,
-      "last_changed": "2026-12-07T15:34:26.086896+00:00"
+      "last_changed": "2026-12-14T21:01:01.411894+00:00"
     },
     "CR": {
       "file": "passports/CR.json",
       "source_title": "Visa requirements for Costa Rican citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Costa_Rican_citizens",
-      "source_revision": "1370442407",
-      "source_timestamp": "2026-08-21T03:46:13Z",
+      "source_revision": "1391307734",
+      "source_timestamp": "2026-12-13T14:38:25Z",
       "record_count": 248,
-      "last_changed": "2026-11-11T14:49:58.781255+00:00"
+      "last_changed": "2026-12-14T21:01:03.415262+00:00"
     },
     "CU": {
       "file": "passports/CU.json",
       "source_title": "Visa requirements for Cuban citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Cuban_citizens",
-      "source_revision": "1361947552",
-      "source_timestamp": "2026-07-01T00:47:13Z",
+      "source_revision": "1391137280",
+      "source_timestamp": "2026-12-12T16:12:57Z",
       "record_count": 198,
-      "last_changed": "2026-11-11T14:50:00.681038+00:00"
+      "last_changed": "2026-12-14T21:01:05.395585+00:00"
     },
     "CV": {
       "file": "passports/CV.json",
@@ -379,10 +379,10 @@
       "file": "passports/CY.json",
       "source_title": "Visa requirements for Cypriot citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Cypriot_citizens",
-      "source_revision": "1389062798",
-      "source_timestamp": "2026-12-01T16:24:56Z",
+      "source_revision": "1391137057",
+      "source_timestamp": "2026-12-12T16:11:15Z",
       "record_count": 193,
-      "last_changed": "2026-12-07T15:34:33.347242+00:00"
+      "last_changed": "2026-12-14T21:01:06.432339+00:00"
     },
     "CZ": {
       "file": "passports/CZ.json",
@@ -433,28 +433,28 @@
       "file": "passports/DO.json",
       "source_title": "Visa requirements for Dominican Republic citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Dominican_Republic_citizens",
-      "source_revision": "1385488826",
-      "source_timestamp": "2026-11-13T14:50:32Z",
+      "source_revision": "1391111510",
+      "source_timestamp": "2026-12-12T11:30:41Z",
       "record_count": 255,
-      "last_changed": "2026-11-16T12:51:11.310703+00:00"
+      "last_changed": "2026-12-14T21:01:10.423358+00:00"
     },
     "DZ": {
       "file": "passports/DZ.json",
       "source_title": "Visa requirements for Algerian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Algerian_citizens",
-      "source_revision": "1386300614",
-      "source_timestamp": "2026-11-17T20:33:24Z",
+      "source_revision": "1391072630",
+      "source_timestamp": "2026-12-12T05:24:39Z",
       "record_count": 240,
-      "last_changed": "2026-11-23T14:48:06.862479+00:00"
+      "last_changed": "2026-12-14T21:00:42.445883+00:00"
     },
     "EC": {
       "file": "passports/EC.json",
       "source_title": "Visa requirements for Ecuadorian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Ecuadorian_citizens",
-      "source_revision": "1356522445",
-      "source_timestamp": "2026-05-28T07:48:17Z",
+      "source_revision": "1391284634",
+      "source_timestamp": "2026-12-13T11:09:13Z",
       "record_count": 193,
-      "last_changed": "2026-11-11T14:50:09.680392+00:00"
+      "last_changed": "2026-12-14T21:01:12.392729+00:00"
     },
     "EE": {
       "file": "passports/EE.json",
@@ -478,10 +478,10 @@
       "file": "passports/ER.json",
       "source_title": "Visa requirements for Eritrean citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1373603131",
-      "source_timestamp": "2026-09-06T21:25:08Z",
+      "source_revision": "1390903970",
+      "source_timestamp": "2026-12-11T10:46:10Z",
       "record_count": 240,
-      "last_changed": "2026-11-11T14:50:13.748436+00:00"
+      "last_changed": "2026-12-14T21:01:15.431928+00:00"
     },
     "ES": {
       "file": "passports/ES.json",
@@ -514,10 +514,10 @@
       "file": "passports/FJ.json",
       "source_title": "Visa requirements for Fijian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Fijian_citizens",
-      "source_revision": "1380599856",
-      "source_timestamp": "2026-10-16T19:06:29Z",
+      "source_revision": "1391136591",
+      "source_timestamp": "2026-12-12T16:07:35Z",
       "record_count": 240,
-      "last_changed": "2026-11-11T14:50:16.782992+00:00"
+      "last_changed": "2026-12-14T21:01:17.419856+00:00"
     },
     "FM": {
       "file": "passports/FM.json",
@@ -622,10 +622,10 @@
       "file": "passports/GT.json",
       "source_title": "Visa requirements for Guatemalan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Guatemalan_citizens",
-      "source_revision": "1366879437",
-      "source_timestamp": "2026-07-30T18:46:16Z",
+      "source_revision": "1391307905",
+      "source_timestamp": "2026-12-13T14:39:44Z",
       "record_count": 262,
-      "last_changed": "2026-11-11T14:50:26.789769+00:00"
+      "last_changed": "2026-12-14T21:01:22.426110+00:00"
     },
     "GW": {
       "file": "passports/GW.json",
@@ -640,10 +640,10 @@
       "file": "passports/GY.json",
       "source_title": "Visa requirements for Guyanese citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Guyanese_citizens",
-      "source_revision": "1386862382",
-      "source_timestamp": "2026-11-21T02:16:49Z",
+      "source_revision": "1391308520",
+      "source_timestamp": "2026-12-13T14:44:44Z",
       "record_count": 193,
-      "last_changed": "2026-11-23T14:48:13.845348+00:00"
+      "last_changed": "2026-12-14T21:01:25.397831+00:00"
     },
     "HK": {
       "file": "passports/HK.json",
@@ -658,28 +658,28 @@
       "file": "passports/HN.json",
       "source_title": "Visa requirements for Honduran citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Honduran_citizens",
-      "source_revision": "1388428643",
-      "source_timestamp": "2026-11-28T04:29:18Z",
+      "source_revision": "1391308038",
+      "source_timestamp": "2026-12-13T14:40:43Z",
       "record_count": 248,
-      "last_changed": "2026-11-30T15:38:09.328029+00:00"
+      "last_changed": "2026-12-14T21:01:27.417416+00:00"
     },
     "HR": {
       "file": "passports/HR.json",
       "source_title": "Visa requirements for Croatian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Croatian_citizens",
-      "source_revision": "1389062792",
-      "source_timestamp": "2026-12-01T16:24:53Z",
+      "source_revision": "1390721370",
+      "source_timestamp": "2026-12-10T17:13:53Z",
       "record_count": 259,
-      "last_changed": "2026-12-07T15:34:31.377382+00:00"
+      "last_changed": "2026-12-14T21:01:04.461103+00:00"
     },
     "HT": {
       "file": "passports/HT.json",
       "source_title": "Visa requirements for Haitian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Haitian_citizens",
-      "source_revision": "1380460234",
-      "source_timestamp": "2026-10-15T20:55:25Z",
+      "source_revision": "1391138044",
+      "source_timestamp": "2026-12-12T16:19:30Z",
       "record_count": 196,
-      "last_changed": "2026-11-11T14:50:30.744907+00:00"
+      "last_changed": "2026-12-14T21:01:26.410280+00:00"
     },
     "HU": {
       "file": "passports/HU.json",
@@ -694,10 +694,10 @@
       "file": "passports/ID.json",
       "source_title": "Visa requirements for Indonesian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Indonesian_citizens",
-      "source_revision": "1384060342",
-      "source_timestamp": "2026-11-06T09:50:33Z",
+      "source_revision": "1391138946",
+      "source_timestamp": "2026-12-12T16:26:50Z",
       "record_count": 193,
-      "last_changed": "2026-11-30T15:38:13.343220+00:00"
+      "last_changed": "2026-12-14T21:01:28.442260+00:00"
     },
     "IE": {
       "file": "passports/IE.json",
@@ -766,10 +766,10 @@
       "file": "passports/JM.json",
       "source_title": "Visa requirements for Jamaican citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Jamaican_citizens",
-      "source_revision": "1380459702",
-      "source_timestamp": "2026-10-15T20:51:33Z",
+      "source_revision": "1391308331",
+      "source_timestamp": "2026-12-13T14:43:05Z",
       "record_count": 267,
-      "last_changed": "2026-11-11T14:50:41.782842+00:00"
+      "last_changed": "2026-12-14T21:01:33.444472+00:00"
     },
     "JO": {
       "file": "passports/JO.json",
@@ -802,19 +802,19 @@
       "file": "passports/KG.json",
       "source_title": "Visa requirements for Kyrgyzstani citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Kyrgyzstani_citizens",
-      "source_revision": "1348385758",
-      "source_timestamp": "2026-04-12T11:14:54Z",
+      "source_revision": "1391305207",
+      "source_timestamp": "2026-12-13T14:17:15Z",
       "record_count": 193,
-      "last_changed": "2026-11-11T14:50:48.733790+00:00"
+      "last_changed": "2026-12-14T21:01:39.398166+00:00"
     },
     "KH": {
       "file": "passports/KH.json",
       "source_title": "Visa requirements for Cambodian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Cambodian_citizens",
-      "source_revision": "1376802160",
-      "source_timestamp": "2026-09-26T08:28:26Z",
+      "source_revision": "1391310494",
+      "source_timestamp": "2026-12-13T15:01:40Z",
       "record_count": 265,
-      "last_changed": "2026-11-11T14:49:46.806931+00:00"
+      "last_changed": "2026-12-14T21:00:54.440407+00:00"
     },
     "KI": {
       "file": "passports/KI.json",
@@ -829,10 +829,10 @@
       "file": "passports/KM.json",
       "source_title": "Visa requirements for Comorian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Comorian_citizens",
-      "source_revision": "1376552207",
-      "source_timestamp": "2026-09-24T21:55:13Z",
+      "source_revision": "1390893000",
+      "source_timestamp": "2026-12-11T09:43:56Z",
       "record_count": 240,
-      "last_changed": "2026-11-11T14:49:57.841819+00:00"
+      "last_changed": "2026-12-14T21:01:02.416913+00:00"
     },
     "KN": {
       "file": "passports/KN.json",
@@ -874,10 +874,10 @@
       "file": "passports/KZ.json",
       "source_title": "Visa requirements for Kazakhstani citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Kazakhstani_citizens",
-      "source_revision": "1381534352",
-      "source_timestamp": "2026-10-23T03:53:29Z",
+      "source_revision": "1391304828",
+      "source_timestamp": "2026-12-13T14:13:52Z",
       "record_count": 193,
-      "last_changed": "2026-11-30T15:38:23.318180+00:00"
+      "last_changed": "2026-12-14T21:01:36.438678+00:00"
     },
     "LA": {
       "file": "passports/LA.json",
@@ -973,10 +973,10 @@
       "file": "passports/LY.json",
       "source_title": "Visa requirements for Libyan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Libyan_citizens",
-      "source_revision": "1381708515",
-      "source_timestamp": "2026-10-24T07:47:14Z",
+      "source_revision": "1390285383",
+      "source_timestamp": "2026-12-08T16:27:38Z",
       "record_count": 240,
-      "last_changed": "2026-11-11T14:50:54.743272+00:00"
+      "last_changed": "2026-12-14T21:01:43.436693+00:00"
     },
     "MA": {
       "file": "passports/MA.json",
@@ -1063,10 +1063,10 @@
       "file": "passports/MN.json",
       "source_title": "Visa requirements for Mongolian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Mongolian_citizens",
-      "source_revision": "1380459966",
-      "source_timestamp": "2026-10-15T20:53:13Z",
+      "source_revision": "1391139673",
+      "source_timestamp": "2026-12-12T16:32:19Z",
       "record_count": 203,
-      "last_changed": "2026-11-11T14:51:10.791982+00:00"
+      "last_changed": "2026-12-14T21:01:53.398386+00:00"
     },
     "MO": {
       "file": "passports/MO.json",
@@ -1117,19 +1117,19 @@
       "file": "passports/MW.json",
       "source_title": "Visa requirements for Malawian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Malawian_citizens",
-      "source_revision": "1370373625",
-      "source_timestamp": "2026-08-20T19:26:37Z",
+      "source_revision": "1390446448",
+      "source_timestamp": "2026-12-09T10:56:37Z",
       "record_count": 240,
-      "last_changed": "2026-11-11T14:50:59.732744+00:00"
+      "last_changed": "2026-12-14T21:01:45.439494+00:00"
     },
     "MX": {
       "file": "passports/MX.json",
       "source_title": "Visa requirements for Mexican citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Mexican_citizens",
-      "source_revision": "1367878859",
-      "source_timestamp": "2026-08-05T19:09:16Z",
+      "source_revision": "1391112946",
+      "source_timestamp": "2026-12-12T11:51:39Z",
       "record_count": 248,
-      "last_changed": "2026-11-30T15:38:47.351745+00:00"
+      "last_changed": "2026-12-14T21:01:51.463379+00:00"
     },
     "MY": {
       "file": "passports/MY.json",
@@ -1180,10 +1180,10 @@
       "file": "passports/NI.json",
       "source_title": "Visa requirements for Nicaraguan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Nicaraguan_citizens",
-      "source_revision": "1379877963",
-      "source_timestamp": "2026-10-12T11:55:17Z",
+      "source_revision": "1391137772",
+      "source_timestamp": "2026-12-12T16:17:02Z",
       "record_count": 196,
-      "last_changed": "2026-11-11T14:51:20.693704+00:00"
+      "last_changed": "2026-12-14T21:01:58.402128+00:00"
     },
     "NL": {
       "file": "passports/NL.json",
@@ -1234,10 +1234,10 @@
       "file": "passports/OM.json",
       "source_title": "Visa requirements for Omani citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Omani_citizens",
-      "source_revision": "1389045396",
-      "source_timestamp": "2026-12-01T13:45:28Z",
+      "source_revision": "1391111657",
+      "source_timestamp": "2026-12-12T11:33:09Z",
       "record_count": 204,
-      "last_changed": "2026-12-07T15:36:01.095182+00:00"
+      "last_changed": "2026-12-14T21:02:02.431849+00:00"
     },
     "PA": {
       "file": "passports/PA.json",
@@ -1252,10 +1252,10 @@
       "file": "passports/PE.json",
       "source_title": "Visa requirements for Peruvian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Peruvian_citizens",
-      "source_revision": "1389045018",
-      "source_timestamp": "2026-12-01T13:42:03Z",
+      "source_revision": "1391304492",
+      "source_timestamp": "2026-12-13T14:10:51Z",
       "record_count": 193,
-      "last_changed": "2026-12-07T15:36:08.094828+00:00"
+      "last_changed": "2026-12-14T21:02:06.428120+00:00"
     },
     "PG": {
       "file": "passports/PG.json",
@@ -1270,19 +1270,19 @@
       "file": "passports/PH.json",
       "source_title": "Visa requirements for Philippine citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Philippine_citizens",
-      "source_revision": "1387289543",
-      "source_timestamp": "2026-11-23T08:24:04Z",
+      "source_revision": "1391305416",
+      "source_timestamp": "2026-12-13T14:19:27Z",
       "record_count": 264,
-      "last_changed": "2026-11-30T15:39:14.796525+00:00"
+      "last_changed": "2026-12-14T21:02:07.462834+00:00"
     },
     "PK": {
       "file": "passports/PK.json",
       "source_title": "Visa requirements for Pakistani citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Pakistani_citizens",
-      "source_revision": "1381709202",
-      "source_timestamp": "2026-10-24T07:54:35Z",
+      "source_revision": "1391115171",
+      "source_timestamp": "2026-12-12T12:25:12Z",
       "record_count": 240,
-      "last_changed": "2026-11-30T15:39:07.774453+00:00"
+      "last_changed": "2026-12-14T21:02:03.469398+00:00"
     },
     "PL": {
       "file": "passports/PL.json",
@@ -1324,19 +1324,19 @@
       "file": "passports/PY.json",
       "source_title": "Visa requirements for Paraguayan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Paraguayan_citizens",
-      "source_revision": "1373040231",
-      "source_timestamp": "2026-09-03T18:04:00Z",
+      "source_revision": "1391308688",
+      "source_timestamp": "2026-12-13T14:46:12Z",
       "record_count": 198,
-      "last_changed": "2026-11-11T14:51:32.763168+00:00"
+      "last_changed": "2026-12-14T21:02:05.435346+00:00"
     },
     "QA": {
       "file": "passports/QA.json",
       "source_title": "Visa requirements for Qatari citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Qatari_citizens",
-      "source_revision": "1365727565",
-      "source_timestamp": "2026-07-24T02:34:30Z",
+      "source_revision": "1391138480",
+      "source_timestamp": "2026-12-12T16:23:17Z",
       "record_count": 248,
-      "last_changed": "2026-11-30T15:39:17.728034+00:00"
+      "last_changed": "2026-12-14T21:02:08.447170+00:00"
     },
     "RO": {
       "file": "passports/RO.json",
@@ -1360,10 +1360,10 @@
       "file": "passports/RU.json",
       "source_title": "Visa requirements for Russian citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Russian_citizens",
-      "source_revision": "1389816088",
-      "source_timestamp": "2026-12-05T21:45:57Z",
+      "source_revision": "1390678011",
+      "source_timestamp": "2026-12-10T12:36:18Z",
       "record_count": 249,
-      "last_changed": "2026-12-07T15:36:16.439746+00:00"
+      "last_changed": "2026-12-14T21:02:11.517994+00:00"
     },
     "RW": {
       "file": "passports/RW.json",
@@ -1378,10 +1378,10 @@
       "file": "passports/SA.json",
       "source_title": "Visa requirements for Saudi citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Saudi_citizens",
-      "source_revision": "1389062229",
-      "source_timestamp": "2026-12-01T16:20:13Z",
+      "source_revision": "1391139902",
+      "source_timestamp": "2026-12-12T16:33:32Z",
       "record_count": 203,
-      "last_changed": "2026-12-07T15:36:27.178841+00:00"
+      "last_changed": "2026-12-14T21:02:17.421955+00:00"
     },
     "SB": {
       "file": "passports/SB.json",
@@ -1558,10 +1558,10 @@
       "file": "passports/TH.json",
       "source_title": "Visa requirements for Thai citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Thai_citizens",
-      "source_revision": "1383574218",
-      "source_timestamp": "2026-11-03T12:29:00Z",
+      "source_revision": "1391285161",
+      "source_timestamp": "2026-12-13T11:14:18Z",
       "record_count": 261,
-      "last_changed": "2026-11-30T15:39:53.747346+00:00"
+      "last_changed": "2026-12-14T21:02:29.448621+00:00"
     },
     "TJ": {
       "file": "passports/TJ.json",
@@ -1576,10 +1576,10 @@
       "file": "passports/TL.json",
       "source_title": "Visa requirements for East Timorese citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_East_Timorese_citizens",
-      "source_revision": "1388404166",
-      "source_timestamp": "2026-11-28T01:43:24Z",
+      "source_revision": "1391310623",
+      "source_timestamp": "2026-12-13T15:02:37Z",
       "record_count": 236,
-      "last_changed": "2026-11-30T15:37:46.345352+00:00"
+      "last_changed": "2026-12-14T21:01:11.411420+00:00"
     },
     "TM": {
       "file": "passports/TM.json",
@@ -1612,19 +1612,19 @@
       "file": "passports/TR.json",
       "source_title": "Visa requirements for Turkish citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens",
-      "source_revision": "1389868650",
-      "source_timestamp": "2026-12-06T05:05:24Z",
+      "source_revision": "1391138288",
+      "source_timestamp": "2026-12-12T16:21:50Z",
       "record_count": 193,
-      "last_changed": "2026-12-07T15:36:55.549519+00:00"
+      "last_changed": "2026-12-14T21:02:33.438608+00:00"
     },
     "TT": {
       "file": "passports/TT.json",
       "source_title": "Visa requirements for Trinidad and Tobago citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Trinidad_and_Tobago_citizens",
-      "source_revision": "1384576032",
-      "source_timestamp": "2026-11-08T23:27:59Z",
+      "source_revision": "1391309013",
+      "source_timestamp": "2026-12-13T14:49:08Z",
       "record_count": 266,
-      "last_changed": "2026-11-11T14:52:16.798739+00:00"
+      "last_changed": "2026-12-14T21:02:31.464829+00:00"
     },
     "TV": {
       "file": "passports/TV.json",
@@ -1639,10 +1639,10 @@
       "file": "passports/TW.json",
       "source_title": "Visa requirements for Taiwanese citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Taiwanese_citizens",
-      "source_revision": "1385800009",
-      "source_timestamp": "2026-11-15T07:21:26Z",
+      "source_revision": "1390461861",
+      "source_timestamp": "2026-12-09T13:28:46Z",
       "record_count": 240,
-      "last_changed": "2026-11-16T12:51:18.334452+00:00"
+      "last_changed": "2026-12-14T21:02:27.522648+00:00"
     },
     "TZ": {
       "file": "passports/TZ.json",
@@ -1675,28 +1675,28 @@
       "file": "passports/US.json",
       "source_title": "Visa requirements for United States citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_United_States_citizens",
-      "source_revision": "1389757113",
-      "source_timestamp": "2026-12-05T13:28:52Z",
+      "source_revision": "1391297295",
+      "source_timestamp": "2026-12-13T13:09:52Z",
       "record_count": 275,
-      "last_changed": "2026-12-07T15:37:00.726623+00:00"
+      "last_changed": "2026-12-14T21:02:37.608395+00:00"
     },
     "UY": {
       "file": "passports/UY.json",
       "source_title": "Visa requirements for Uruguayan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uruguayan_citizens",
-      "source_revision": "1389045137",
-      "source_timestamp": "2026-12-01T13:42:57Z",
+      "source_revision": "1391309296",
+      "source_timestamp": "2026-12-13T14:51:26Z",
       "record_count": 266,
-      "last_changed": "2026-12-07T15:37:01.594956+00:00"
+      "last_changed": "2026-12-14T21:02:38.451791+00:00"
     },
     "UZ": {
       "file": "passports/UZ.json",
       "source_title": "Visa requirements for Uzbekistan citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456",
-      "source_timestamp": "2026-10-27T11:58:22Z",
+      "source_revision": "1391305662",
+      "source_timestamp": "2026-12-13T14:21:36Z",
       "record_count": 197,
-      "last_changed": "2026-10-30T10:54:17.844372+00:00"
+      "last_changed": "2026-12-14T21:02:39.415547+00:00"
     },
     "VA": {
       "file": "passports/VA.json",

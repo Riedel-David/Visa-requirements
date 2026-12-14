@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "UZ",
   "source_title": "Visa requirements for Uzbekistan citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-  "source_revision": "1382225456",
-  "source_timestamp": "2026-10-27T11:58:22Z",
-  "generated_at": "2026-10-30T10:54:17.844372+00:00",
+  "source_revision": "1391305662",
+  "source_timestamp": "2026-12-13T14:21:36Z",
+  "generated_at": "2026-12-14T21:02:39.415547+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "90 days within any 365-day period.\nAlthough officially no visa is required, at least a Double Entry Schengen visa is required to enter Andorra since it has no own airport facility.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -35,7 +35,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -49,7 +49,7 @@
       "notes": "Not eligible for the e-Visa program available to most nationalities.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -77,7 +77,7 @@
       "notes": "Visa is not required for Holders of a valid multiple-entry Schengen, UK or US visa has been previously used once or residence permit of Ireland, Schengen, UK, US or UAE 10 years.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -91,7 +91,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -133,7 +133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -147,7 +147,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -175,7 +175,7 @@
       "notes": "Valid multiple entry visa holders and residents of the European Union, Schengen Area member states, and United States of America can enter Bosnia and Herzegovina without a visa for a maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -217,7 +217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -245,7 +245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -261,7 +261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -275,7 +275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -289,7 +289,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -303,7 +303,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -317,7 +317,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -331,7 +331,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -345,7 +345,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -359,7 +359,7 @@
       "notes": "Visa fee is USD 40 per person and visa application may be processed within 5 business days with duration of stay of 90 days.\ne-Visa applicant is also subject to pay Sustainable Development Fee",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -373,7 +373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -387,7 +387,7 @@
       "notes": "Unlimited",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -401,7 +401,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -415,7 +415,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -429,7 +429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -443,7 +443,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -457,7 +457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -471,7 +471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -485,7 +485,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -499,7 +499,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -513,7 +513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -527,7 +527,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -541,7 +541,7 @@
       "notes": "The duration of stay is 30 days at a time, no more than 90 days within any 180 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -555,7 +555,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -569,7 +569,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -583,7 +583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -597,7 +597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -611,7 +611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -625,7 +625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -639,7 +639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -653,7 +653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -667,7 +667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -681,7 +681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -695,7 +695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -709,7 +709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -723,7 +723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -737,7 +737,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -751,7 +751,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -765,7 +765,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -779,7 +779,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -793,7 +793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -807,7 +807,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -821,7 +821,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -835,7 +835,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -849,7 +849,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -863,7 +863,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -877,7 +877,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -891,7 +891,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -905,21 +905,21 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
       "destination": "GH",
       "destination_name": "Ghana",
       "area": null,
-      "status": "visa_required",
+      "status": "evisa",
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -933,7 +933,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -947,7 +947,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -961,7 +961,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -975,7 +975,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -989,7 +989,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1003,7 +1003,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1017,7 +1017,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1031,7 +1031,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1045,7 +1045,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1059,7 +1059,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1073,7 +1073,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1087,7 +1087,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1101,7 +1101,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1115,7 +1115,7 @@
       "notes": "Visa waiver for UK 'C' visa holders until October 2021. Entry permitted only if first point of entry to the Common Travel Area is in the UK.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1129,7 +1129,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1143,7 +1143,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1157,7 +1157,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1171,7 +1171,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1185,7 +1185,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1199,7 +1199,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1213,7 +1213,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1227,7 +1227,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1241,7 +1241,7 @@
       "notes": "Eligible for an e-Visa if residing in one these countries : Australia, Brazil, Cambodia, Canada, India, Saudi Arabia, Singapore, South Africa, Taiwan, United Arab Emirates, United Kingdom, United States.\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1255,7 +1255,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1269,7 +1269,7 @@
       "notes": "May enter with ID Card",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1285,7 +1285,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1299,7 +1299,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1313,7 +1313,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1327,7 +1327,7 @@
       "notes": "Visa obtainable online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1341,7 +1341,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1355,7 +1355,7 @@
       "notes": "Multiple-Entry Visa may be granted to whom entered South Korea 4 or more times within the last 2 years, or 10 or more visits in total (one of those 10 visits should be within the last 2 years).\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1369,7 +1369,7 @@
       "notes": "e-Visa can be obtained for holders of a Residence Permit issued by a GCC member state under the following conditions:\nTo be 18 years old and over.\nThe residence permit for a GCC state must be valid for at least another 3 months.\nTo be accompanied by the sponsor of the residence permit if the sponsor is an individual.\nDoes not apply to holders of a GCC Student Visa and Non-Skilled Worker Visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1383,7 +1383,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1397,7 +1397,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1411,7 +1411,7 @@
       "notes": "1 month extendable for 2 additional months\nGranted free of charge at Beirut International Airport or any other port of entry if there is no Israeli visa or seal, holding a telephone number, an address in Lebanon, and a non refundable return or circle trip ticket.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1425,7 +1425,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1439,7 +1439,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1455,7 +1455,7 @@
       "notes": "Electronic Travel Authorization can also be obtained on arrival.\n30 days extendable to 6 months.\nThe standard visitor visa allows a stay of 60 days within any 6-month period.\nVisa fees (for Standard visitor visa):\n* SAARC - USD 35\n* Non SAARC - USD 75\ne-Visa categories will be charged an additional USD 18.50 service fee.\nIf transiting from any of the Sri Lankan airports, An e-Visa is exempted (2 day transit period).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1469,7 +1469,7 @@
       "notes": "Must apply online for the visa on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1483,7 +1483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1497,7 +1497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1511,7 +1511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1553,7 +1553,7 @@
       "notes": "May apply for an e-Visa if holding a valid visa or a residency document issued by one of the following countries: Schengen Area, Australia, Canada, Ireland, New Zealand, United Kingdom, United States a residency document issued by Cyprus, Japan, United Arab Emirates.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1567,7 +1567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1581,7 +1581,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1595,7 +1595,7 @@
       "notes": "Visa not required for holders of a valid Australia, Japan, Canada, New Zealand, Ireland, US, UK or a Schengen Visa.\nHolders of residence permit in the United Arab Emirates may enter, in Montenegro for a duration of 10 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1611,7 +1611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1625,7 +1625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1639,7 +1639,7 @@
       "notes": "Visa is not required for stays upto 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1653,7 +1653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1667,7 +1667,7 @@
       "notes": "eVisa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.\neVisa is available for tourism only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1681,7 +1681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1695,7 +1695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1709,7 +1709,7 @@
       "notes": "Available at Nouakchott–Oumtounsy International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1723,7 +1723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1737,7 +1737,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1751,7 +1751,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1765,7 +1765,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1779,7 +1779,7 @@
       "notes": "Holders of permanent residence permit in the United States or Canada (Green Card and Permanent Resident Card holders, respectively) can make business and tourist trips to Mexico without visas if the duration of the trip does not exceed 6 months. At the point of entry into Mexico, they fill out only the FMTTV form and present a valid Uzbek passport and permanent resident card of the United States or Canada.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1793,7 +1793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1809,7 +1809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1823,7 +1823,7 @@
       "notes": "Cost N$1600 - 88$",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1837,7 +1837,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1851,7 +1851,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1865,7 +1865,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1879,7 +1879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1893,7 +1893,7 @@
       "notes": "The Norwegian authorities do not require a visa for entry to Svalbard, but if you are required to have a visa to Norway/Schengen, you must have a visa if you travel via Norway/Schengen on your way to or from Svalbard. It is important to ensure that you get permission for two entries in your visa in order to be able to return to the Schengen area (mainland Norway) after your stay in Svalbard.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1909,7 +1909,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1923,7 +1923,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1937,7 +1937,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1951,7 +1951,7 @@
       "notes": "Diplomatic, service and standard passports with the former USSR symbol issued in Uzbekistan are unacceptable, and visas will not be endorsed in them.\nHolders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1965,7 +1965,7 @@
       "notes": "Holders of a GCC state resident permit can get a 28 days visa on arrival that costs 5 Omani Riyals.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1979,7 +1979,7 @@
       "notes": "Visa is not required for holders of a multiple-entry visa valid for at least 6 months at the time of entry or permanent residency issued by Australia, Canada, European Union, Japan, Singapore, South Korea, US, UK.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -1993,7 +1993,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2007,7 +2007,7 @@
       "notes": "May apply for an e-visa under the type of \"Tourist - Own Itinerary\".",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2021,7 +2021,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2035,7 +2035,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2049,7 +2049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2063,7 +2063,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2077,7 +2077,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2091,7 +2091,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2105,7 +2105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2119,7 +2119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2133,7 +2133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2147,7 +2147,7 @@
       "notes": "90 days within one calendar year period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2161,7 +2161,7 @@
       "notes": "Can also be entered on an East Africa tourist visa issued by Kenya or Uganda",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2177,7 +2177,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2191,7 +2191,7 @@
       "notes": "Visa on arrival if holding pre-arranged visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2205,7 +2205,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2219,7 +2219,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2233,7 +2233,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2247,7 +2247,7 @@
       "notes": "96 hour Transit Visa can be obtained on arrival provided that holding confirmed onward plane tickets to a third country and a visa for the third country, passport validity for 6 months and in flights departing within 96 hours.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2261,7 +2261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2275,7 +2275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2289,7 +2289,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2303,7 +2303,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2317,7 +2317,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2331,7 +2331,7 @@
       "notes": "All visitors must have an approved Electronic Visa (eTAS) before the start of their journey.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2345,7 +2345,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2359,7 +2359,7 @@
       "notes": "Obtainable online\nPrinted visa authorization must be presented at the time of travel",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2373,7 +2373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2387,7 +2387,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2401,7 +2401,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2415,7 +2415,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2429,7 +2429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2443,7 +2443,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2457,7 +2457,7 @@
       "notes": "Thailand launched digital arrival card(TDAC) for visitors starting from May st 2025 that could be filled up to 3 days before the arrival date. Thailand cancelled visa free regime for Uzbekistan starting from September 15, 2026",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2471,7 +2471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2485,7 +2485,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2499,7 +2499,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2513,7 +2513,7 @@
       "notes": "Visa not required for tourist groups organised by a travel agency.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2527,7 +2527,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2541,7 +2541,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2555,7 +2555,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2569,7 +2569,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2583,7 +2583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2597,7 +2597,7 @@
       "notes": "90 days within any 180 day period",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2613,7 +2613,7 @@
       "notes": "May apply online.\nVisa fee is 50 USD.\nCan also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2627,7 +2627,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2641,7 +2641,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2655,7 +2655,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2669,7 +2669,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2683,7 +2683,7 @@
       "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2697,7 +2697,7 @@
       "notes": "Visa free for 30 days when visiting Phú Quốc",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2711,7 +2711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2725,7 +2725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2739,7 +2739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2753,7 +2753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2767,7 +2767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     },
     {
       "passport": "UZ",
@@ -2783,7 +2783,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Uzbekistan_citizens",
-      "source_revision": "1382225456"
+      "source_revision": "1391305662"
     }
   ]
 }
