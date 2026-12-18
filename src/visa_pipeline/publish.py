@@ -388,8 +388,8 @@ def write_report(
         if summary.get("held"):
             f.write(f"## Held flips to visa_free ({len(summary['held'])})\n\n")
             for h in summary["held"]:
-                area = f" ({h['area']})" if h.get("area") else ""
-                f.write(f"- **{h['passport']}** > {h['destination']}{area}: "
+                area = f" ({md_item(h['area'])})" if h.get("area") else ""
+                f.write(f"- **{md_item(h['passport'])}** > {md_item(h['destination'])}{area}: "
                         f"published {h['published_status']}, held {h['held_status']}, "
                         f"first seen {h['first_seen']}\n")
             f.write("\n")

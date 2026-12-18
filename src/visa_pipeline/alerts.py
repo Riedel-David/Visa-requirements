@@ -44,6 +44,7 @@ def md_item(text: Any) -> str:
     for ch, ent in (("<", "&lt;"), (">", "&gt;"), ("@", "&#64;"), ("[", "&#91;"), ("]", "&#93;"),
                     ("*", "&#42;"), ("_", "&#95;"), ("|", "&#124;"), ("~", "&#126;")):
         out = out.replace(ch, ent)
+    out = re.sub(r"(?i)(www)\.", r"\1&#46;", out)  # GFM extended www autolink
     return out.replace("://", "&#58;//")
 
 

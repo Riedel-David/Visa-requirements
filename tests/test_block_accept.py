@@ -34,13 +34,13 @@ def _env(tmp_path):
     return data_dir, state_dir, out_dir
 
 
-def _week(env, week, revid, status="evisa", records=None, days=None):
+def _week(env, week, revid, status="evisa", records=None, days=None, timestamp="2024-01-01T00:00:00Z"):
     """One weekly run; the page is at ``revid`` and parses to ``status`` (or ``records``)."""
     data_dir, state_dir, out_dir = env
 
     class Client:
         def revisions(self, titles):
-            return {t: {"revid": revid, "timestamp": "2024-01-01T00:00:00Z"} for t in titles}
+            return {t: {"revid": revid, "timestamp": timestamp} for t in titles}
 
         def page_wikitext(self, title):
             return "== T ==", revid
@@ -221,3 +221,120 @@ def test_record_drop_block_is_never_accepted(tmp_path):
         assert "record count dropped" in summary["blocked"][0]["reason"]
         assert summary["accepted_after_block"] == []
     assert len(json.loads((env[0] / "passports" / "DE.json").read_text())["records"]) == 20
+
+
+def _blocked(sig="a"):
+    return {"DE": {"reason": "blocked", "latest_seen_revision": 5,
+                   "blocked_signature": sig, "blocked_reason_kind": SC}}
+
+
+def _cool(rev=6):
+    return {"DE": {"reason": "cooling_off", "latest_seen_revision": rev}}
+
+
+def test_cooling_off_is_neutral_for_the_streak():
+    s1 = update_stale_state({}, _blocked(), {"DE"}, {"DE"}, today="2026-12-01")
+    s2 = update_stale_state(s1, _blocked(), {"DE"}, {"DE"}, today="2026-12-08")
+    c1 = update_stale_state(s2, _cool(), {"DE"}, {"DE"}, today="2026-12-15")
+    assert c1["DE"]["reason"] == "cooling_off" and c1["DE"]["consecutive_runs"] == 3
+    assert (c1["DE"]["blocked_signature"], c1["DE"]["blocked_runs"], c1["DE"]["blocked_since"]) == (
+        "a", 2, "2026-12-01")
+    c2 = update_stale_state(c1, _cool(7), {"DE"}, {"DE"}, today="2026-12-22")  # twice in a row
+    assert c2["DE"]["blocked_runs"] == 2
+    b = update_stale_state(c2, _blocked(), {"DE"}, {"DE"}, today="2026-12-29")
+    assert (b["DE"]["blocked_runs"], b["DE"]["blocked_since"], b["DE"]["consecutive_runs"]) == (
+        3, "2026-12-01", 5)
+    other = update_stale_state(c2, _blocked("b"), {"DE"}, {"DE"}, today="2026-12-29")  # new diff: reset
+    assert (other["DE"]["blocked_runs"], other["DE"]["blocked_since"]) == (1, "2026-12-29")
+
+
+def test_failed_and_clean_runs_reset_the_streak():
+    s2 = update_stale_state(update_stale_state({}, _blocked(), {"DE"}, {"DE"}, today="2026-12-01"),
+                            _blocked(), {"DE"}, {"DE"}, today="2026-12-08")
+    failed = update_stale_state(s2, {"DE": {"reason": "failed", "latest_seen_revision": 6}},
+                                {"DE"}, {"DE"}, today="2026-12-15")
+    assert not any(k.startswith("blocked_") for k in failed["DE"])
+    assert update_stale_state(failed, _blocked(), {"DE"}, {"DE"}, today="2026-12-22")["DE"]["blocked_runs"] == 1
+    clean = update_stale_state(s2, {}, {"DE"}, {"DE"}, today="2026-12-15")
+    assert clean == {}
+    assert update_stale_state(clean, _blocked(), {"DE"}, {"DE"}, today="2026-12-22")["DE"]["blocked_runs"] == 1
+    # cooling_off after a failed run has nothing to carry
+    c = update_stale_state(failed, _cool(), {"DE"}, {"DE"}, today="2026-12-22")
+    assert not any(k.startswith("blocked_") for k in c["DE"])
+
+
+def test_should_accept_after_a_carried_streak():
+    assert should_accept_block(_streak(reason="cooling_off"), "abc", SC, NOW)
+
+
+def test_cooling_off_weeks_do_not_restart_acceptance(tmp_path):
+    env = _env(tmp_path)
+    young = (START + timedelta(weeks=3, hours=-1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for week in range(LAST):
+        if week == 3:
+            _, _, summary = _week(env, week, 150, timestamp=young)  # edited an hour ago: deferred
+            assert [d["passport"] for d in summary["deferred"]] == ["DE"]
+        else:
+            _week(env, week, 101 + week)
+    assert _stale(env)["DE"]["blocked_runs"] == LAST - 1  # the deferred week did not count ...
+    assert _stale(env)["DE"]["blocked_since"] == "2026-12-01"  # ... and did not reset
+    _, statuses, summary = _week(env, LAST, 101 + LAST)  # 7 blocked runs so far: not yet
+    assert statuses == {"visa_required"} and summary["accepted_after_block"] == []
+    _, statuses, summary = _week(env, LAST + 1, 101)
+    assert statuses == {"evisa"} and summary["accepted_after_block"][0]["runs"] == 8
+
+
+def _held(env):
+    p = env[1] / "held.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+def _flip_records(**override):
+    """19 rows turn evisa (a block: more than 15 changes) and AD turns visa_free (held)."""
+    return [_record(c, "visa_free" if c == "AD" else "evisa") for c in CODES]
+
+
+def _ad_only():
+    return [_record(c, "visa_free" if c == "AD" else "visa_required") for c in CODES]
+
+
+def _day(week):
+    return (START + timedelta(weeks=week)).date().isoformat()
+
+
+def test_stale_hold_does_not_survive_a_blocked_period_and_accept(tmp_path):
+    env = _env(tmp_path)
+    _week(env, 0, 101, records=_ad_only())  # passes; AD flip held, first seen week 0
+    assert _held(env)["DE"]["AD|"]["first_seen"] == _day(0)
+    for week in range(1, 9):  # blocked weeks 1-8
+        _, statuses, summary = _week(env, week, 101, records=_flip_records())
+        assert len(summary["blocked"]) == 1 and statuses == {"visa_required"}
+        assert _held(env) == {}  # blocked: the old timer is dropped
+    # week 1 differs from the rest (the week-0 timer had run out, so AD counted as a change),
+    # so the same-diff streak is weeks 2-9 and week 9 is the 8th blocked run
+    _, statuses, summary = _week(env, 9, 101, records=_flip_records())
+    assert len(summary["accepted_after_block"]) == 1
+    pub = {r["destination"]: r["status"] for r in
+           json.loads((env[0] / "passports" / "DE.json").read_text())["records"]}
+    assert pub["AD"] == "visa_required" and pub["AE"] == "evisa"  # accepted, but AD still held
+    assert _held(env)["DE"]["AD|"]["first_seen"] == _day(9)
+    assert summary["held"] and summary["held"][0]["destination"] == "AD"
+    _, _, summary = _week(env, 10, 101, records=_flip_records())  # 7 days later: released
+    pub = {r["destination"]: r["status"] for r in
+           json.loads((env[0] / "passports" / "DE.json").read_text())["records"]}
+    assert pub["AD"] == "visa_free" and _held(env) == {}
+
+
+def test_hold_restarts_when_a_blocked_passport_is_unblocked(tmp_path):
+    env = _env(tmp_path)
+    _week(env, 0, 101, records=_ad_only())
+    _week(env, 1, 101, records=_flip_records())  # blocked
+    _, statuses, summary = _week(env, 2, 101, records=_ad_only())  # unblocked again
+    pub = {r["destination"]: r["status"] for r in
+           json.loads((env[0] / "passports" / "DE.json").read_text())["records"]}
+    assert pub["AD"] == "visa_required"  # two weeks after the first sighting, still held
+    assert _held(env)["DE"]["AD|"]["first_seen"] == _day(2)
+    _week(env, 3, 101, records=_ad_only())  # 7 days after the fresh first sighting: released
+    pub = {r["destination"]: r["status"] for r in
+           json.loads((env[0] / "passports" / "DE.json").read_text())["records"]}
+    assert pub["AD"] == "visa_free"

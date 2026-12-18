@@ -237,7 +237,7 @@ def update_stale_state(
         if entry["reason"] == "blocked":
             # Acceptance streak: consecutive blocked runs with the same blocked diff
             sig, kind = entry.get("blocked_signature"), entry.get("blocked_reason_kind")
-            same = bool(prev and prev.get("reason") == "blocked" and sig is not None
+            same = bool(prev and prev.get("reason") in ("blocked", "cooling_off") and sig is not None
                         and prev.get("blocked_signature") == sig
                         and prev.get("blocked_reason_kind") == kind)
             new_state[iso2]["blocked_signature"] = sig
@@ -245,6 +245,10 @@ def update_stale_state(
             new_state[iso2]["blocked_runs"] = prev["blocked_runs"] + 1 if same else 1
             new_state[iso2]["blocked_since"] = (
                 prev.get("blocked_since") or today_str if same else today_str)
+        elif entry["reason"] == "cooling_off" and prev and prev.get("blocked_signature") is not None:
+            # A deferral is neutral for the acceptance streak: no increment, no reset
+            for key in ("blocked_signature", "blocked_reason_kind", "blocked_runs", "blocked_since"):
+                new_state[iso2][key] = prev[key]
     return new_state
 
 
@@ -256,7 +260,7 @@ def should_accept_block(prev_entry: dict[str, Any] | None, signature: str,
     the previous run. Only a "status_changes" block is ever accepted: a record drop or
     zero rows may be a real breakage.
     """
-    if not (prev_entry and prev_entry.get("reason") == "blocked"
+    if not (prev_entry and prev_entry.get("reason") in ("blocked", "cooling_off")
             and kind == "status_changes"
             and prev_entry.get("blocked_reason_kind") == kind
             and prev_entry.get("blocked_signature") == signature
@@ -605,6 +609,14 @@ def run(
             if force and not is_safe and len(parse_result.records) > 0:
                 logger.warning(f"{iso2}: safety check bypassed by --force ({reason})")
                 is_safe, reason = True, None
+                # Held rows must not be released on timers that ran before/during the block:
+                # hold again with no entries, so each flip waits HOLD_DAYS from today
+                records, passport_held, held_rows = apply_hold(
+                    parse_result.records, previous_data["records"], {}, now)
+                passport_data = format_passport_data(
+                    passport=iso2, title=title, revid=page_revid,
+                    timestamp=timestamp, records=records)
+                validate_passport_file(passport_data, schema)
 
             block_kind, block_sig = block_signature(reason, passport_data, previous_data)
             if not is_safe and should_accept_block(stale_previous.get(iso2), block_sig, block_kind, now):
@@ -636,6 +648,8 @@ def run(
                     "passport": iso2,
                     "reason": reason
                 })
+                # A blocked passport's hold timers restart on the first run it is published again
+                held_new.pop(iso2, None)
                 stale_now[iso2] = {"reason": "blocked", "latest_seen_revision": revid,
                                    "blocked_signature": block_sig, "blocked_reason_kind": block_kind}
                 stored_revisions.pop(iso2, None)

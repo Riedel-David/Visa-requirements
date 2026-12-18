@@ -296,16 +296,19 @@ def test_corrupt_backup_is_gitignored():
     assert "state/unmapped_seen.json.corrupt" in ignore
 
 
-HOSTILE = "x` @someone [l](http://e) #1 http://evil.example *x* a_b|c~d\nnext\rline"
+HOSTILE = ("x` @someone [l](http://e) #1 http://evil.example *x* a_b|c~d "
+           "www.evil.example mail me@evil.example WWW.X.org\nnext\rline")
 
 
 def test_md_item_neutralises_hostile_text():
     from visa_pipeline.alerts import md_item
     out = md_item(HOSTILE)
     assert out == ("x  &#64;someone &#91;l&#93;(http&#58;//e) &#35;1 http&#58;//evil.example "
-                   "&#42;x&#42; a&#95;b&#124;c&#126;d next line")
+                   "&#42;x&#42; a&#95;b&#124;c&#126;d www&#46;evil.example mail me&#64;evil.example "
+                   "WWW&#46;X.org next line")
     assert not any(c in out for c in "`@[]*_|~\r\n") and "://" not in out
     assert not re.search(r"(?<!&)#\d", out)  # no live issue reference (entities like &#35; are fine)
+    assert "www." not in out.lower() and "@" not in out  # no GFM www/email autolink
     assert md_item("a & <b>") == "a &amp; &lt;b&gt;" and md_item("C#") == "C#"
 
 
@@ -350,3 +353,21 @@ def test_step_summary_uses_the_markdown_helper_and_states_corruption():
     script = _workflow_step("Summarize run alerts")["run"]
     assert "md_item" in script and "unmapped_seen_corrupt" in script
     assert "unmapped_seen_rebuilt" in script
+
+
+def test_held_flips_are_rendered_through_md_item(tmp_path):
+    from visa_pipeline.publish import write_report
+    summary = {"pages_found": 0, "pages_mapped": 0, "pages_unmapped": [], "pages_parsed": 0,
+               "pages_skipped_unchanged": 0, "rows": 0, "changes": 0, "blocked": [], "failed": [],
+               "unmapped_statuses": [], "unmapped_destinations": [],
+               "held": [{"passport": "D@E", "destination": "@evil www.x.org", "area": "a [b](http://x) #1",
+                         "published_status": "evisa", "held_status": "visa_free", "first_seen": "2026-12-01"}]}
+    write_report(tmp_path, summary)
+    report = (tmp_path / "report.md").read_text()
+    assert "@evil" not in report and "[b]" not in report and "www." not in report and "D@E" not in report
+    assert "&#64;evil" in report
+
+
+def test_held_flips_step_uses_md_item():
+    script = _workflow_step("Summarize held flips")["run"]
+    assert "md_item" in script
