@@ -246,3 +246,15 @@ def test_every_schema_status_has_a_hold_decision():
     for enum in enums:
         assert enum <= HELD_FROM | HOLD_EXCLUDED, enum - (HELD_FROM | HOLD_EXCLUDED)
     assert HOLD_EXCLUDED == {"visa_free", "special"}
+
+
+def test_flip_held_while_state_corrupt_is_reparsed_after_repair(tmp_path):
+    state_dir, out_dir, go = _hold_env(tmp_path)
+    (state_dir / "held.json").write_text("{broken")
+    code, _, st = go(NOW)
+    assert code == 1 and st["AD"] == "visa_required"
+    (state_dir / "held.json").write_text("{}")  # the repair
+    code, client, st = go(NOW)
+    assert "DE page" in client.fetched and st["AD"] == "visa_required"
+    held = json.loads((state_dir / "held.json").read_text())
+    assert held["DE"]["AD|"]["first_seen"] == "2026-12-20"

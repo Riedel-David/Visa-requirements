@@ -623,6 +623,11 @@ def run(
                 "revid": page_revid,
                 "timestamp": timestamp
             }
+            if held_corrupt and held_rows:
+                # The hold entry cannot be saved: retry next run (as blocked pages do) so the
+                # flip is not lost once held.json is repaired. The published file still exists,
+                # so the hold still applies on the retry.
+                stored_revisions.pop(iso2, None)
 
             logger.info(f"{iso2}: Completed - {len(parse_result.records)} records")
 
