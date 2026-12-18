@@ -250,3 +250,51 @@ def test_corrupt_file_does_not_trigger_the_reparse(tmp_path):
     (env[1] / "unmapped_seen.json").write_text("{broken")
     _, fetched, summary = _run_two(env)
     assert fetched == []
+
+
+HOSTILE = "x` @someone [l](http://e)\nnext\rline"
+
+
+def test_md_item_neutralises_hostile_text():
+    from visa_pipeline.alerts import md_item
+    out = md_item(HOSTILE)
+    assert out == "x  &#64;someone &#91;l&#93;(http://e) next line"
+    assert not any(c in out for c in "`@[]\r\n")
+
+
+def test_report_renders_hostile_items_safely(tmp_path):
+    env = _env(tmp_path)
+    _run(env, 101)  # baseline
+    _run(env, 102, statuses=[HOSTILE], destinations=[HOSTILE])
+    top = (env[2] / "report.md").read_text().split("## Discovery")[0]
+    assert "@someone" not in top and "[l]" not in top
+    assert "&#64;someone" in top
+    assert top.count("`") % 2 == 0 and "`x" not in top  # no code span can be opened by an item
+
+
+def test_corrupt_file_is_stated_in_report_and_summary(tmp_path):
+    env = _env(tmp_path)
+    (env[1] / "unmapped_seen.json").write_text("{broken")
+    code, summary = _run(env, 101, statuses=["Weird"])
+    assert code == 0 and summary["unmapped_seen_corrupt"] is True
+    top = (env[2] / "report.md").read_text().split("## Discovery")[0]
+    assert "state/unmapped_seen.json unreadable, all unmapped items listed as new" in top
+    _, summary = (lambda d: (d.mkdir(), _run(_env(d), 101))[1])(tmp_path / "ok")
+    assert summary["unmapped_seen_corrupt"] is False
+
+
+def _workflow_step(name):
+    import yaml
+    from pathlib import Path
+    wf = yaml.safe_load((Path(__file__).parent.parent / ".github/workflows/update-data.yml").read_text())
+    return next(s for s in wf["jobs"]["update"]["steps"] if s.get("name") == name)
+
+
+def test_issue_check_fires_on_new_unmapped_and_accepted_block():
+    script = _workflow_step("Check for pipeline issues")["run"]
+    assert "new_unmapped" in script and "accepted_after_block" in script
+
+
+def test_step_summary_uses_the_markdown_helper_and_states_corruption():
+    script = _workflow_step("Summarize run alerts")["run"]
+    assert "md_item" in script and "unmapped_seen_corrupt" in script

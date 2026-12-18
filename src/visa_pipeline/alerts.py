@@ -24,6 +24,16 @@ REPORT_CAP = 50
 Seen = dict[str, set[str]]
 
 
+def md_item(text: Any) -> str:
+    """Make Wikipedia-sourced text safe to put in report.md / the step summary: no backtick
+    (cannot open or close a code span), no line break, no live @mention or link/image."""
+    out = str(text)
+    for ch in ("`", "\r", "\n"):
+        out = out.replace(ch, " ")
+    return out.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") \
+        .replace("@", "&#64;").replace("[", "&#91;").replace("]", "&#93;")
+
+
 def collect_unmapped(results: dict[str, Any]) -> Seen:
     """Distinct unmapped items of this run: normalised status text, destination name, page title."""
     return {
@@ -77,6 +87,7 @@ def track_unmapped(results: dict[str, Any], state_dir: Path, only: bool) -> dict
     """
     current = collect_unmapped(results)
     seen, corrupt = load_unmapped_seen(state_dir)
+    results["unmapped_seen_corrupt"] = corrupt
     if corrupt:
         return diff_unmapped(current, {k: set() for k in KEYS})
     if seen is None:

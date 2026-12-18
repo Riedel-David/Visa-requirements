@@ -177,6 +177,7 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           import os
+          from visa_pipeline.alerts import md_item
           if os.path.exists("out/summary.json"):
               summary = json.load(open("out/summary.json"))
               if summary.get("accepted_after_block"):
@@ -187,9 +188,11 @@ jobs:
               new = summary.get("new_unmapped") or {}
               if any(new.values()):
                   print("## New unmapped items\n")
+                  if summary.get("unmapped_seen_corrupt"):
+                      print("**state/unmapped_seen.json unreadable, all unmapped items listed as new.**\n")
                   for key, items in new.items():
                       for item in items[:50]:
-                          print(f"- {key}: `{item}`")
+                          print(f"- {key}: {md_item(item)}")
                       if len(items) > 50:
                           print(f"- {key}: ... and {len(items) - 50} more")
           PY
@@ -208,7 +211,8 @@ jobs:
           with open('out/summary.json') as f:
               data = json.load(f)
               new = any((data.get('new_unmapped') or {}).values())
-              has = bool(data.get('blocked') or data.get('failed') or new)
+              has = bool(data.get('blocked') or data.get('failed') or new
+                       or data.get('accepted_after_block'))
               print('true' if has else 'false')
           ")
           echo "has_issues=$HAS_ISSUES" >> $GITHUB_OUTPUT
