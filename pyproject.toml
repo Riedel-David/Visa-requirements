@@ -21,7 +21,7 @@ Issues = "https://github.com/Riedel-David/Visa-requirements/issues"
 Source = "https://github.com/Riedel-David/Visa-requirements"
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "pyflakes>=3"]
+dev = ["pytest>=8", "pyflakes>=3", "pyyaml>=6"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
