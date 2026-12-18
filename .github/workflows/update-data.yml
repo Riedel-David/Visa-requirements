@@ -183,8 +183,8 @@ jobs:
               if summary.get("accepted_after_block"):
                   print("## Accepted after being blocked\n")
               for a in summary.get("accepted_after_block") or []:
-                  print(f"- {a['passport']}: blocked {a['runs']} runs in a row on revision "
-                        f"{a['revision']}, new data accepted ({a['reason']})\n")
+                  print(f"- {a['passport']}: blocked {a['runs']} runs in a row by the same "
+                        f"{a['changed_rows']} rows, new data accepted ({a['reason']})\n")
               new = summary.get("new_unmapped") or {}
               if any(new.values()):
                   print("## New unmapped items\n")

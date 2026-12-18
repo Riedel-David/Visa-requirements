@@ -1,5 +1,6 @@
 """Validation and safety checks."""
 
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
@@ -111,6 +112,36 @@ def check_safety(
         return False, f"{status_changes} status changes (max: {max_status_changes})"
 
     return True, None
+
+
+def status_change_rows(
+    new_data: dict[str, Any],
+    previous_data: dict[str, Any]
+) -> list[tuple[str, str, str, str]]:
+    """Sorted (destination, area, old_status, new_status) of rows whose status differs."""
+    old_map = {(r["destination"], r["area"]): r["status"] for r in previous_data["records"]}
+    rows = [(r["destination"], r["area"] or "", old_map[(r["destination"], r["area"])], r["status"])
+            for r in new_data["records"]
+            if (r["destination"], r["area"]) in old_map
+            and old_map[(r["destination"], r["area"])] != r["status"]]
+    return sorted(rows)
+
+
+def block_signature(
+    reason: str | None,
+    new_data: dict[str, Any],
+    previous_data: dict[str, Any] | None
+) -> tuple[str, str]:
+    """(reason kind, signature) of a blocked passport.
+
+    Kind is "status_changes" or "other". The signature is a stable 16-hex hash of the
+    blocked diff (the changed rows), so unrelated page edits do not change it.
+    """
+    if previous_data is not None and reason and "status changes" in reason:
+        kind, payload = "status_changes", json.dumps(status_change_rows(new_data, previous_data))
+    else:
+        kind, payload = "other", reason or ""
+    return kind, hashlib.sha256(payload.encode()).hexdigest()[:16]
 
 
 def get_changes_for_changelog(

@@ -323,8 +323,8 @@ def write_report(
         if summary.get("accepted_after_block"):
             f.write(f"## Accepted after being blocked ({len(summary['accepted_after_block'])})\n\n")
             for a in summary["accepted_after_block"]:
-                f.write(f"- **{a['passport']}**: blocked {a['runs']} runs in a row on revision "
-                        f"{a['revision']}, new data accepted ({a['reason']})\n")
+                f.write(f"- **{a['passport']}**: blocked {a['runs']} runs in a row by the same "
+                        f"{a['changed_rows']} rows, new data accepted ({a['reason']})\n")
             f.write("\n")
 
         new_unmapped = summary.get("new_unmapped") or {}

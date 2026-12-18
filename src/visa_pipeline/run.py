@@ -18,6 +18,8 @@ from .validate import (
     validate_status_file,
     load_previous_passport,
     check_safety,
+    block_signature,
+    status_change_rows,
     get_changes_for_changelog
 )
 from .publish import (
@@ -45,12 +47,14 @@ COOLING_OFF_HOURS = 24
 # non-zero (after everything is written), so the failed-run notification fires
 BLOCKED_ALERT_RUNS = 3
 
-# After this many consecutive blocked runs on the same revision the new data is accepted
-# (the page has stopped moving, so the change is no longer a transient edit). It bypasses
-# only the diff thresholds, never the hold, the cooling-off or zero-row detection.
+# A passport blocked by the same "N status changes" diff on this many consecutive runs, over
+# at least BLOCK_ACCEPT_DAYS days, is accepted on that run: the 8th weekly run (7 weeks =
+# 49 days after the first). The streak follows the blocked diff, not the page revision, so
+# unrelated edits do not restart it. Only the diff thresholds are bypassed, never the hold,
+# the cooling-off or zero-row detection.
 BLOCK_ACCEPT_RUNS = 8
-# ... and the streak must also span this many days, so manual re-runs cannot reach it early
-BLOCK_ACCEPT_DAYS = 56
+# Manual re-runs cannot shorten the wait: 8 runs must also span this many days
+BLOCK_ACCEPT_DAYS = 49
 
 
 def compute_parser_fingerprint() -> str:
@@ -231,28 +235,32 @@ def update_stale_state(
             "latest_seen_revision": entry["latest_seen_revision"],
         }
         if entry["reason"] == "blocked":
-            # Acceptance streak: consecutive blocked runs on the same revision
-            same = (prev and prev.get("reason") == "blocked"
-                    and prev.get("blocked_revision") == entry["latest_seen_revision"])
-            new_state[iso2]["blocked_revision"] = entry["latest_seen_revision"]
+            # Acceptance streak: consecutive blocked runs with the same blocked diff
+            sig, kind = entry.get("blocked_signature"), entry.get("blocked_reason_kind")
+            same = bool(prev and prev.get("reason") == "blocked" and sig is not None
+                        and prev.get("blocked_signature") == sig
+                        and prev.get("blocked_reason_kind") == kind)
+            new_state[iso2]["blocked_signature"] = sig
+            new_state[iso2]["blocked_reason_kind"] = kind
             new_state[iso2]["blocked_runs"] = prev["blocked_runs"] + 1 if same else 1
             new_state[iso2]["blocked_since"] = (
                 prev.get("blocked_since") or today_str if same else today_str)
     return new_state
 
 
-def should_accept_block(prev_entry: dict[str, Any] | None, revid: int,
-                        reason: str | None, now: datetime) -> bool:
-    """True if a passport blocked again this run on ``revid`` (``reason``: the block reason)
-    has been blocked ``BLOCK_ACCEPT_RUNS`` runs in a row on that same revision, over at
-    least ``BLOCK_ACCEPT_DAYS`` days. ``prev_entry`` is its stale.json entry from the
-    previous run. Only a "N status changes" block is ever accepted: a record drop or zero
-    rows may be a real breakage.
+def should_accept_block(prev_entry: dict[str, Any] | None, signature: str,
+                        kind: str, now: datetime) -> bool:
+    """True if a passport blocked again this run (blocked diff ``signature``, reason
+    ``kind``) has now been blocked by that same diff ``BLOCK_ACCEPT_RUNS`` runs in a row
+    over at least ``BLOCK_ACCEPT_DAYS`` days. ``prev_entry`` is its stale.json entry from
+    the previous run. Only a "status_changes" block is ever accepted: a record drop or
+    zero rows may be a real breakage.
     """
     if not (prev_entry and prev_entry.get("reason") == "blocked"
-            and prev_entry.get("blocked_revision") == revid
-            and prev_entry.get("blocked_runs", 0) + 1 >= BLOCK_ACCEPT_RUNS
-            and reason and "status changes" in reason):
+            and kind == "status_changes"
+            and prev_entry.get("blocked_reason_kind") == kind
+            and prev_entry.get("blocked_signature") == signature
+            and prev_entry.get("blocked_runs", 0) + 1 >= BLOCK_ACCEPT_RUNS):
         return False
     try:
         since = datetime.fromisoformat(str(prev_entry.get("blocked_since"))).replace(tzinfo=timezone.utc)
@@ -591,11 +599,14 @@ def run(
                 logger.warning(f"{iso2}: safety check bypassed by --force ({reason})")
                 is_safe, reason = True, None
 
-            if not is_safe and should_accept_block(stale_previous.get(iso2), revid, reason, now):
+            block_kind, block_sig = block_signature(reason, passport_data, previous_data)
+            if not is_safe and should_accept_block(stale_previous.get(iso2), block_sig, block_kind, now):
                 runs = stale_previous[iso2]["blocked_runs"] + 1
-                logger.warning(f"{iso2}: ACCEPTED after {runs} blocked runs on revision {revid} ({reason})")
+                changed_rows = len(status_change_rows(passport_data, previous_data))
+                logger.warning(f"{iso2}: ACCEPTED after {runs} blocked runs with the same "
+                               f"{changed_rows} changed rows ({reason})")
                 results["accepted_after_block"].append(
-                    {"passport": iso2, "runs": runs, "revision": revid, "reason": reason})
+                    {"passport": iso2, "runs": runs, "changed_rows": changed_rows, "reason": reason})
                 is_safe, reason = True, None
 
             if not is_safe:
@@ -618,7 +629,8 @@ def run(
                     "passport": iso2,
                     "reason": reason
                 })
-                stale_now[iso2] = {"reason": "blocked", "latest_seen_revision": revid}
+                stale_now[iso2] = {"reason": "blocked", "latest_seen_revision": revid,
+                                   "blocked_signature": block_sig, "blocked_reason_kind": block_kind}
                 stored_revisions.pop(iso2, None)
                 blocked_passports[iso2] = {
                     "title": title,
