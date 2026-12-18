@@ -33,7 +33,7 @@ from .publish import (
 )
 from .exports import write_csv_exports
 from .hold import apply_hold
-from .alerts import track_unmapped
+from .alerts import load_unmapped_seen, track_unmapped
 
 
 logger = logging.getLogger(__name__)
@@ -398,6 +398,16 @@ def run(
 
         if stored_template_revid is not None and template_revid != stored_template_revid:
             logger.info("Template changed - will reparse all pages")
+            reparse_all = True
+
+    # No unmapped_seen.json yet (first run after deploy): reparse every page so the baseline
+    # covers all passports, not just the changed ones. This goes through the thresholds and
+    # the hold (it is not --force). A partial run never baselines; a corrupt file is left
+    # alone (fail loud, see alerts.track_unmapped).
+    if not only:
+        seen_unmapped, seen_corrupt = load_unmapped_seen(state_dir)
+        if seen_unmapped is None and not seen_corrupt:
+            logger.info("No unmapped_seen.json yet - will reparse all pages for a complete baseline")
             reparse_all = True
 
     # Check if parser code changed

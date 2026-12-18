@@ -167,3 +167,86 @@ def test_report_caps_long_lists(tmp_path):
     assert len(summary["new_unmapped"]["statuses"]) == REPORT_CAP + 5  # summary keeps all
     top = (env[2] / "report.md").read_text().split("## Discovery")[0]
     assert "... and 5 more" in top and f"s{REPORT_CAP:03d}" not in top
+
+
+def _two_env(tmp_path):
+    """DE and FR published at revision 100, stored revisions and markers all current."""
+    from visa_pipeline.run import compute_parser_fingerprint
+    state_dir, data_dir, out_dir = tmp_path / "state", tmp_path / "data", tmp_path / "out"
+    state_dir.mkdir()
+    (state_dir / "pages.json").write_text(json.dumps({
+        "fetched_at": datetime.now(timezone.utc).isoformat(),
+        "pages": [{"title": "DE page", "passport": "DE"}, {"title": "FR page", "passport": "FR"}]}))
+    (state_dir / "revisions.json").write_text(json.dumps({
+        "DE": {"revid": 100}, "FR": {"revid": 100}, "_template": {"revid": 100, "timestamp": "x"},
+        "_parser": {"fingerprint": compute_parser_fingerprint()}}))
+    (data_dir / "passports").mkdir(parents=True)
+    for iso2 in ("DE", "FR"):
+        (data_dir / "passports" / f"{iso2}.json").write_text(json.dumps({
+            "schema_version": "1.0.0", "passport": iso2, "source_title": f"{iso2} page",
+            "source_url": "", "source_revision": "100", "source_timestamp": "2024-01-01T00:00:00Z",
+            "generated_at": "2024-01-01T00:00:00Z", "license": "", "attribution": "",
+            "records": [dict(_record(c), passport=iso2) for c in CODES]}))
+    return data_dir, state_dir, out_dir
+
+
+def _run_two(env, **kwargs):
+    data_dir, state_dir, out_dir = env
+    fetched = []
+
+    class Client:
+        def revisions(self, titles):
+            return {t: {"revid": 100, "timestamp": "2024-01-01T00:00:00Z"} for t in titles}
+
+        def page_wikitext(self, title):
+            if not title.startswith("Template:"):
+                fetched.append(title)
+            return "== T ==", 100
+
+    def parse_page(wikitext, *, passport, title, revid, transclusions):
+        return ParseResult(
+            records=[dict(_record(c), passport=passport) for c in CODES],
+            unmapped_statuses=[{"passport": passport, "destination_name": "X",
+                                "raw_status": f"odd {passport}"}],
+            unmapped_destinations=[], warnings=[])
+
+    code = run(data_dir=data_dir, state_dir=state_dir, out_dir=out_dir, parse_page=parse_page,
+               client=Client(), refresh_pages=False, now=datetime(2026, 12, 1, tzinfo=timezone.utc),
+               **kwargs)
+    return code, sorted(fetched), json.loads((out_dir / "summary.json").read_text())
+
+
+def test_missing_file_reparses_every_page_for_a_complete_baseline(tmp_path):
+    env = _two_env(tmp_path)
+    code, fetched, summary = _run_two(env)
+    assert fetched == ["DE page", "FR page"]  # nothing changed, yet both are parsed
+    assert summary["new_unmapped"] == EMPTY
+    assert _seen(env)["statuses"] == ["odd DE", "odd FR"]
+    code, fetched, summary = _run_two(env)  # baseline exists now: nothing to parse
+    assert fetched == [] and summary["new_unmapped"] == EMPTY
+
+
+def test_missing_file_reparse_still_goes_through_the_thresholds(tmp_path):
+    """The baseline reparse is not --force: it must not bypass the safety check."""
+    env = _two_env(tmp_path)
+    p = env[0] / "passports" / "DE.json"
+    d = json.loads(p.read_text())
+    # 16 published rows vs 10 parsed: a 37% record drop, blocked by the thresholds
+    d["records"] = [dict(_record(c), passport="DE") for c in CODES + ["AZ", "BA", "BB", "BD", "BE", "BF"]]
+    p.write_text(json.dumps(d))
+    code, fetched, summary = _run_two(env)
+    assert "DE page" in fetched and [b["passport"] for b in summary["blocked"]] == ["DE"]
+
+
+def test_missing_file_with_only_does_not_reparse_everything(tmp_path):
+    env = _two_env(tmp_path)
+    _, fetched, _ = _run_two(env, only=["DE"])
+    assert fetched == []
+    assert not (env[1] / "unmapped_seen.json").exists()
+
+
+def test_corrupt_file_does_not_trigger_the_reparse(tmp_path):
+    env = _two_env(tmp_path)
+    (env[1] / "unmapped_seen.json").write_text("{broken")
+    _, fetched, summary = _run_two(env)
+    assert fetched == []
