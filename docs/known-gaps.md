@@ -46,8 +46,10 @@ only carry name/code mappings and ignore lists.
 - Secondary datasets (vaccination, passport validity, entry bans).
 - Integrating the data into the Beyond-Borders app is a separate task in that repo.
 
-## Verify after the next forced Update Data run (delete once checked)
+## Parked
 
-Croatia about 259 records; China to the UK has a whole-country row; Italy to Saint Pierre and
-Miquelon is its own record; `data/status.json` exists; Korea shows 17 `travel_ban` records; the
-first scheduled run makes a "Refresh status.json" commit.
+- **Entry-mechanism dataset** (how a traveller applies: eVisa, eTA, on arrival). A spike on
+  branch `spike/entry-mechanism` (`docs/spike-entry-mechanism/`) drafted a schema and 20
+  records. Official sites could not be read reliably, and hand-curated records conflict with
+  the policy above. Parked; if resumed, start with minimal records (kind, official URL, coarse
+  group, as-of date).
