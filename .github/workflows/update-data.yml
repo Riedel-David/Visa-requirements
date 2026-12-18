@@ -74,8 +74,8 @@ jobs:
         id: check_changes
         run: |
           # status.json (last_checked_at) and state/stale.json (streak counters) and state/held.json (hold timers) change on
-          # every run; they must not count as a data change (commit message, tag, release)
-          if [ -n "$(git status --porcelain data state ':(exclude)data/status.json' ':(exclude)state/stale.json' ':(exclude)state/held.json')" ]; then
+          # every run, and state/unmapped_seen.json grows when a new unmapped item is seen; they must not count as a data change (commit message, tag, release)
+          if [ -n "$(git status --porcelain data state ':(exclude)data/status.json' ':(exclude)state/stale.json' ':(exclude)state/held.json' ':(exclude)state/unmapped_seen.json')" ]; then
             echo "data_changed=true" >> $GITHUB_OUTPUT
           else
             echo "data_changed=false" >> $GITHUB_OUTPUT
@@ -171,6 +171,23 @@ jobs:
                             f"{h['published_status']} -> {h['held_status']}, first seen {h['first_seen']}")
           PY
 
+      - name: Summarize new unmapped items
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          import os
+          if os.path.exists("out/summary.json"):
+              new = json.load(open("out/summary.json")).get("new_unmapped") or {}
+              if any(new.values()):
+                  print("## New unmapped items\n")
+                  for key, items in new.items():
+                      for item in items[:50]:
+                          print(f"- {key}: `{item}`")
+                      if len(items) > 50:
+                          print(f"- {key}: ... and {len(items) - 50} more")
+          PY
+
       - name: Check for pipeline issues
         id: check_issues
         if: always()
@@ -184,7 +201,8 @@ jobs:
           import json
           with open('out/summary.json') as f:
               data = json.load(f)
-              has = bool(data.get('blocked') or data.get('failed'))
+              new = any((data.get('new_unmapped') or {}).values())
+              has = bool(data.get('blocked') or data.get('failed') or new)
               print('true' if has else 'false')
           ")
           echo "has_issues=$HAS_ISSUES" >> $GITHUB_OUTPUT

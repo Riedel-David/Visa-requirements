@@ -5,6 +5,8 @@ from pathlib import Path
 from datetime import datetime, timezone
 from typing import Any
 
+from .alerts import capped
+
 # Version of the passport/index/all data files (status.json has its own).
 DATA_SCHEMA_VERSION = "1.1.0"
 
@@ -316,6 +318,22 @@ def write_report(
 
     with open(out_dir / "report.md", "w") as f:
         f.write("# Pipeline Run Report\n\n")
+
+        # Alerts first: the issue body is cut from the top of this file
+        new_unmapped = summary.get("new_unmapped") or {}
+        if any(new_unmapped.values()):
+            f.write("## New unmapped items\n\n")
+            for key, label in (("statuses", "statuses"), ("destinations", "destinations"),
+                               ("pages", "pages")):
+                items, more = capped(new_unmapped.get(key) or [])
+                if not items:
+                    continue
+                f.write(f"### New unmapped {label} ({len(items) + more})\n\n")
+                for item in items:
+                    f.write(f"- `{item}`\n")
+                if more:
+                    f.write(f"- ... and {more} more\n")
+                f.write("\n")
 
         f.write("## Discovery\n\n")
         f.write(f"- Pages found: {summary['pages_found']}\n")

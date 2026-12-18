@@ -33,6 +33,7 @@ from .publish import (
 )
 from .exports import write_csv_exports
 from .hold import apply_hold
+from .alerts import track_unmapped
 
 
 logger = logging.getLogger(__name__)
@@ -425,6 +426,7 @@ def run(
         "held": [],
         "unmapped_statuses": [],
         "unmapped_destinations": [],
+        "new_unmapped": {"statuses": [], "destinations": [], "pages": []},
         "changes": 0
     }
 
@@ -650,6 +652,9 @@ def run(
 
     # Calculate total rows from all passport data
     results["rows"] = sum(len(records) for records in all_passports_data.values())
+
+    # Unmapped items not seen on an earlier run (alerted on; see alerts.py)
+    results["new_unmapped"] = track_unmapped(results, state_dir, only=bool(only))
 
     # Save revisions state
     save_revisions_state(state_dir, stored_revisions)
