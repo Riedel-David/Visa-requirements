@@ -44,7 +44,6 @@ only carry name/code mappings and ignore lists.
 ## Not started
 
 - Secondary datasets (vaccination, passport validity, entry bans).
-- Integrating the data into the Beyond-Borders app is a separate task in that repo.
 
 ## Parked
 
