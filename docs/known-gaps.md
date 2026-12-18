@@ -48,8 +48,8 @@ only carry name/code mappings and ignore lists.
 
 ## Parked
 
-- **Entry-mechanism dataset** (how a traveller applies: eVisa, eTA, on arrival). A spike on
-  branch `spike/entry-mechanism` (`docs/spike-entry-mechanism/`) drafted a schema and 20
-  records. Official sites could not be read reliably, and hand-curated records conflict with
+- **Entry-mechanism dataset** (how a traveller applies: eVisa, eTA, on arrival). A spike
+  drafted a schema and 20 records; the write-up is `docs/entry-mechanism-spike.md` (the
+  records and the branch were deleted). Official sites could not be read reliably, and hand-curated records conflict with
   the policy above. Parked; if resumed, start with minimal records (kind, official URL, coarse
   group, as-of date).
