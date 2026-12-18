@@ -32,6 +32,7 @@ from .publish import (
     write_summary_json
 )
 from .exports import write_csv_exports
+from .hold import apply_hold
 
 
 logger = logging.getLogger(__name__)
@@ -160,6 +161,35 @@ def save_stale_state(state_dir: Path, stale: dict[str, dict[str, Any]]) -> None:
     state_dir.mkdir(parents=True, exist_ok=True)
     with open(state_dir / "stale.json", "w") as f:
         json.dump(dict(sorted(stale.items())), f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
+def load_held_state(state_dir: Path) -> tuple[dict[str, dict[str, dict[str, str]]], bool]:
+    """Load held flips: iso2 -> {"DEST|AREA": {held_status, published_status, first_seen}}.
+
+    Returns (state, corrupt). An unreadable file yields ({}, True): the caller
+    then holds every flip and releases nothing (fail closed).
+    """
+    held_file = state_dir / "held.json"
+    if not held_file.exists():
+        return {}, False
+    try:
+        with open(held_file) as f:
+            data = json.load(f)
+        if not (isinstance(data, dict) and all(isinstance(v, dict) for v in data.values())):
+            raise ValueError("unexpected structure")
+        return data, False
+    except (OSError, ValueError) as e:
+        logger.error(f"state/held.json unreadable ({e}); holding all flips to visa_free")
+        return {}, True
+
+
+def save_held_state(state_dir: Path, held: dict[str, dict[str, dict[str, str]]]) -> None:
+    """Save held flips state file (deterministic, sorted)."""
+    state_dir.mkdir(parents=True, exist_ok=True)
+    out = {iso2: dict(sorted(entries.items())) for iso2, entries in sorted(held.items()) if entries}
+    with open(state_dir / "held.json", "w") as f:
+        json.dump(out, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
 
@@ -302,6 +332,8 @@ def run(
 
     # Load stored revisions
     stored_revisions = load_revisions_state(state_dir)
+    # Passports with held rows are reparsed every run (their stored revision is current)
+    held_state, held_corrupt = load_held_state(state_dir)
 
     # Get revision info for all pages and template
     logger.info("Fetching revision info...")
@@ -344,7 +376,8 @@ def run(
             if is_cooling_off(page_info["passport"], revid, revision_info[title]["timestamp"],
                               stored_revisions, data_dir, now):
                 continue
-            if needs_update(page_info["passport"], revid, stored_revisions, data_dir, reparse_all):
+            if (needs_update(page_info["passport"], revid, stored_revisions, data_dir, reparse_all)
+                    or held_state.get(page_info["passport"])):
                 any_pages_to_parse = True
                 break
 
@@ -385,6 +418,7 @@ def run(
         "blocked": [],
         "failed": [],
         "deferred": [],
+        "held": [],
         "unmapped_statuses": [],
         "unmapped_destinations": [],
         "changes": 0
@@ -393,6 +427,7 @@ def run(
     all_changes = []
     blocked_passports = {}
     stale_now: dict[str, dict[str, Any]] = {}
+    held_new = {iso2: dict(entries) for iso2, entries in held_state.items()}
     exit_code = 0
 
     # Load schema
@@ -427,7 +462,8 @@ def run(
             continue
 
         # Check if update needed
-        if not needs_update(iso2, revid, stored_revisions, data_dir, reparse_all):
+        if (not needs_update(iso2, revid, stored_revisions, data_dir, reparse_all)
+                and not held_state.get(iso2)):
             logger.info(f"{iso2}: Unchanged, skipping")
             results["pages_skipped_unchanged"] += 1
             # Data already loaded, just ensure metadata is current
@@ -453,20 +489,28 @@ def run(
             results["unmapped_statuses"].extend(parse_result.unmapped_statuses)
             results["unmapped_destinations"].extend(parse_result.unmapped_destinations)
 
+            # Load previous data
+            previous_data = load_previous_passport(data_dir, iso2)
+
+            # Hold flips to visa_free (before check_safety, so held rows do not count
+            # toward the change cap). --force does not bypass this.
+            records, passport_held, held_rows = apply_hold(
+                parse_result.records,
+                previous_data["records"] if previous_data else None,
+                {} if held_corrupt else held_state.get(iso2),
+                now)
+
             # Format passport data
             passport_data = format_passport_data(
                 passport=iso2,
                 title=title,
                 revid=page_revid,
                 timestamp=timestamp,
-                records=parse_result.records
+                records=records
             )
 
             # Validate
             validate_passport_file(passport_data, schema)
-
-            # Load previous data
-            previous_data = load_previous_passport(data_dir, iso2)
 
             # Check for zero records on first run
             if len(parse_result.records) == 0 and previous_data is None:
@@ -524,6 +568,17 @@ def run(
                 # Keep previous data in index and all.json (already loaded)
 
                 continue
+
+            # Commit the hold decision only for a passport that goes through
+            if passport_held:
+                held_new[iso2] = passport_held
+            else:
+                held_new.pop(iso2, None)
+            for row in held_rows:
+                logger.info(f"{iso2}: HELD {row['destination']} {row['area'] or ''}: "
+                            f"{row['published_status']} -> {row['held_status']} "
+                            f"(first seen {row['first_seen']})")
+                results["held"].append({"passport": iso2, **row})
 
             # Get changes for changelog
             changes = get_changes_for_changelog(passport_data, previous_data)
@@ -589,6 +644,7 @@ def run(
 
     # Save revisions state
     save_revisions_state(state_dir, stored_revisions)
+    save_held_state(state_dir, {iso2: e for iso2, e in held_new.items() if iso2 in mapped_iso2s})
 
     # Track how many runs in a row each passport has been stale
     stale_state = update_stale_state(
@@ -627,6 +683,9 @@ def run(
 
     if results["deferred"]:
         logger.info("Deferred (cooling-off): " + ", ".join(d["passport"] for d in results["deferred"]))
+    if results["held"]:
+        logger.info(f"Held flips to visa_free ({len(results['held'])}): "
+                    + ", ".join(f"{h['passport']}>{h['destination']}" for h in results["held"]))
     logger.info(f"Pipeline complete - {results['pages_parsed']} parsed, "
                 f"{len(results['deferred'])} deferred, {results['rows']} rows")
 

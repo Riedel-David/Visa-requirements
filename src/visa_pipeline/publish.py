@@ -352,6 +352,15 @@ def write_report(
                 f.write(f"- **{d['passport']}**: revision {d['revid']} ({d['timestamp']})\n")
             f.write("\n")
 
+        if summary.get("held"):
+            f.write(f"## Held flips to visa_free ({len(summary['held'])})\n\n")
+            for h in summary["held"]:
+                area = f" ({h['area']})" if h.get("area") else ""
+                f.write(f"- **{h['passport']}** > {h['destination']}{area}: "
+                        f"published {h['published_status']}, held {h['held_status']}, "
+                        f"first seen {h['first_seen']}\n")
+            f.write("\n")
+
         if summary["unmapped_statuses"]:
             f.write(f"## Unmapped Statuses ({len(summary['unmapped_statuses'])})\n\n")
             # Count by raw_status
