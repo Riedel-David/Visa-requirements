@@ -79,16 +79,15 @@ Key decisions:
 
 ## Decisions (2026-10-30)
 
-- This repo is a public, self-updating dataset. The app consumes it at build time (option a), so no
-  runtime download is needed.
+- This repo is a public, self-updating dataset. Consumers fetch the published files, so no
+  runtime service is needed.
 - Weekly GitHub Action auto-commits `data/` to `main` and pushes a `data-YYYY-MM-DD` tag. Pages
   serves `data/`. Passports blocked by the safety check keep their old data, and the run opens or
   updates a GitHub issue.
 - Combined statuses: `status` holds the least restrictive option, and `alternative_statuses`
   lists the rest (e.g. "eVisa / Visa on arrival" -> visa_on_arrival + ["evisa"]). A `travel_ban`
   part wins over the rest ("eVisa / Travel banned" -> travel_ban + ["evisa"]).
-- Non-ISO destinations: X-codes come from `overrides/destinations.json`, reusing the app's
-  XK/XN/XS, and are documented in the README. Nothing is dropped silently.
+- Non-ISO destinations: X-codes come from `overrides/destinations.json`, using XK/XN/XS, and are documented in the README. Nothing is dropped silently.
 - User-Agent contact defaults to the repo URL (no email in a public repo); override with
   `VISA_PIPELINE_CONTACT`.
 - Code licence: open (MIT recommended). Data: CC BY-SA 4.0.

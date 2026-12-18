@@ -38,7 +38,7 @@ never guessed. Every non-null fact has an entry in `sources` naming the field(s)
 ```
 
 Design notes:
-- "applies_to" is deliberately coarse: the app already knows per-pair status (eTA vs visa required); the record
+- "applies_to" is deliberately coarse: the visa dataset already has per-pair status (eTA vs visa required); the record
   only says which of the destination's mechanisms matches. Exact eligibility lists (175 countries for India)
   are not copied.
 - Fees stay free-form amount + currency + as_of; no conversion. Optional surcharges go in `note`.
@@ -94,11 +94,11 @@ the pattern (government portals are hostile to automated fetching) is itself rel
 - Transient: outages (Canada page said the system was down at fetch time) must not be recorded as facts.
 
 ## How many destinations need a record (estimate)
-Not measured. Reasoning: the app's data has ~199 destinations; most visa-free for a typical passport. A record is
+Not measured. Reasoning: the visa dataset has ~199 destinations; most visa-free for a typical passport. A record is
 useful where some passport group needs a pre-travel step: eTA/ESTA-style schemes (US, CA, GB, AU, NZ, KE, LK,
 KR K-ETA, IL, QA, a few others) roughly 12-20, plus e-visa countries (India, Vietnam, Turkey, Egypt, Cambodia,
 Sri Lanka, Uzbekistan, much of Africa and Asia) roughly 40-60, plus ETIAS as one pseudo-record. So 60-90
-destinations, consistent with the IDEAS.md guess of 60-80. Visa-on-arrival-only destinations add more but have
+destinations. Visa-on-arrival-only destinations add more but have
 lower value (no pre-trip action). This is an estimate, not a count from the dataset.
 
 ## Staleness detection for an upkeep job
@@ -118,7 +118,7 @@ lower value (no pre-trip action). This is an estimate, not a count from the data
 - Liability: a wrong fee/stay in an app is a mild harm, but a stale or wrong "this is a quick registration" could
   mislead (India, Vietnam, Egypt are real applications). Needs an "as of" date and an "official site" link shown with
   every record. Lookalike paid sites are common for these schemes: ship only the official URL, and verify domains.
-- The app's disclaimers (per-passport only, no residence permits) should extend to this data.
+- The dataset's disclaimers (per-passport only, no residence permits) should extend to this data.
 
 ## Recommendation: GO SMALLER
 Go for a small first release limited to the destinations where official pages are readable and the facts are
