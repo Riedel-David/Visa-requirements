@@ -45,6 +45,11 @@ COOLING_OFF_HOURS = 24
 # non-zero (after everything is written), so the failed-run notification fires
 BLOCKED_ALERT_RUNS = 3
 
+# After this many consecutive blocked runs on the same revision the new data is accepted
+# (the page has stopped moving, so the change is no longer a transient edit). It bypasses
+# only the diff thresholds, never the hold, the cooling-off or zero-row detection.
+BLOCK_ACCEPT_RUNS = 8
+
 
 def compute_parser_fingerprint() -> str:
     """Compute a SHA256 fingerprint of all parser modules and overrides.
@@ -221,7 +226,23 @@ def update_stale_state(
             "consecutive_runs": runs,
             "latest_seen_revision": entry["latest_seen_revision"],
         }
+        if entry["reason"] == "blocked":
+            # Acceptance streak: consecutive blocked runs on the same revision
+            same = (prev and prev.get("reason") == "blocked"
+                    and prev.get("blocked_revision") == entry["latest_seen_revision"])
+            new_state[iso2]["blocked_revision"] = entry["latest_seen_revision"]
+            new_state[iso2]["blocked_runs"] = prev["blocked_runs"] + 1 if same else 1
     return new_state
+
+
+def should_accept_block(prev_entry: dict[str, Any] | None, revid: int) -> bool:
+    """True if a passport blocked again this run on ``revid`` has now been blocked
+    ``BLOCK_ACCEPT_RUNS`` runs in a row on that same revision (``prev_entry`` is
+    its stale.json entry from the previous run)."""
+    return bool(prev_entry
+                and prev_entry.get("reason") == "blocked"
+                and prev_entry.get("blocked_revision") == revid
+                and prev_entry.get("blocked_runs", 0) + 1 >= BLOCK_ACCEPT_RUNS)
 
 
 def needs_update(
@@ -427,12 +448,14 @@ def run(
         "unmapped_statuses": [],
         "unmapped_destinations": [],
         "new_unmapped": {"statuses": [], "destinations": [], "pages": []},
+        "accepted_after_block": [],
         "changes": 0
     }
 
     all_changes = []
     blocked_passports = {}
     stale_now: dict[str, dict[str, Any]] = {}
+    stale_previous = load_stale_state(state_dir)
     held_new = {iso2: dict(entries) for iso2, entries in held_state.items()}
     exit_code = 0
 
@@ -540,6 +563,14 @@ def run(
             # Zero rows where rows existed stays a hard failure even with --force
             if force and not is_safe and len(parse_result.records) > 0:
                 logger.warning(f"{iso2}: safety check bypassed by --force ({reason})")
+                is_safe, reason = True, None
+
+            if (not is_safe and not (reason and reason.startswith("zero records"))
+                    and should_accept_block(stale_previous.get(iso2), revid)):
+                runs = stale_previous[iso2]["blocked_runs"] + 1
+                logger.warning(f"{iso2}: ACCEPTED after {runs} blocked runs on revision {revid} ({reason})")
+                results["accepted_after_block"].append(
+                    {"passport": iso2, "runs": runs, "revision": revid, "reason": reason})
                 is_safe, reason = True, None
 
             if not is_safe:
@@ -663,7 +694,7 @@ def run(
 
     # Track how many runs in a row each passport has been stale
     stale_state = update_stale_state(
-        load_stale_state(state_dir), stale_now,
+        stale_previous, stale_now,
         processed={p["passport"] for p in mapped_pages}, known=mapped_iso2s)
     passports_stale = [
         {

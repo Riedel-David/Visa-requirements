@@ -171,14 +171,20 @@ jobs:
                             f"{h['published_status']} -> {h['held_status']}, first seen {h['first_seen']}")
           PY
 
-      - name: Summarize new unmapped items
+      - name: Summarize run alerts
         if: always()
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
           import os
           if os.path.exists("out/summary.json"):
-              new = json.load(open("out/summary.json")).get("new_unmapped") or {}
+              summary = json.load(open("out/summary.json"))
+              if summary.get("accepted_after_block"):
+                  print("## Accepted after being blocked\n")
+              for a in summary.get("accepted_after_block") or []:
+                  print(f"- {a['passport']}: blocked {a['runs']} runs in a row on revision "
+                        f"{a['revision']}, new data accepted ({a['reason']})\n")
+              new = summary.get("new_unmapped") or {}
               if any(new.values()):
                   print("## New unmapped items\n")
                   for key, items in new.items():

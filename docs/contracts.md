@@ -116,10 +116,11 @@ before travelling."
   before, an exception on a page, schema-invalid output), or a passport that is blocked by the thresholds
   and stale for 3+ consecutive runs (any reason) (`BLOCKED_ALERT_RUNS` in `run.py`; written before exiting so the
   failed-run notification fires). Good passports are still written before exiting 1.
+  A blocked passport is accepted (published as if the thresholds had passed, stale entry cleared, WARNING logged, listed in `accepted_after_block`) on its `BLOCK_ACCEPT_RUNS` (8th) consecutive blocked run on the same revision; `state/stale.json` entries carry `blocked_revision` and `blocked_runs` for this, and a revision change, a clean run or any other stale reason restarts the count. Only the diff thresholds are bypassed: not the hold, the cooling-off, or zero-row detection (a failure, never accepted).
 - `out/summary.json`: `{"pages_found", "pages_mapped", "pages_unmapped": [...], "pages_parsed",
   "pages_skipped_unchanged", "rows", "blocked": [{"passport","reason"}], "failed":
   [{"passport","reason"}], "unmapped_statuses": [...], "unmapped_destinations": [...],
-  "deferred": [{"passport","revid","timestamp"}], "new_unmapped": {"statuses": [], "destinations": [], "pages": []}, "changes": n}`.
+  "deferred": [{"passport","revid","timestamp"}], "accepted_after_block": [{"passport","runs","revision","reason"}], "new_unmapped": {"statuses": [], "destinations": [], "pages": []}, "changes": n}`.
 
 ## Wikipedia access
 

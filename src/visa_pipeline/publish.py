@@ -320,6 +320,13 @@ def write_report(
         f.write("# Pipeline Run Report\n\n")
 
         # Alerts first: the issue body is cut from the top of this file
+        if summary.get("accepted_after_block"):
+            f.write(f"## Accepted after being blocked ({len(summary['accepted_after_block'])})\n\n")
+            for a in summary["accepted_after_block"]:
+                f.write(f"- **{a['passport']}**: blocked {a['runs']} runs in a row on revision "
+                        f"{a['revision']}, new data accepted ({a['reason']})\n")
+            f.write("\n")
+
         new_unmapped = summary.get("new_unmapped") or {}
         if any(new_unmapped.values()):
             f.write("## New unmapped items\n\n")
