@@ -73,9 +73,9 @@ jobs:
       - name: Check for data changes
         id: check_changes
         run: |
-          # status.json (last_checked_at) and state/stale.json (streak counters) change on
+          # status.json (last_checked_at) and state/stale.json (streak counters) and state/held.json (hold timers) change on
           # every run; they must not count as a data change (commit message, tag, release)
-          if [ -n "$(git status --porcelain data state ':(exclude)data/status.json' ':(exclude)state/stale.json')" ]; then
+          if [ -n "$(git status --porcelain data state ':(exclude)data/status.json' ':(exclude)state/stale.json' ':(exclude)state/held.json')" ]; then
             echo "data_changed=true" >> $GITHUB_OUTPUT
           else
             echo "data_changed=false" >> $GITHUB_OUTPUT
@@ -154,6 +154,22 @@ jobs:
             --title "Visa data ${TAG#data-}" \
             --notes-file release-notes.md \
             data/all.json data/passport-index-*.csv
+
+      - name: Summarize held flips
+        if: always()
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          import os
+          if os.path.exists("out/summary.json"):
+              held = json.load(open("out/summary.json")).get("held") or []
+              if held:
+                  print("## Held flips to visa_free\n")
+                  for h in held:
+                      area = f" ({h['area']})" if h.get("area") else ""
+                      print(f"- {h['passport']}>{h['destination']}{area}: "
+                            f"{h['published_status']} -> {h['held_status']}, first seen {h['first_seen']}")
+          PY
 
       - name: Check for pipeline issues
         id: check_issues
