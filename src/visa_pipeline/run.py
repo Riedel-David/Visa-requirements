@@ -49,6 +49,8 @@ BLOCKED_ALERT_RUNS = 3
 # (the page has stopped moving, so the change is no longer a transient edit). It bypasses
 # only the diff thresholds, never the hold, the cooling-off or zero-row detection.
 BLOCK_ACCEPT_RUNS = 8
+# ... and the streak must also span this many days, so manual re-runs cannot reach it early
+BLOCK_ACCEPT_DAYS = 56
 
 
 def compute_parser_fingerprint() -> str:
@@ -207,7 +209,8 @@ def update_stale_state(
     previous: dict[str, dict[str, Any]],
     stale_now: dict[str, dict[str, Any]],
     processed: set[str],
-    known: set[str]
+    known: set[str],
+    today: str | None = None
 ) -> dict[str, dict[str, Any]]:
     """Compute the new stale state.
 
@@ -216,6 +219,7 @@ def update_stale_state(
     dropped. Entries for passports not processed (``--only``) carry over unchanged
     if still ``known``.
     """
+    today_str = today or datetime.now(timezone.utc).date().isoformat()
     new_state = {iso2: entry for iso2, entry in previous.items()
                  if iso2 not in processed and iso2 in known}
     for iso2, entry in stale_now.items():
@@ -232,17 +236,29 @@ def update_stale_state(
                     and prev.get("blocked_revision") == entry["latest_seen_revision"])
             new_state[iso2]["blocked_revision"] = entry["latest_seen_revision"]
             new_state[iso2]["blocked_runs"] = prev["blocked_runs"] + 1 if same else 1
+            new_state[iso2]["blocked_since"] = (
+                prev.get("blocked_since") or today_str if same else today_str)
     return new_state
 
 
-def should_accept_block(prev_entry: dict[str, Any] | None, revid: int) -> bool:
-    """True if a passport blocked again this run on ``revid`` has now been blocked
-    ``BLOCK_ACCEPT_RUNS`` runs in a row on that same revision (``prev_entry`` is
-    its stale.json entry from the previous run)."""
-    return bool(prev_entry
-                and prev_entry.get("reason") == "blocked"
-                and prev_entry.get("blocked_revision") == revid
-                and prev_entry.get("blocked_runs", 0) + 1 >= BLOCK_ACCEPT_RUNS)
+def should_accept_block(prev_entry: dict[str, Any] | None, revid: int,
+                        reason: str | None, now: datetime) -> bool:
+    """True if a passport blocked again this run on ``revid`` (``reason``: the block reason)
+    has been blocked ``BLOCK_ACCEPT_RUNS`` runs in a row on that same revision, over at
+    least ``BLOCK_ACCEPT_DAYS`` days. ``prev_entry`` is its stale.json entry from the
+    previous run. Only a "N status changes" block is ever accepted: a record drop or zero
+    rows may be a real breakage.
+    """
+    if not (prev_entry and prev_entry.get("reason") == "blocked"
+            and prev_entry.get("blocked_revision") == revid
+            and prev_entry.get("blocked_runs", 0) + 1 >= BLOCK_ACCEPT_RUNS
+            and reason and "status changes" in reason):
+        return False
+    try:
+        since = datetime.fromisoformat(str(prev_entry.get("blocked_since"))).replace(tzinfo=timezone.utc)
+    except ValueError:
+        return False
+    return now - since >= timedelta(days=BLOCK_ACCEPT_DAYS)
 
 
 def needs_update(
@@ -565,8 +581,7 @@ def run(
                 logger.warning(f"{iso2}: safety check bypassed by --force ({reason})")
                 is_safe, reason = True, None
 
-            if (not is_safe and not (reason and reason.startswith("zero records"))
-                    and should_accept_block(stale_previous.get(iso2), revid)):
+            if not is_safe and should_accept_block(stale_previous.get(iso2), revid, reason, now):
                 runs = stale_previous[iso2]["blocked_runs"] + 1
                 logger.warning(f"{iso2}: ACCEPTED after {runs} blocked runs on revision {revid} ({reason})")
                 results["accepted_after_block"].append(
@@ -695,7 +710,8 @@ def run(
     # Track how many runs in a row each passport has been stale
     stale_state = update_stale_state(
         stale_previous, stale_now,
-        processed={p["passport"] for p in mapped_pages}, known=mapped_iso2s)
+        processed={p["passport"] for p in mapped_pages}, known=mapped_iso2s,
+        today=now.astimezone(timezone.utc).date().isoformat())
     passports_stale = [
         {
             "passport": iso2,
