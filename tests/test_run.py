@@ -156,6 +156,7 @@ def test_parser_fingerprint_matching_skips(tmp_path):
     state_dir = tmp_path / "state"
     out_dir = tmp_path / "out"
     state_dir.mkdir(parents=True)
+    (state_dir / "unmapped_seen.json").write_text('{"statuses": [], "destinations": [], "pages": []}')  # baseline exists
 
     # Create pages.json with proper format (use recent date to avoid cache expiration)
     from datetime import datetime, timezone
