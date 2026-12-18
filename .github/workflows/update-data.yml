@@ -157,6 +157,7 @@ jobs:
 
       - name: Summarize held flips
         if: always()
+        continue-on-error: true  # cosmetic: must never block the Pages deploy
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
@@ -173,6 +174,7 @@ jobs:
 
       - name: Summarize run alerts
         if: always()
+        continue-on-error: true  # cosmetic: must never block the Pages deploy
         run: |
           python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
@@ -185,6 +187,9 @@ jobs:
               for a in summary.get("accepted_after_block") or []:
                   print(f"- {a['passport']}: blocked {a['runs']} runs in a row by the same "
                         f"{a['changed_rows']} rows, new data accepted ({a['reason']})\n")
+              if summary.get("unmapped_seen_rebuilt"):
+                  print("## Unmapped-items state rebuilt\n")
+                  print("state/unmapped_seen.json was unreadable and has been rebuilt from this run.\n")
               new = summary.get("new_unmapped") or {}
               if any(new.values()):
                   print("## New unmapped items\n")
@@ -212,7 +217,8 @@ jobs:
               data = json.load(f)
               new = any((data.get('new_unmapped') or {}).values())
               has = bool(data.get('blocked') or data.get('failed') or new
-                       or data.get('accepted_after_block'))
+                       or data.get('accepted_after_block')
+                       or data.get('unmapped_seen_rebuilt'))
               print('true' if has else 'false')
           ")
           echo "has_issues=$HAS_ISSUES" >> $GITHUB_OUTPUT

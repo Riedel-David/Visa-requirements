@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import json
 import logging
+import re
+import shutil
 from pathlib import Path
 from typing import Any
 
@@ -24,14 +26,25 @@ REPORT_CAP = 50
 Seen = dict[str, set[str]]
 
 
-def md_item(text: Any) -> str:
-    """Make Wikipedia-sourced text safe to put in report.md / the step summary: no backtick
-    (cannot open or close a code span), no line break, no live @mention or link/image."""
+def md_code(text: Any) -> str:
+    """Text for inside a code span: no backtick (cannot close the span) and no line break.
+    Nothing is entity-escaped (entities show literally in a code span)."""
     out = str(text)
     for ch in ("`", "\r", "\n"):
         out = out.replace(ch, " ")
-    return out.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") \
-        .replace("@", "&#64;").replace("[", "&#91;").replace("]", "&#93;")
+    return out
+
+
+def md_item(text: Any) -> str:
+    """Make Wikipedia-sourced text safe to put in running markdown (report.md, the step
+    summary): no code span, no line break, no live @mention, #123 reference, link,
+    autolink or emphasis."""
+    out = md_code(text).replace("&", "&amp;")
+    out = re.sub(r"#(?=\d)", "&#35;", out)  # before other entities are inserted (they contain '#')
+    for ch, ent in (("<", "&lt;"), (">", "&gt;"), ("@", "&#64;"), ("[", "&#91;"), ("]", "&#93;"),
+                    ("*", "&#42;"), ("_", "&#95;"), ("|", "&#124;"), ("~", "&#126;")):
+        out = out.replace(ch, ent)
+    return out.replace("://", "&#58;//")
 
 
 def collect_unmapped(results: dict[str, Any]) -> Seen:
@@ -78,15 +91,27 @@ def capped(items: list[str], cap: int = REPORT_CAP) -> tuple[list[str], int]:
     return items[:cap], max(0, len(items) - cap)
 
 
-def track_unmapped(results: dict[str, Any], state_dir: Path, only: bool) -> dict[str, list[str]]:
+def backup_corrupt(state_dir: Path) -> None:
+    """Keep an unreadable seen file as state/unmapped_seen.json.corrupt (gitignored)."""
+    src = state_dir / SEEN_FILE
+    try:
+        shutil.copyfile(src, src.with_name(SEEN_FILE + ".corrupt"))
+    except OSError as e:
+        logger.error(f"could not back up unreadable {SEEN_FILE}: {e}")
+
+
+def track_unmapped(results: dict[str, Any], state_dir: Path, only: bool,
+                   loaded: tuple[Seen | None, bool] | None = None) -> dict[str, list[str]]:
     """Return the unmapped items not seen before and persist the grown set.
 
-    No file yet = baseline: stored (full runs only), nothing reported. A partial
-    (--only) run may add items but never baselines. An unreadable file is not
-    overwritten and everything counts as new (an alert beats silence).
+    ``loaded`` is the already loaded (seen, corrupt) pair. No file yet = baseline: stored
+    (full runs only), nothing reported. A partial (--only) run may add items but never
+    baselines. When still unreadable here (only a partial run gets this far: a full run
+    backs the file up and rebuilds it first) it is not overwritten and everything counts
+    as new (an alert beats silence).
     """
     current = collect_unmapped(results)
-    seen, corrupt = load_unmapped_seen(state_dir)
+    seen, corrupt = loaded if loaded is not None else load_unmapped_seen(state_dir)
     results["unmapped_seen_corrupt"] = corrupt
     if corrupt:
         return diff_unmapped(current, {k: set() for k in KEYS})

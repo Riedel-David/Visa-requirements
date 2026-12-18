@@ -1,6 +1,7 @@
 """Alert on newly seen unmapped statuses, destinations and pages (state/unmapped_seen.json)."""
 
 import json
+import re
 from datetime import datetime, timezone
 
 from visa_pipeline.alerts import (
@@ -151,14 +152,6 @@ def test_run_baseline_then_alert_once(tmp_path):
     assert _seen(env)["statuses"] == ["Brand new", "Weird"]  # never shrinks
 
 
-def test_run_corrupt_file_alerts_everything_and_is_not_overwritten(tmp_path):
-    env = _env(tmp_path)
-    (env[1] / "unmapped_seen.json").write_text("{broken")
-    code, summary = _run(env, 101, statuses=["Weird"])
-    assert summary["new_unmapped"]["statuses"] == ["Weird"]
-    assert (env[1] / "unmapped_seen.json").read_text() == "{broken"
-
-
 def test_report_caps_long_lists(tmp_path):
     env = _env(tmp_path)
     _run(env, 101)  # baseline (empty)
@@ -245,21 +238,80 @@ def test_missing_file_with_only_does_not_reparse_everything(tmp_path):
     assert not (env[1] / "unmapped_seen.json").exists()
 
 
-def test_corrupt_file_does_not_trigger_the_reparse(tmp_path):
+def test_corrupt_file_self_heals_on_a_full_run(tmp_path):
     env = _two_env(tmp_path)
     (env[1] / "unmapped_seen.json").write_text("{broken")
-    _, fetched, summary = _run_two(env)
+    code, fetched, summary = _run_two(env)
+    assert code == 0 and fetched == ["DE page", "FR page"]  # reparsed like a missing file
+    assert (env[1] / "unmapped_seen.json.corrupt").read_text() == "{broken"
+    assert _seen(env)["statuses"] == ["odd DE", "odd FR"]  # rebuilt from this run
+    assert summary["unmapped_seen_rebuilt"] is True and summary["new_unmapped"] == EMPTY
+    top = (env[2] / "report.md").read_text().split("## Discovery")[0]
+    assert "state/unmapped_seen.json was unreadable and has been rebuilt" in top
+    code, fetched, summary = _run_two(env)  # healed: alerts once only
+    assert fetched == [] and summary["unmapped_seen_rebuilt"] is False
+    assert "rebuilt" not in (env[2] / "report.md").read_text()
+
+
+def test_corrupt_backup_overwrites_the_previous_one(tmp_path):
+    env = _two_env(tmp_path)
+    (env[1] / "unmapped_seen.json.corrupt").write_text("old backup")
+    (env[1] / "unmapped_seen.json").write_text("{broken")
+    _run_two(env)
+    assert (env[1] / "unmapped_seen.json.corrupt").read_text() == "{broken"
+
+
+def test_corrupt_file_with_only_is_untouched_and_everything_is_new(tmp_path):
+    env = _two_env(tmp_path)
+    (env[1] / "unmapped_seen.json").write_text("{broken")
+    _, fetched, summary = _run_two(env, only=["DE"])
     assert fetched == []
+    assert (env[1] / "unmapped_seen.json").read_text() == "{broken"
+    assert not (env[1] / "unmapped_seen.json.corrupt").exists()
+    assert summary["unmapped_seen_corrupt"] is True and summary["unmapped_seen_rebuilt"] is False
 
 
-HOSTILE = "x` @someone [l](http://e)\nnext\rline"
+def test_track_corrupt_reports_all_and_does_not_write(tmp_path):
+    (tmp_path / "unmapped_seen.json").write_text("{broken")
+    results = {"unmapped_statuses": [{"raw_status": "a"}], "unmapped_destinations": [],
+               "pages_unmapped": []}
+    assert track_unmapped(results, tmp_path, only=True, loaded=(None, True))["statuses"] == ["a"]
+    assert (tmp_path / "unmapped_seen.json").read_text() == "{broken"
+
+
+def test_run_reads_the_seen_file_once(tmp_path, monkeypatch):
+    import visa_pipeline.alerts as alerts
+    import visa_pipeline.run as run_mod
+    calls = []
+    real = alerts.load_unmapped_seen
+    monkeypatch.setattr(run_mod, "load_unmapped_seen", lambda d: calls.append(d) or real(d))
+    monkeypatch.setattr(alerts, "load_unmapped_seen", lambda d: calls.append(d) or real(d))
+    _run_two(_two_env(tmp_path))
+    assert len(calls) == 1
+
+
+def test_corrupt_backup_is_gitignored():
+    from pathlib import Path
+    ignore = (Path(__file__).parent.parent / ".gitignore").read_text().split()
+    assert "state/unmapped_seen.json.corrupt" in ignore
+
+
+HOSTILE = "x` @someone [l](http://e) #1 http://evil.example *x* a_b|c~d\nnext\rline"
 
 
 def test_md_item_neutralises_hostile_text():
     from visa_pipeline.alerts import md_item
     out = md_item(HOSTILE)
-    assert out == "x  &#64;someone &#91;l&#93;(http://e) next line"
-    assert not any(c in out for c in "`@[]\r\n")
+    assert out == ("x  &#64;someone &#91;l&#93;(http&#58;//e) &#35;1 http&#58;//evil.example "
+                   "&#42;x&#42; a&#95;b&#124;c&#126;d next line")
+    assert not any(c in out for c in "`@[]*_|~\r\n") and "://" not in out
+    assert not re.search(r"(?<!&)#\d", out)  # no live issue reference (entities like &#35; are fine)
+    assert md_item("a & <b>") == "a &amp; &lt;b&gt;" and md_item("C#") == "C#"
+
+
+def test_md_code_only_strips_backticks_and_newlines():
+    from visa_pipeline.alerts import md_code
+    assert md_code("a`b\nc\rd @x [y] http://e") == "a b c d @x [y] http://e"
 
 
 def test_report_renders_hostile_items_safely(tmp_path):
@@ -267,20 +319,13 @@ def test_report_renders_hostile_items_safely(tmp_path):
     _run(env, 101)  # baseline
     _run(env, 102, statuses=[HOSTILE], destinations=[HOSTILE])
     top = (env[2] / "report.md").read_text().split("## Discovery")[0]
-    assert "@someone" not in top and "[l]" not in top
+    for bad in ("@someone", "[l]", "://", "*x*"):
+        assert bad not in top
+    assert not re.search(r"(?<!&)#\d", top)
     assert "&#64;someone" in top
     assert top.count("`") % 2 == 0 and "`x" not in top  # no code span can be opened by an item
-
-
-def test_corrupt_file_is_stated_in_report_and_summary(tmp_path):
-    env = _env(tmp_path)
-    (env[1] / "unmapped_seen.json").write_text("{broken")
-    code, summary = _run(env, 101, statuses=["Weird"])
-    assert code == 0 and summary["unmapped_seen_corrupt"] is True
-    top = (env[2] / "report.md").read_text().split("## Discovery")[0]
-    assert "state/unmapped_seen.json unreadable, all unmapped items listed as new" in top
-    _, summary = (lambda d: (d.mkdir(), _run(_env(d), 101))[1])(tmp_path / "ok")
-    assert summary["unmapped_seen_corrupt"] is False
+    rest = (env[2] / "report.md").read_text().split("## Discovery")[1]
+    assert "- `x  @someone [l](http://e) #1" in rest  # code-span list: stripped, not entity-escaped
 
 
 def _workflow_step(name):
@@ -290,11 +335,18 @@ def _workflow_step(name):
     return next(s for s in wf["jobs"]["update"]["steps"] if s.get("name") == name)
 
 
-def test_issue_check_fires_on_new_unmapped_and_accepted_block():
+def test_issue_check_fires_on_new_unmapped_accepted_block_and_rebuild():
     script = _workflow_step("Check for pipeline issues")["run"]
-    assert "new_unmapped" in script and "accepted_after_block" in script
+    for key in ("new_unmapped", "accepted_after_block", "unmapped_seen_rebuilt"):
+        assert key in script
+
+
+def test_cosmetic_summary_steps_cannot_block_the_deploy():
+    for name in ("Summarize run alerts", "Summarize held flips"):
+        assert _workflow_step(name).get("continue-on-error") is True
 
 
 def test_step_summary_uses_the_markdown_helper_and_states_corruption():
     script = _workflow_step("Summarize run alerts")["run"]
     assert "md_item" in script and "unmapped_seen_corrupt" in script
+    assert "unmapped_seen_rebuilt" in script

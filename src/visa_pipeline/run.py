@@ -35,7 +35,7 @@ from .publish import (
 )
 from .exports import write_csv_exports
 from .hold import apply_hold
-from .alerts import load_unmapped_seen, track_unmapped
+from .alerts import backup_corrupt, load_unmapped_seen, track_unmapped
 
 
 logger = logging.getLogger(__name__)
@@ -410,12 +410,17 @@ def run(
 
     # No unmapped_seen.json yet (first run after deploy): reparse every page so the baseline
     # covers all passports, not just the changed ones. This goes through the thresholds and
-    # the hold (it is not --force). A partial run never baselines; a corrupt file is left
-    # alone (fail loud, see alerts.track_unmapped).
+    # the hold (it is not --force). An unreadable file on a full run is backed up and treated
+    # the same way (self-heal, alerted once). A partial run never baselines or rebuilds.
+    seen_loaded = load_unmapped_seen(state_dir)
+    unmapped_rebuilt = False
     if not only:
-        seen_unmapped, seen_corrupt = load_unmapped_seen(state_dir)
-        if seen_unmapped is None and not seen_corrupt:
-            logger.info("No unmapped_seen.json yet - will reparse all pages for a complete baseline")
+        if seen_loaded[1]:
+            backup_corrupt(state_dir)
+            unmapped_rebuilt = True
+            seen_loaded = (None, False)
+        if seen_loaded[0] is None:
+            logger.info("No usable unmapped_seen.json - will reparse all pages for a complete baseline")
             reparse_all = True
 
     # Check if parser code changed
@@ -483,6 +488,8 @@ def run(
         "unmapped_destinations": [],
         "new_unmapped": {"statuses": [], "destinations": [], "pages": []},
         "accepted_after_block": [],
+        "unmapped_seen_corrupt": False,
+        "unmapped_seen_rebuilt": unmapped_rebuilt,
         "changes": 0
     }
 
@@ -722,7 +729,7 @@ def run(
     results["rows"] = sum(len(records) for records in all_passports_data.values())
 
     # Unmapped items not seen on an earlier run (alerted on; see alerts.py)
-    results["new_unmapped"] = track_unmapped(results, state_dir, only=bool(only))
+    results["new_unmapped"] = track_unmapped(results, state_dir, only=bool(only), loaded=seen_loaded)
 
     # Save revisions state
     save_revisions_state(state_dir, stored_revisions)

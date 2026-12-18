@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 from typing import Any
 
-from .alerts import capped, md_item
+from .alerts import capped, md_code, md_item
 
 # Version of the passport/index/all data files (status.json has its own).
 DATA_SCHEMA_VERSION = "1.1.0"
@@ -327,6 +327,12 @@ def write_report(
                         f"{a['changed_rows']} rows, new data accepted ({a['reason']})\n")
             f.write("\n")
 
+        if summary.get("unmapped_seen_rebuilt"):
+            f.write("## Unmapped-items state rebuilt\n\n")
+            f.write("state/unmapped_seen.json was unreadable and has been rebuilt from this run "
+                    "(a copy of the damaged file is in state/unmapped_seen.json.corrupt, "
+                    "gitignored). Items seen before the damage may be listed as new later.\n\n")
+
         new_unmapped = summary.get("new_unmapped") or {}
         if any(new_unmapped.values()):
             f.write("## New unmapped items\n\n")
@@ -398,7 +404,7 @@ def write_report(
 
             for raw_status in sorted(status_counts.keys(), key=lambda k: status_counts[k], reverse=True):
                 count = status_counts[raw_status]
-                f.write(f"- `{md_item(raw_status)}`: {count}\n")
+                f.write(f"- `{md_code(raw_status)}`: {count}\n")
             f.write("\n")
 
         if summary["unmapped_destinations"]:
