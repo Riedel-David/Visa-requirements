@@ -176,7 +176,11 @@ def load_held_state(state_dir: Path) -> tuple[dict[str, dict[str, dict[str, str]
     try:
         with open(held_file) as f:
             data = json.load(f)
-        if not (isinstance(data, dict) and all(isinstance(v, dict) for v in data.values())):
+        if not (isinstance(data, dict) and all(
+                isinstance(entries, dict) and all(
+                    isinstance(e, dict) and all(isinstance(v, str) for v in e.values())
+                    for e in entries.values())
+                for entries in data.values())):
             raise ValueError("unexpected structure")
         return data, False
     except (OSError, ValueError) as e:
@@ -644,7 +648,8 @@ def run(
 
     # Save revisions state
     save_revisions_state(state_dir, stored_revisions)
-    save_held_state(state_dir, {iso2: e for iso2, e in held_new.items() if iso2 in mapped_iso2s})
+    if not held_corrupt:  # never overwrite an unreadable file: it is left for a human to fix
+        save_held_state(state_dir, {iso2: e for iso2, e in held_new.items() if iso2 in mapped_iso2s})
 
     # Track how many runs in a row each passport has been stale
     stale_state = update_stale_state(
@@ -694,6 +699,11 @@ def run(
     if long_blocked:
         logger.error(f"Blocked by safety thresholds for {BLOCKED_ALERT_RUNS}+ runs in a row: "
                      + ", ".join(long_blocked))
+        exit_code = 1
+
+    if held_corrupt:
+        logger.error("state/held.json is unreadable and was left untouched; fix or delete it. "
+                     "Flips to visa_free are held until then")
         exit_code = 1
 
     return exit_code

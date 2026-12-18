@@ -22,6 +22,8 @@ HELD_FROM = frozenset({
     "visa_on_arrival", "eta", "evisa", "visa_required",
     "permit_required", "admission_refused", "travel_ban",
 })
+# Statuses that are never the source of a held flip. A test forces a decision for new statuses.
+HOLD_EXCLUDED = frozenset({"visa_free", "special"})
 
 
 def hold_key(destination: str, area: str | None) -> str:

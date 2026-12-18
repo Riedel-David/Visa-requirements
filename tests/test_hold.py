@@ -1,4 +1,5 @@
 from datetime import datetime, timezone
+import json
 
 from visa_pipeline.hold import apply_hold, HOLD_DAYS
 
@@ -158,4 +159,90 @@ def test_run_holds_flip_publishes_rest_and_reparses_until_release(tmp_path):
     assert "DE page" not in client.fetched
 
 
-from datetime import datetime, timezone  # noqa: E402
+
+
+def _hold_env(tmp_path, rev=200, flip=("AD",)):
+    from visa_pipeline.extract_main import ParseResult
+    from test_run import _two_page_env, _TwoPageClient, _record, CODES
+
+    data_dir, state_dir, out_dir = _two_page_env(tmp_path, {"DE": {"revid": 100}, "FR": {"revid": 100}})
+
+    class Client(_TwoPageClient):
+        def revisions(self, titles):
+            return {t: {"revid": rev, "timestamp": "2024-01-01T00:00:00Z"} for t in titles}
+
+        def page_wikitext(self, title):
+            text, _ = super().page_wikitext(title)
+            return text, rev
+
+    def parse_page(wikitext, *, passport, title, revid, transclusions):
+        return ParseResult(records=[dict(_record(c, "visa_free" if c in flip else "visa_required"),
+                                         passport=passport) for c in CODES],
+                           unmapped_statuses=[], unmapped_destinations=[], warnings=[])
+
+    def go(now, **kw):
+        from visa_pipeline.run import run
+        client = Client()
+        code = run(data_dir=data_dir, state_dir=state_dir, out_dir=out_dir, parse_page=parse_page,
+                   client=client, refresh_pages=False, now=now, **kw)
+        de = json.loads((data_dir / "passports" / "DE.json").read_text())
+        return code, client, {r["destination"]: r["status"] for r in de["records"]}
+
+    return state_dir, out_dir, go
+
+
+def test_force_does_not_bypass_hold(tmp_path):
+    state_dir, out_dir, go = _hold_env(tmp_path)
+    code, _, st = go(NOW, force=True)
+    assert st["AD"] == "visa_required"
+    assert "AD|" in json.loads((state_dir / "held.json").read_text())["DE"]
+
+
+def test_corrupt_held_file_is_kept_run_fails_and_unchanged_passports_untouched(tmp_path):
+    state_dir, out_dir, go = _hold_env(tmp_path, rev=100)  # revision unchanged
+    (state_dir / "held.json").write_text("{broken")
+    before = (tmp_path / "data" / "passports" / "DE.json").read_text()
+    code, _, st = go(NOW)
+    assert code == 1
+    assert (state_dir / "held.json").read_text() == "{broken"
+    assert (tmp_path / "data" / "passports" / "DE.json").read_text() == before
+
+
+def test_corrupt_held_file_still_holds_parsed_flips(tmp_path):
+    state_dir, out_dir, go = _hold_env(tmp_path)
+    (state_dir / "held.json").write_text("[]")
+    code, _, st = go(NOW)
+    assert code == 1 and st["AD"] == "visa_required"
+    assert (state_dir / "held.json").read_text() == "[]"
+
+
+def test_held_state_inner_structure_is_validated(tmp_path):
+    from visa_pipeline.run import load_held_state
+    for bad in ('{"DE": {"AD|": "x"}}', '{"DE": {"AD|": {"first_seen": 5}}}', '{"DE": []}'):
+        (tmp_path / "held.json").write_text(bad)
+        assert load_held_state(tmp_path) == ({}, True), bad
+    (tmp_path / "held.json").write_text(
+        '{"DE": {"AD|": {"held_status": "visa_free", "published_status": "evisa", "first_seen": "2024-01-01"}}}')
+    assert load_held_state(tmp_path)[1] is False
+
+
+def test_every_schema_status_has_a_hold_decision():
+    from pathlib import Path
+    import visa_pipeline
+    from visa_pipeline.hold import HELD_FROM, HOLD_EXCLUDED
+    schema = json.loads((Path(visa_pipeline.__file__).parent / "schema" / "passport.schema.json").read_text())
+
+    def find(node):
+        if isinstance(node, dict):
+            if "visa_required" in node.get("enum", []):
+                yield set(node["enum"])
+            for v in node.values():
+                yield from find(v)
+        elif isinstance(node, list):
+            for v in node:
+                yield from find(v)
+    enums = list(find(schema))
+    assert enums
+    for enum in enums:
+        assert enum <= HELD_FROM | HOLD_EXCLUDED, enum - (HELD_FROM | HOLD_EXCLUDED)
+    assert HOLD_EXCLUDED == {"visa_free", "special"}

@@ -108,7 +108,7 @@ before travelling."
 (`--force` bypasses the diff thresholds, not the 24h cooling-off, not the hold on flips to `visa_free`, and not zero-row detection.)
 
 - `data/` = published, committed output. Also the "previous run" for diffs.
-- `state/` = committed run state: `pages.json` (discovered pages + mapping), `revisions.json`, `stale.json` (per-passport stale streaks) and `held.json` (`{iso2: {"DEST|AREA": {held_status, published_status, first_seen}}}`: a row that flips to `visa_free` from any more restrictive status keeps its old published value until the same value is seen again 7+ days after `first_seen`; passports with entries are reparsed every run; an unreadable file holds every flip).
+- `state/` = committed run state: `pages.json` (discovered pages + mapping), `revisions.json`, `stale.json` (per-passport stale streaks) and `held.json` (`{iso2: {"DEST|AREA": {held_status, published_status, first_seen}}}`: a row that flips to `visa_free` from any more restrictive status keeps its old published value until the same value is seen again 7+ days after `first_seen`; passports with entries are reparsed every run; an unreadable file is left untouched, every parsed flip is held and the run exits 1). A mass flip is held silently (the change cap does not see it) and the cap applies when the rows are released a week later; this is known behaviour.
 - `data/status.json` = rewritten on every full run (`--only` runs leave it alone).
 - `out/` = gitignored run artifacts: `summary.json`, `report.md`, `changelog.md`.
 - Exit 0 = ok (blocked passports allowed, unless the streak rule below applies). Exit 1 = a hard failure (zero rows where rows existed
