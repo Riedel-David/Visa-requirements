@@ -159,6 +159,8 @@ def test_tourist_card_and_typo_variants_are_mapped():
     ("Free electronic travel authorization", "eta"),
     ("eVisitors", "eta"),
     ("Special entry permit", "eta"),
+    ("Electronic Authorization System", "eta"),
+    ("Electronic Authorisation System", "eta"),
 ])
 def test_new_keys(text, expected):
     assert status.parse_status(text)[0] == expected
@@ -263,3 +265,10 @@ class TestSplitFootnoteStaysConservative:
     def test_cell_that_really_says_visa_required_still_parses_as_visa_required(self):
         assert status.split_footnote("Visa required") == ("Visa required", None)
         assert status.parse_status("Visa required") == ("visa_required", [])
+
+
+def test_electronic_authorization_system_from_template_cell():
+    """Mexico SAE: {{yes2|Electronic Authorization System}} is an eta, not special."""
+    from visa_pipeline import clean
+    text = clean.clean('{{yes2|Electronic Authorization System}}', {}, [])
+    assert status.parse_status(text) == ("eta", [])

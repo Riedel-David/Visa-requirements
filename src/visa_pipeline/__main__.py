@@ -66,7 +66,7 @@ def main() -> int:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="Reparse all pages and bypass the safety thresholds (does not bypass the 24h revision cooling-off)"
+        help="Reparse all pages and bypass the safety thresholds (does not bypass the 24h revision cooling-off or the hold on flips to visa_free)"
     )
 
     parser.add_argument(

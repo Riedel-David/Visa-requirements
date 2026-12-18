@@ -52,6 +52,10 @@ Only open an issue here if:
 - Use clear, descriptive commit messages
 - Sign your commits with `git commit -s` (Developer Certificate of Origin)
 
+### Dependency Updates
+
+Dependabot patch and minor updates are merged automatically after the tests pass; major updates stay open for review.
+
 ## Questions?
 
 Open an issue for questions about contributing or the project architecture.

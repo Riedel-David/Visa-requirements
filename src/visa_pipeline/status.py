@@ -64,6 +64,8 @@ STATUS_MAP = {
     'electronic travel authority': 'eta',
     'electronic authorization': 'eta',
     'electronic authorisation': 'eta',
+    'electronic authorization system': 'eta',  # Mexico SAE
+    'electronic authorisation system': 'eta',
     'authorisation required': 'eta',
     'authorization required': 'eta',
     'authoristion required': 'eta',  # Common typo

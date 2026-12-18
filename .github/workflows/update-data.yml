@@ -73,9 +73,9 @@ jobs:
       - name: Check for data changes
         id: check_changes
         run: |
-          # status.json (last_checked_at) and state/stale.json (streak counters) change on
-          # every run; they must not count as a data change (commit message, tag, release)
-          if [ -n "$(git status --porcelain data state ':(exclude)data/status.json' ':(exclude)state/stale.json')" ]; then
+          # status.json (last_checked_at) and state/stale.json (streak counters) and state/held.json (hold timers) change on
+          # every run, and state/unmapped_seen.json grows when a new unmapped item is seen; they must not count as a data change (commit message, tag, release)
+          if [ -n "$(git status --porcelain data state ':(exclude)data/status.json' ':(exclude)state/stale.json' ':(exclude)state/held.json' ':(exclude)state/unmapped_seen.json')" ]; then
             echo "data_changed=true" >> $GITHUB_OUTPUT
           else
             echo "data_changed=false" >> $GITHUB_OUTPUT
@@ -155,6 +155,54 @@ jobs:
             --notes-file release-notes.md \
             data/all.json data/passport-index-*.csv
 
+      - name: Summarize held flips
+        if: always()
+        continue-on-error: true  # cosmetic: must never block the Pages deploy
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          import os
+          from visa_pipeline.alerts import md_item
+          if os.path.exists("out/summary.json"):
+              held = json.load(open("out/summary.json")).get("held") or []
+              if held:
+                  print("## Held flips to visa_free\n")
+                  for h in held:
+                      area = f" ({md_item(h['area'])})" if h.get("area") else ""
+                      print(f"- {md_item(h['passport'])}>{md_item(h['destination'])}{area}: "
+                            f"{h['published_status']} -> {h['held_status']}, first seen {h['first_seen']}")
+          PY
+
+      - name: Summarize run alerts
+        if: always()
+        continue-on-error: true  # cosmetic: must never block the Pages deploy
+        run: |
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          import os
+          from visa_pipeline.alerts import md_item
+          if os.path.exists("out/summary.json"):
+              summary = json.load(open("out/summary.json"))
+              if summary.get("accepted_after_block"):
+                  print("## Accepted after being blocked\n")
+              for a in summary.get("accepted_after_block") or []:
+                  print(f"- {a['passport']}: blocked {a['runs']} runs in a row by the same "
+                        f"{a['changed_rows']} rows, new data accepted ({a['reason']})\n")
+              if summary.get("unmapped_seen_rebuilt"):
+                  print("## Unmapped-items state rebuilt\n")
+                  print("state/unmapped_seen.json was unreadable and has been rebuilt from this run.\n")
+              new = summary.get("new_unmapped") or {}
+              if any(new.values()):
+                  print("## New unmapped items\n")
+                  if summary.get("unmapped_seen_corrupt"):
+                      print("**state/unmapped_seen.json unreadable, all unmapped items listed as new.**\n")
+                  for key, items in new.items():
+                      for item in items[:50]:
+                          print(f"- {key}: {md_item(item)}")
+                      if len(items) > 50:
+                          print(f"- {key}: ... and {len(items) - 50} more")
+          PY
+
       - name: Check for pipeline issues
         id: check_issues
         if: always()
@@ -168,7 +216,10 @@ jobs:
           import json
           with open('out/summary.json') as f:
               data = json.load(f)
-              has = bool(data.get('blocked') or data.get('failed'))
+              new = any((data.get('new_unmapped') or {}).values())
+              has = bool(data.get('blocked') or data.get('failed') or new
+                       or data.get('accepted_after_block')
+                       or data.get('unmapped_seen_rebuilt'))
               print('true' if has else 'false')
           ")
           echo "has_issues=$HAS_ISSUES" >> $GITHUB_OUTPUT

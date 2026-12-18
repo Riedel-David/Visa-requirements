@@ -10,3 +10,4 @@ AGENTS.md
 *.egg-info/
 data/all.json
 data/passport-index-*.csv
+state/unmapped_seen.json.corrupt

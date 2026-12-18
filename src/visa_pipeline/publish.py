@@ -5,6 +5,8 @@ from pathlib import Path
 from datetime import datetime, timezone
 from typing import Any
 
+from .alerts import capped, md_code, md_item
+
 # Version of the passport/index/all data files (status.json has its own).
 DATA_SCHEMA_VERSION = "1.1.0"
 
@@ -317,6 +319,37 @@ def write_report(
     with open(out_dir / "report.md", "w") as f:
         f.write("# Pipeline Run Report\n\n")
 
+        # Alerts first: the issue body is cut from the top of this file
+        if summary.get("accepted_after_block"):
+            f.write(f"## Accepted after being blocked ({len(summary['accepted_after_block'])})\n\n")
+            for a in summary["accepted_after_block"]:
+                f.write(f"- **{a['passport']}**: blocked {a['runs']} runs in a row by the same "
+                        f"{a['changed_rows']} rows, new data accepted ({a['reason']})\n")
+            f.write("\n")
+
+        if summary.get("unmapped_seen_rebuilt"):
+            f.write("## Unmapped-items state rebuilt\n\n")
+            f.write("state/unmapped_seen.json was unreadable and has been rebuilt from this run "
+                    "(a copy of the damaged file is in state/unmapped_seen.json.corrupt, "
+                    "gitignored). Items seen before the damage may be listed as new later.\n\n")
+
+        new_unmapped = summary.get("new_unmapped") or {}
+        if any(new_unmapped.values()):
+            f.write("## New unmapped items\n\n")
+            if summary.get("unmapped_seen_corrupt"):
+                f.write("**state/unmapped_seen.json unreadable, all unmapped items listed as new.**\n\n")
+            for key, label in (("statuses", "statuses"), ("destinations", "destinations"),
+                               ("pages", "pages")):
+                items, more = capped(new_unmapped.get(key) or [])
+                if not items:
+                    continue
+                f.write(f"### New unmapped {label} ({len(items) + more})\n\n")
+                for item in items:
+                    f.write(f"- {md_item(item)}\n")
+                if more:
+                    f.write(f"- ... and {more} more\n")
+                f.write("\n")
+
         f.write("## Discovery\n\n")
         f.write(f"- Pages found: {summary['pages_found']}\n")
         f.write(f"- Pages mapped: {summary['pages_mapped']}\n")
@@ -325,7 +358,7 @@ def write_report(
             f.write(f"- Pages unmapped: {len(summary['pages_unmapped'])}\n\n")
             f.write("### Unmapped pages\n\n")
             for page in summary["pages_unmapped"]:
-                f.write(f"- {page['title']}: {page['reason']}\n")
+                f.write(f"- {md_item(page['title'])}: {page['reason']}\n")
             f.write("\n")
 
         f.write("## Processing\n\n")
@@ -352,6 +385,15 @@ def write_report(
                 f.write(f"- **{d['passport']}**: revision {d['revid']} ({d['timestamp']})\n")
             f.write("\n")
 
+        if summary.get("held"):
+            f.write(f"## Held flips to visa_free ({len(summary['held'])})\n\n")
+            for h in summary["held"]:
+                area = f" ({md_item(h['area'])})" if h.get("area") else ""
+                f.write(f"- **{md_item(h['passport'])}** > {md_item(h['destination'])}{area}: "
+                        f"published {h['published_status']}, held {h['held_status']}, "
+                        f"first seen {h['first_seen']}\n")
+            f.write("\n")
+
         if summary["unmapped_statuses"]:
             f.write(f"## Unmapped Statuses ({len(summary['unmapped_statuses'])})\n\n")
             # Count by raw_status
@@ -362,13 +404,13 @@ def write_report(
 
             for raw_status in sorted(status_counts.keys(), key=lambda k: status_counts[k], reverse=True):
                 count = status_counts[raw_status]
-                f.write(f"- `{raw_status}`: {count}\n")
+                f.write(f"- `{md_code(raw_status)}`: {count}\n")
             f.write("\n")
 
         if summary["unmapped_destinations"]:
             f.write(f"## Unmapped Destinations ({len(summary['unmapped_destinations'])})\n\n")
             for item in summary["unmapped_destinations"]:
-                f.write(f"- {item['passport']}: {item['destination_name']} (section: {item['section']})\n")
+                f.write(f"- {item['passport']}: {md_item(item['destination_name'])} (section: {md_item(item['section'])})\n")
             f.write("\n")
 
 

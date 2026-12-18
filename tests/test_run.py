@@ -156,6 +156,7 @@ def test_parser_fingerprint_matching_skips(tmp_path):
     state_dir = tmp_path / "state"
     out_dir = tmp_path / "out"
     state_dir.mkdir(parents=True)
+    (state_dir / "unmapped_seen.json").write_text('{"statuses": [], "destinations": [], "pages": []}')  # baseline exists
 
     # Create pages.json with proper format (use recent date to avoid cache expiration)
     from datetime import datetime, timezone
@@ -205,7 +206,7 @@ def _record(code, status):
 
 
 def _run_with_status_flip(tmp_path, revisions, **kwargs):
-    """Previous file has 20 visa_required rows; the reparse turns all of them visa_free."""
+    """Previous file has 20 visa_required rows; the reparse turns all of them evisa."""
     import json
     from datetime import datetime, timezone
     from visa_pipeline.extract_main import ParseResult
@@ -223,7 +224,7 @@ def _run_with_status_flip(tmp_path, revisions, **kwargs):
             return "== Test ==", 100
 
     def parse_page(wikitext, *, passport, title, revid, transclusions):
-        return ParseResult(records=[_record(c, "visa_free") for c in CODES],
+        return ParseResult(records=[_record(c, "evisa") for c in CODES],
                            unmapped_statuses=[], unmapped_destinations=[], warnings=[])
 
     state_dir, data_dir, out_dir = tmp_path / "state", tmp_path / "data", tmp_path / "out"
@@ -262,7 +263,7 @@ def test_parser_change_reparse_still_applies_safety_thresholds(tmp_path):
 def test_force_bypasses_safety_thresholds(tmp_path):
     _, statuses = _run_with_status_flip(
         tmp_path, {"DE": {"revid": 100}, "_parser": {"fingerprint": "old"}}, force=True)
-    assert statuses == {"visa_free"}
+    assert statuses == {"evisa"}
 
 
 def _two_page_env(tmp_path, revisions):
@@ -310,7 +311,7 @@ def _run_two(env, fail=(), flip=(), **kwargs):
     def parse_page(wikitext, *, passport, title, revid, transclusions):
         if passport in fail:
             raise RuntimeError("boom")
-        status = "visa_free" if passport in flip else "visa_required"
+        status = "evisa" if passport in flip else "visa_required"
         return ParseResult(records=[dict(_record(c, status), passport=passport) for c in CODES],
                            unmapped_statuses=[], unmapped_destinations=[], warnings=[])
 

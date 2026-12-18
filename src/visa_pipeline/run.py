@@ -18,6 +18,8 @@ from .validate import (
     validate_status_file,
     load_previous_passport,
     check_safety,
+    block_signature,
+    status_change_rows,
     get_changes_for_changelog
 )
 from .publish import (
@@ -32,6 +34,8 @@ from .publish import (
     write_summary_json
 )
 from .exports import write_csv_exports
+from .hold import apply_hold
+from .alerts import backup_corrupt, load_unmapped_seen, track_unmapped
 
 
 logger = logging.getLogger(__name__)
@@ -42,6 +46,15 @@ COOLING_OFF_HOURS = 24
 # A passport blocked by the safety thresholds this many runs in a row makes the run exit
 # non-zero (after everything is written), so the failed-run notification fires
 BLOCKED_ALERT_RUNS = 3
+
+# A passport blocked by the same "N status changes" diff on this many consecutive runs, over
+# at least BLOCK_ACCEPT_DAYS days, is accepted on that run: the 8th weekly run (7 weeks =
+# 49 days after the first). The streak follows the blocked diff, not the page revision, so
+# unrelated edits do not restart it. Only the diff thresholds are bypassed, never the hold,
+# the cooling-off or zero-row detection.
+BLOCK_ACCEPT_RUNS = 8
+# Manual re-runs cannot shorten the wait: 8 runs must also span this many days
+BLOCK_ACCEPT_DAYS = 49
 
 
 def compute_parser_fingerprint() -> str:
@@ -163,11 +176,45 @@ def save_stale_state(state_dir: Path, stale: dict[str, dict[str, Any]]) -> None:
         f.write("\n")
 
 
+def load_held_state(state_dir: Path) -> tuple[dict[str, dict[str, dict[str, str]]], bool]:
+    """Load held flips: iso2 -> {"DEST|AREA": {held_status, published_status, first_seen}}.
+
+    Returns (state, corrupt). An unreadable file yields ({}, True): the caller
+    then holds every flip and releases nothing (fail closed).
+    """
+    held_file = state_dir / "held.json"
+    if not held_file.exists():
+        return {}, False
+    try:
+        with open(held_file) as f:
+            data = json.load(f)
+        if not (isinstance(data, dict) and all(
+                isinstance(entries, dict) and all(
+                    isinstance(e, dict) and all(isinstance(v, str) for v in e.values())
+                    for e in entries.values())
+                for entries in data.values())):
+            raise ValueError("unexpected structure")
+        return data, False
+    except (OSError, ValueError) as e:
+        logger.error(f"state/held.json unreadable ({e}); holding all flips to visa_free")
+        return {}, True
+
+
+def save_held_state(state_dir: Path, held: dict[str, dict[str, dict[str, str]]]) -> None:
+    """Save held flips state file (deterministic, sorted)."""
+    state_dir.mkdir(parents=True, exist_ok=True)
+    out = {iso2: dict(sorted(entries.items())) for iso2, entries in sorted(held.items()) if entries}
+    with open(state_dir / "held.json", "w") as f:
+        json.dump(out, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
 def update_stale_state(
     previous: dict[str, dict[str, Any]],
     stale_now: dict[str, dict[str, Any]],
     processed: set[str],
-    known: set[str]
+    known: set[str],
+    today: str | None = None
 ) -> dict[str, dict[str, Any]]:
     """Compute the new stale state.
 
@@ -176,6 +223,7 @@ def update_stale_state(
     dropped. Entries for passports not processed (``--only``) carry over unchanged
     if still ``known``.
     """
+    today_str = today or datetime.now(timezone.utc).date().isoformat()
     new_state = {iso2: entry for iso2, entry in previous.items()
                  if iso2 not in processed and iso2 in known}
     for iso2, entry in stale_now.items():
@@ -186,7 +234,43 @@ def update_stale_state(
             "consecutive_runs": runs,
             "latest_seen_revision": entry["latest_seen_revision"],
         }
+        if entry["reason"] == "blocked":
+            # Acceptance streak: consecutive blocked runs with the same blocked diff
+            sig, kind = entry.get("blocked_signature"), entry.get("blocked_reason_kind")
+            same = bool(prev and prev.get("reason") in ("blocked", "cooling_off") and sig is not None
+                        and prev.get("blocked_signature") == sig
+                        and prev.get("blocked_reason_kind") == kind)
+            new_state[iso2]["blocked_signature"] = sig
+            new_state[iso2]["blocked_reason_kind"] = kind
+            new_state[iso2]["blocked_runs"] = prev["blocked_runs"] + 1 if same else 1
+            new_state[iso2]["blocked_since"] = (
+                prev.get("blocked_since") or today_str if same else today_str)
+        elif entry["reason"] == "cooling_off" and prev and prev.get("blocked_signature") is not None:
+            # A deferral is neutral for the acceptance streak: no increment, no reset
+            for key in ("blocked_signature", "blocked_reason_kind", "blocked_runs", "blocked_since"):
+                new_state[iso2][key] = prev[key]
     return new_state
+
+
+def should_accept_block(prev_entry: dict[str, Any] | None, signature: str,
+                        kind: str, now: datetime) -> bool:
+    """True if a passport blocked again this run (blocked diff ``signature``, reason
+    ``kind``) has now been blocked by that same diff ``BLOCK_ACCEPT_RUNS`` runs in a row
+    over at least ``BLOCK_ACCEPT_DAYS`` days. ``prev_entry`` is its stale.json entry from
+    the previous run. Only a "status_changes" block is ever accepted: a record drop or
+    zero rows may be a real breakage.
+    """
+    if not (prev_entry and prev_entry.get("reason") in ("blocked", "cooling_off")
+            and kind == "status_changes"
+            and prev_entry.get("blocked_reason_kind") == kind
+            and prev_entry.get("blocked_signature") == signature
+            and prev_entry.get("blocked_runs", 0) + 1 >= BLOCK_ACCEPT_RUNS):
+        return False
+    try:
+        since = datetime.fromisoformat(str(prev_entry.get("blocked_since"))).replace(tzinfo=timezone.utc)
+    except ValueError:
+        return False
+    return now - since >= timedelta(days=BLOCK_ACCEPT_DAYS)
 
 
 def needs_update(
@@ -302,6 +386,8 @@ def run(
 
     # Load stored revisions
     stored_revisions = load_revisions_state(state_dir)
+    # Passports with held rows are reparsed every run (their stored revision is current)
+    held_state, held_corrupt = load_held_state(state_dir)
 
     # Get revision info for all pages and template
     logger.info("Fetching revision info...")
@@ -326,6 +412,21 @@ def run(
             logger.info("Template changed - will reparse all pages")
             reparse_all = True
 
+    # No unmapped_seen.json yet (first run after deploy): reparse every page so the baseline
+    # covers all passports, not just the changed ones. This goes through the thresholds and
+    # the hold (it is not --force). An unreadable file on a full run is backed up and treated
+    # the same way (self-heal, alerted once). A partial run never baselines or rebuilds.
+    seen_loaded = load_unmapped_seen(state_dir)
+    unmapped_rebuilt = False
+    if not only:
+        if seen_loaded[1]:
+            backup_corrupt(state_dir)
+            unmapped_rebuilt = True
+            seen_loaded = (None, False)
+        if seen_loaded[0] is None:
+            logger.info("No usable unmapped_seen.json - will reparse all pages for a complete baseline")
+            reparse_all = True
+
     # Check if parser code changed
     current_parser_fingerprint = compute_parser_fingerprint()
     stored_parser_fingerprint = stored_revisions.get("_parser", {}).get("fingerprint")
@@ -344,7 +445,8 @@ def run(
             if is_cooling_off(page_info["passport"], revid, revision_info[title]["timestamp"],
                               stored_revisions, data_dir, now):
                 continue
-            if needs_update(page_info["passport"], revid, stored_revisions, data_dir, reparse_all):
+            if (needs_update(page_info["passport"], revid, stored_revisions, data_dir, reparse_all)
+                    or held_state.get(page_info["passport"])):
                 any_pages_to_parse = True
                 break
 
@@ -385,14 +487,21 @@ def run(
         "blocked": [],
         "failed": [],
         "deferred": [],
+        "held": [],
         "unmapped_statuses": [],
         "unmapped_destinations": [],
+        "new_unmapped": {"statuses": [], "destinations": [], "pages": []},
+        "accepted_after_block": [],
+        "unmapped_seen_corrupt": False,
+        "unmapped_seen_rebuilt": unmapped_rebuilt,
         "changes": 0
     }
 
     all_changes = []
     blocked_passports = {}
     stale_now: dict[str, dict[str, Any]] = {}
+    stale_previous = load_stale_state(state_dir)
+    held_new = {iso2: dict(entries) for iso2, entries in held_state.items()}
     exit_code = 0
 
     # Load schema
@@ -427,7 +536,8 @@ def run(
             continue
 
         # Check if update needed
-        if not needs_update(iso2, revid, stored_revisions, data_dir, reparse_all):
+        if (not needs_update(iso2, revid, stored_revisions, data_dir, reparse_all)
+                and not held_state.get(iso2)):
             logger.info(f"{iso2}: Unchanged, skipping")
             results["pages_skipped_unchanged"] += 1
             # Data already loaded, just ensure metadata is current
@@ -453,20 +563,28 @@ def run(
             results["unmapped_statuses"].extend(parse_result.unmapped_statuses)
             results["unmapped_destinations"].extend(parse_result.unmapped_destinations)
 
+            # Load previous data
+            previous_data = load_previous_passport(data_dir, iso2)
+
+            # Hold flips to visa_free (before check_safety, so held rows do not count
+            # toward the change cap). --force does not bypass this.
+            records, passport_held, held_rows = apply_hold(
+                parse_result.records,
+                previous_data["records"] if previous_data else None,
+                {} if held_corrupt else held_state.get(iso2),
+                now)
+
             # Format passport data
             passport_data = format_passport_data(
                 passport=iso2,
                 title=title,
                 revid=page_revid,
                 timestamp=timestamp,
-                records=parse_result.records
+                records=records
             )
 
             # Validate
             validate_passport_file(passport_data, schema)
-
-            # Load previous data
-            previous_data = load_previous_passport(data_dir, iso2)
 
             # Check for zero records on first run
             if len(parse_result.records) == 0 and previous_data is None:
@@ -491,6 +609,24 @@ def run(
             if force and not is_safe and len(parse_result.records) > 0:
                 logger.warning(f"{iso2}: safety check bypassed by --force ({reason})")
                 is_safe, reason = True, None
+                # Held rows must not be released on timers that ran before/during the block:
+                # hold again with no entries, so each flip waits HOLD_DAYS from today
+                records, passport_held, held_rows = apply_hold(
+                    parse_result.records, previous_data["records"], {}, now)
+                passport_data = format_passport_data(
+                    passport=iso2, title=title, revid=page_revid,
+                    timestamp=timestamp, records=records)
+                validate_passport_file(passport_data, schema)
+
+            block_kind, block_sig = block_signature(reason, passport_data, previous_data)
+            if not is_safe and should_accept_block(stale_previous.get(iso2), block_sig, block_kind, now):
+                runs = stale_previous[iso2]["blocked_runs"] + 1
+                changed_rows = len(status_change_rows(passport_data, previous_data))
+                logger.warning(f"{iso2}: ACCEPTED after {runs} blocked runs with the same "
+                               f"{changed_rows} changed rows ({reason})")
+                results["accepted_after_block"].append(
+                    {"passport": iso2, "runs": runs, "changed_rows": changed_rows, "reason": reason})
+                is_safe, reason = True, None
 
             if not is_safe:
                 # Zero records where previous had records is FAILED (exit 1), not blocked
@@ -512,7 +648,10 @@ def run(
                     "passport": iso2,
                     "reason": reason
                 })
-                stale_now[iso2] = {"reason": "blocked", "latest_seen_revision": revid}
+                # A blocked passport's hold timers restart on the first run it is published again
+                held_new.pop(iso2, None)
+                stale_now[iso2] = {"reason": "blocked", "latest_seen_revision": revid,
+                                   "blocked_signature": block_sig, "blocked_reason_kind": block_kind}
                 stored_revisions.pop(iso2, None)
                 blocked_passports[iso2] = {
                     "title": title,
@@ -524,6 +663,17 @@ def run(
                 # Keep previous data in index and all.json (already loaded)
 
                 continue
+
+            # Commit the hold decision only for a passport that goes through
+            if passport_held:
+                held_new[iso2] = passport_held
+            else:
+                held_new.pop(iso2, None)
+            for row in held_rows:
+                logger.info(f"{iso2}: HELD {row['destination']} {row['area'] or ''}: "
+                            f"{row['published_status']} -> {row['held_status']} "
+                            f"(first seen {row['first_seen']})")
+                results["held"].append({"passport": iso2, **row})
 
             # Get changes for changelog
             changes = get_changes_for_changelog(passport_data, previous_data)
@@ -564,6 +714,11 @@ def run(
                 "revid": page_revid,
                 "timestamp": timestamp
             }
+            if held_corrupt and held_rows:
+                # The hold entry cannot be saved: retry next run (as blocked pages do) so the
+                # flip is not lost once held.json is repaired. The published file still exists,
+                # so the hold still applies on the retry.
+                stored_revisions.pop(iso2, None)
 
             logger.info(f"{iso2}: Completed - {len(parse_result.records)} records")
 
@@ -587,13 +742,19 @@ def run(
     # Calculate total rows from all passport data
     results["rows"] = sum(len(records) for records in all_passports_data.values())
 
+    # Unmapped items not seen on an earlier run (alerted on; see alerts.py)
+    results["new_unmapped"] = track_unmapped(results, state_dir, only=bool(only), loaded=seen_loaded)
+
     # Save revisions state
     save_revisions_state(state_dir, stored_revisions)
+    if not held_corrupt:  # never overwrite an unreadable file: it is left for a human to fix
+        save_held_state(state_dir, {iso2: e for iso2, e in held_new.items() if iso2 in mapped_iso2s})
 
     # Track how many runs in a row each passport has been stale
     stale_state = update_stale_state(
-        load_stale_state(state_dir), stale_now,
-        processed={p["passport"] for p in mapped_pages}, known=mapped_iso2s)
+        stale_previous, stale_now,
+        processed={p["passport"] for p in mapped_pages}, known=mapped_iso2s,
+        today=now.astimezone(timezone.utc).date().isoformat())
     passports_stale = [
         {
             "passport": iso2,
@@ -627,6 +788,9 @@ def run(
 
     if results["deferred"]:
         logger.info("Deferred (cooling-off): " + ", ".join(d["passport"] for d in results["deferred"]))
+    if results["held"]:
+        logger.info(f"Held flips to visa_free ({len(results['held'])}): "
+                    + ", ".join(f"{h['passport']}>{h['destination']}" for h in results["held"]))
     logger.info(f"Pipeline complete - {results['pages_parsed']} parsed, "
                 f"{len(results['deferred'])} deferred, {results['rows']} rows")
 
@@ -635,6 +799,11 @@ def run(
     if long_blocked:
         logger.error(f"Blocked by safety thresholds for {BLOCKED_ALERT_RUNS}+ runs in a row: "
                      + ", ".join(long_blocked))
+        exit_code = 1
+
+    if held_corrupt:
+        logger.error("state/held.json is unreadable and was left untouched; fix or delete it. "
+                     "Flips to visa_free are held until then")
         exit_code = 1
 
     return exit_code
