@@ -547,14 +547,16 @@ def _parse_table_rows(table_text: str, passport: str, section_name: str,
 
         # Track unmapped statuses (only if not explicitly mapped in STATUS_MAP)
         # This excludes deliberately-special mappings like "Visa Issuance Suspended"
+        # A stay value in the status cell (e.g. "Unlimited stay") is read as the stay below
+        # when no real stay cell supplies one: status stays special (no guess) and the text
+        # is then not reported as unmapped. Otherwise it is reported (see after stay extraction).
+        status_cell_is_stay = False
+        report_unmapped = False
         if primary_status == 'special':
             normalized = status.normalize_status(status_cleaned)
             if normalized not in status.STATUS_MAP:
-                result.unmapped_statuses.append({
-                    'passport': passport,
-                    'destination_name': dest_name,
-                    'raw_status': status_cleaned
-                })
+                status_cell_is_stay = not status_in_stay and stay.is_stay_value(status_cleaned)
+                report_unmapped = True
 
         # Extract stay
         stay_days = None
@@ -569,6 +571,22 @@ def _parse_table_rows(table_text: str, passport: str, section_name: str,
             stay_raw = clean.clean(stay_text, transclusions, result.warnings).strip() or None
             if stay_raw:
                 stay_days, stay_note = stay.parse_stay(stay_raw)
+
+        # Stay value in the status cell: use it only if no real stay cell supplied one
+        if status_cell_is_stay and not stay_raw:
+            stay_raw = status_cleaned
+            stay_days, stay_note = stay.parse_stay(stay_raw)
+            stay_note = stay_note.lstrip(';, \t') if stay_note else None
+            if stay_days is None and stay_note == stay_raw:
+                stay_note = None  # same text as the stay; do not repeat it in notes
+            report_unmapped = False
+
+        if report_unmapped:
+            result.unmapped_statuses.append({
+                'passport': passport,
+                'destination_name': dest_name,
+                'raw_status': status_cleaned
+            })
 
         # Extract notes
         notes_parts = []
