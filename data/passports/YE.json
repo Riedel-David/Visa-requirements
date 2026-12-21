@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "YE",
   "source_title": "Visa requirements for Yemeni citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-  "source_revision": "1379877710",
-  "source_timestamp": "2026-10-12T11:53:08Z",
-  "generated_at": "2026-10-30T10:54:22.850238+00:00",
+  "source_revision": "1391489302",
+  "source_timestamp": "2026-12-14T16:19:09Z",
+  "generated_at": "2026-12-21T11:58:49.705256+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "Although no visa requirements exist, apply the relevant regulations of France or Spain, whichever must be transited to reach Andorra.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -35,7 +35,7 @@
       "notes": "May apply using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -49,7 +49,7 @@
       "notes": "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.\ne-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -63,7 +63,7 @@
       "notes": "Holders of a visa or residency issued by Canada, USA, United Kingdom or a Schengen Member State can obtain a visa upon arrival that costs USD100 for a maximum of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -77,7 +77,7 @@
       "notes": "Visa is not required for Holders of a valid multiple-entry Schengen, UK or US visa has been previously used once or residence permit of Schengen, UK, US or UAE 10 years.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -91,7 +91,7 @@
       "notes": "Spouses, parents, children, brothers and sisters of nationals of Armenia can obtain a visa on arrival. They must present proof confirming the relationship.\nPassengers of Armenian origin can obtain a visa on arrival. They must present proof confirming their Armenian origin.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -133,7 +133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -147,7 +147,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -175,7 +175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -217,7 +217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -245,7 +245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -259,7 +259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -273,7 +273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -287,7 +287,7 @@
       "notes": "Must have an international vaccination certificate.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -301,7 +301,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -315,7 +315,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -329,7 +329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -343,7 +343,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -357,7 +357,7 @@
       "notes": "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.\ne-Visa applicant is also subject to pay Sustainable Development Fee",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -371,7 +371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -385,7 +385,7 @@
       "notes": "Passengers can obtain a visa on arrival at Minsk (MSQ). They must have:\n- documents used during visa application. These documents must have been submitted to the Consular Division at Minsk (MSQ) at least 3 (for short-term visas) or 5 working days (for long-term visas) before departure. Or\n- a service contract issued according the laws of Belarus; or\n- an original invitation letter issued by a Belarusian tourist company or a medical/health organization. The letter must be written on official headed paper; and must have:\n- the passenger's name, passport details, purpose and duration of stay; and\n- the original signature and official seal of the head of the inviting organization. Exception: This does not apply to passengers arriving from or transiting through the Russian Fed.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -399,7 +399,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -413,7 +413,7 @@
       "notes": "US permanent residents (Green card) holders can enter visa free",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -427,7 +427,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -441,7 +441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -455,7 +455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -469,7 +469,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -483,7 +483,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -497,7 +497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -511,7 +511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -525,7 +525,7 @@
       "notes": "24-hour visa-free transit through any international airports of China (except Ürümqi), allows domestic travel through different airports.\nVisa on arrival for Macao",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -539,7 +539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -553,7 +553,7 @@
       "notes": "Holders of a valid multiple-entry visa of any member state of the Schengen Area, Canada, or the United States may enter Cost Rica without a visa for maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -567,7 +567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -581,7 +581,7 @@
       "notes": "Visa on arrival at Sal, Boa Vista, São Vicente or Santiago international airports.\nRequirement to register online 5 days before arrival\nAlso pay the airport security fee of CVE 3400 either online or on arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -595,7 +595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -609,7 +609,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -623,7 +623,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -637,7 +637,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -651,7 +651,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -665,7 +665,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -679,7 +679,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -693,7 +693,7 @@
       "notes": "Visa Issuance for passengers with a boarding authorization traveling as tourists to cities in the south of Algeria (Timimoun, Ghardaia, Ilizi, Djanet or Tamanraset) can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -707,7 +707,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -721,7 +721,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -735,7 +735,7 @@
       "notes": "Only applies citizens older than 45 or younger than 18 years of age.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -749,7 +749,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -763,7 +763,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -777,7 +777,7 @@
       "notes": "eVisa holders must arrive via Addis Ababa Bole International Airport",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -791,7 +791,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -805,7 +805,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -819,7 +819,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -833,7 +833,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -847,7 +847,7 @@
       "notes": "eVisa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -861,7 +861,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -875,7 +875,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -889,21 +889,21 @@
       "notes": "Visa Exemptions:\nPassengers with a visa issued by an EEA Member State, Bahrain, Bermuda, Canada, Cayman Isl., Falkland Isl. (Malvinas), Gibraltar, Israel, Japan, Korea (Rep.), Kuwait, New Zealand, Oman, Qatar, Saudi Arabia, Switzerland, Turks and Caicos Isl., USA, United Arab Emirates or Virgin Isl. (British) for a maximum stay of 90 days. This does not apply to passengers with an e-visa. Information: The maximum stay is granted within 180 days.\nPassengers with a visa issued by Australia or United Kingdom for a maximum stay of 90 days. Information: The maximum stay is granted within 180 days.\nPassengers with a visa issued by Australia or United Kingdom for a maximum stay of 90 days. Information: The maximum stay is granted within 180 days.\nPassengers with Georgian origins for a maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
       "destination": "GH",
       "destination_name": "Ghana",
       "area": null,
-      "status": "visa_required",
+      "status": "evisa",
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -917,7 +917,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -931,7 +931,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -945,7 +945,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -959,7 +959,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -973,7 +973,7 @@
       "notes": "Visa is not required up to 90 days if holding a valid residence permit issued by Australia, Canada, GCC member state the United States the United Kingdom or a Schengen Area Member State.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -987,7 +987,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1001,7 +1001,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1015,7 +1015,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1029,7 +1029,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1043,7 +1043,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1057,7 +1057,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1071,7 +1071,7 @@
       "notes": "Yemeni citizens require a guarantor to obtain an Indonesian eVisa; therefore, it is impossible to obtain one directly through the Directorate General of Immigration website. The travel agency acts as your sponsor during the visa application process, and Indonesia issues the visa under that company's sponsorship.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1085,7 +1085,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1099,7 +1099,7 @@
       "notes": "Confirmation from Israeli Foreign Ministry is required before a visa is issued.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1113,7 +1113,7 @@
       "notes": "Visa Exemptions:\nPassengers with a Person of Indian Origin (PIO) card.\nPassengers with an Overseas Citizen of India (OCI) card or booklet.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1127,7 +1127,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1141,7 +1141,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1155,7 +1155,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1169,7 +1169,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1183,7 +1183,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1197,7 +1197,7 @@
       "notes": "eVisa available for 3, 6, 12 Months or 5 Years",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1211,7 +1211,7 @@
       "notes": "Passengers with a passport transiting through Narita (NRT), Tokyo (HND) or Osaka (KIX) with a confirmed onward ticket for a flight to a third country within 72 hours can obtain a Shore Pass on arrival. They must not be subject to entry restrictions and they must:\n- have documents required for the next destination; and\n- have proof of sufficient funds to cover their stay; and\n- arrive at and depart from the same airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1225,7 +1225,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1239,7 +1239,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1255,7 +1255,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1269,7 +1269,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1283,7 +1283,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1297,7 +1297,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1311,7 +1311,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1325,7 +1325,7 @@
       "notes": "Multiple-Entry Visa may be granted to who entered South Korea 4 or more times within the last 2 years, or 10 or more visits in total (one of those 10 visits should be within the last 2 years).\nMay apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1339,7 +1339,7 @@
       "notes": "e-Visa can be obtained for holders of a Residence Permit issued by a GCC member state under the following conditions:\nTo be 18 years old and over.\nThe residence permit for a GCC state must be valid for at least another 3 months.\nTo be accompanied by the sponsor of the residence permit if the sponsor is an individual.\nDoes not apply to holders of a GCC Student Visa and Non-Skilled Worker Visa",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1353,7 +1353,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1369,7 +1369,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1383,7 +1383,7 @@
       "notes": "Visa Exemptions:\nPassengers of Lebanese descent with a foreign passport and a national ID card, expired passport or a civil extract issued by Lebanon.\nVisa Issuance:\nNationals of Yemen can obtain a visa on arrival at Beirut (BEY) for a maximum stay of 1 month. They must have:\n- at least USD 2,000.- in cash; and\n- a non-refundable return or circle trip ticket; and\n- a copy of a hotel reservation confirmation or a private residential address with a telephone number in Lebanon.\nThey can apply to extend their stay for an additional 2 months.\nPassengers with a confirmation that a visa has been approved before departure issued to businessmen, bankers, directors and investors by the Lebanese Immigration Directorate can obtain a visa on arrival at Beirut (BEY) for a maximum stay of 6 months.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1397,7 +1397,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1411,7 +1411,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1427,7 +1427,7 @@
       "notes": "Electronic Travel Authorization can also be obtained on arrival.\n30 days extendable to 6 months.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1441,7 +1441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1455,7 +1455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1469,7 +1469,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1483,7 +1483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1497,7 +1497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1511,7 +1511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1553,7 +1553,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1567,7 +1567,7 @@
       "notes": "Visa Exemptions:\nPassengers with a visa, valid for the period of stay, issued by Australia, Bulgaria, Canada, Ireland (Rep.), Japan, New Zealand, Romania, USA, United Kingdom or a Schengen Member State for a maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1583,7 +1583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1597,7 +1597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1611,7 +1611,7 @@
       "notes": "Visa is not required for stays upto 15 days if holding a valid multiple entry visa of Canada, the United States, United Kingdom, Schengen Area member state, or residence permit of Schengen Area member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1625,7 +1625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1639,7 +1639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1653,7 +1653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1667,7 +1667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1681,7 +1681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1695,7 +1695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1709,7 +1709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1723,7 +1723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1737,7 +1737,7 @@
       "notes": "Visa Exemptions:\nPassengers with a multiple-entry visa issued by Canada, Japan, United Kingdom or a Schengen Member State for a maximum stay of 180 days.\nEntry may be refused by immigration officials for individuals who were previously denied a US visa, even if holding a valid Mexican visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1751,7 +1751,7 @@
       "notes": "Extendable to a yearly Yemeni Special Pass visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1765,7 +1765,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1779,7 +1779,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1793,7 +1793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1807,7 +1807,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1821,7 +1821,7 @@
       "notes": "Visa on arrival if holding a valid visa of United States, Canada, and Schengen Member state",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1835,7 +1835,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1849,7 +1849,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1865,7 +1865,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1879,7 +1879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1893,7 +1893,7 @@
       "notes": "Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1907,7 +1907,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1921,7 +1921,7 @@
       "notes": "Visa is not required for holders of a multiple-entry visa valid for at least 6 months at the time of entry or permanent residency issued by Australia, Canada, European Union, Japan, Singapore, South Korea, US, UK.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1935,7 +1935,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1949,7 +1949,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1963,7 +1963,7 @@
       "notes": "Residents of the United Arab Emirates may obtain an eVisa through the official Philippine eVisa website. A valid Emirati residence visa must be shown upon an eVisa application.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1977,7 +1977,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -1991,7 +1991,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2005,7 +2005,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2019,7 +2019,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2033,7 +2033,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2047,7 +2047,7 @@
       "notes": "May apply online",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2061,7 +2061,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2075,7 +2075,7 @@
       "notes": "Visa Exemptions:\nPassengers with a visa issued by Switzerland, United Kingdom, USA or an EEA Member State for a maximum stay of 90 days. The visa must be multiple entry and valid for the period of intended stay. Information: The maximum stay of 90 days is granted within a 6 month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2089,7 +2089,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2105,7 +2105,7 @@
       "notes": "May apply online.\nCan also be entered on an East Africa tourist visa issued by Kenya or Uganda",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2119,7 +2119,7 @@
       "notes": "Passengers with a tourist or business visa issued by USA, United Kingdom or a Schengen Member State traveling as tourists can obtain a visa on arrival for a maximum stay of 90 days. The visa must have been used at least once and should have an entry stamp of the issuing country. Passengers are allowed a total stay of 90 days within a period of 12 months. Visa fee must be paid by credit card.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2133,7 +2133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2147,7 +2147,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2161,7 +2161,7 @@
       "notes": "Nationals of Yemen arriving from Yemen for a maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2175,7 +2175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2189,7 +2189,7 @@
       "notes": "Conditions applies, else regular visa required",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2203,7 +2203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2217,7 +2217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2231,7 +2231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2245,7 +2245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2259,7 +2259,7 @@
       "notes": "Visa on arrival holding an official invitation letter issued by a Senegalese Authority to participants of international events or proof of accommodation",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2273,7 +2273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2287,7 +2287,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2301,7 +2301,7 @@
       "notes": "Obtainable online\nPrinted visa authorization must be presented at the time of travel",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2315,7 +2315,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2329,7 +2329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2343,7 +2343,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2357,7 +2357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2371,7 +2371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2385,7 +2385,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2399,7 +2399,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2415,7 +2415,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2429,7 +2429,7 @@
       "notes": "At Presidente Nicolau Lobato International Airport or the Dili Sea Port only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2443,7 +2443,7 @@
       "notes": "Eligible for a visa on arrival for a maximum stay of 10 days if having a letter of invitation issued by a company registered in Turkmenistan and approved by the Ministry of Foreign Affairs",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2457,7 +2457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2471,7 +2471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2485,7 +2485,7 @@
       "notes": "Must pay an eVisa fee before entering.\ne-Visa can be obtained if holding a multiple entry visa or a residence permit from any of the Schengen countries, USA, UK or Ireland.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2499,7 +2499,7 @@
       "notes": "May apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2513,7 +2513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2527,7 +2527,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2541,7 +2541,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2555,7 +2555,7 @@
       "notes": "An East African Tourist Visa issued by Kenya or Rwanda is accepted to enter Uganda if the passenger has first entered the country which has issued the visa. It is a multiple-entry visa and is valid for 90 days.\nMay apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2569,7 +2569,7 @@
       "notes": "Effective June 9, 2025, U.S. visas will no longer be issued to citizens of 12 countries, with certain exemptions.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2583,7 +2583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2597,7 +2597,7 @@
       "notes": "Visa not required for holders of a valid Residency Visa in the United Arab Emirates for at least 3 months.\nMay apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2611,7 +2611,7 @@
       "notes": "Open borders but ''de facto'' follows Italian visa policy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2625,7 +2625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2639,7 +2639,7 @@
       "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2653,7 +2653,7 @@
       "notes": "Visa Exemptions:\nNationals of Yemen arriving at Phu Quoc (PQC) for a maximum stay of 30 days.\nNationals of Yemen arriving at any international airport in Viet Nam with a connecting flight to Phu Quoc (PQC) on the same calendar day. A maximum stay of 30 days will be granted for Phu Quoc (PQC).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2667,7 +2667,7 @@
       "notes": "May apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2681,7 +2681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2695,7 +2695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2709,7 +2709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     },
     {
       "passport": "YE",
@@ -2723,7 +2723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Yemeni_citizens",
-      "source_revision": "1379877710"
+      "source_revision": "1391489302"
     }
   ]
 }

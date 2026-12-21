@@ -1,547 +1,57 @@
 {
   "schema_version": "1.0.0",
-  "last_checked_at": "2026-12-14T21:00:32Z",
+  "last_checked_at": "2026-12-21T11:55:33Z",
   "last_run_status": "partial",
-  "dataset_version": "data-2026-12-14",
+  "dataset_version": "data-2026-12-21",
   "passports_total": 200,
   "passports_stale": [
     {
-      "passport": "AD",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489969,
-      "data_revision": 1389062637,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "AO",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391501871,
-      "data_revision": 1356522921,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "AR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489065,
-      "data_revision": 1389764844,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "AT",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391490371,
-      "data_revision": 1389062662,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "AU",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391461878,
-      "data_revision": 1386025783,
-      "consecutive_runs": 2
-    },
-    {
-      "passport": "BA",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391491936,
-      "data_revision": 1356518929,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BB",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391491415,
-      "data_revision": 1345338139,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BE",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391491721,
-      "data_revision": 1389062677,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BF",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391510967,
-      "data_revision": 1345803694,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BG",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391492194,
-      "data_revision": 1389062796,
-      "consecutive_runs": 1
-    },
-    {
       "passport": "BI",
       "reason": "cooling_off",
-      "latest_seen_revision": 1391512532,
+      "latest_seen_revision": 1392547255,
       "data_revision": 1380598610,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BJ",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391510344,
-      "data_revision": 1380459510,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391390975,
-      "data_revision": 1389734666,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BS",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391490641,
-      "data_revision": 1380459190,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "BY",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391490894,
-      "data_revision": 1388684108,
-      "consecutive_runs": 1
+      "consecutive_runs": 2
     },
     {
       "passport": "CA",
       "reason": "cooling_off",
-      "latest_seen_revision": 1391503826,
+      "latest_seen_revision": 1392539561,
       "data_revision": 1389514417,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "CH",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391498687,
-      "data_revision": 1389069813,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "CN",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391454941,
-      "data_revision": 1387596370,
       "consecutive_runs": 2
     },
     {
-      "passport": "CZ",
+      "passport": "CO",
       "reason": "cooling_off",
-      "latest_seen_revision": 1391492496,
-      "data_revision": 1385023621,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "DK",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391493164,
-      "data_revision": 1389063196,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "EE",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391493600,
-      "data_revision": 1389063375,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "EG",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391501849,
-      "data_revision": 1381707003,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "ES",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391498169,
-      "data_revision": 1389102210,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "FI",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391493764,
-      "data_revision": 1389068383,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "FM",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499230,
-      "data_revision": 1376550146,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "FR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391493920,
-      "data_revision": 1389068408,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "GD",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391504465,
-      "data_revision": 1374452159,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "GE",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489475,
-      "data_revision": 1381279083,
-      "consecutive_runs": 2
-    },
-    {
-      "passport": "GR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391494196,
-      "data_revision": 1389068791,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "HK",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391460315,
-      "data_revision": 1384594892,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "HU",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391494386,
-      "data_revision": 1389068817,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "IE",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391494903,
-      "data_revision": 1389068927,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "IN",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489597,
-      "data_revision": 1389183190,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "IS",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391494755,
-      "data_revision": 1389068922,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "IT",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391495068,
-      "data_revision": 1389068930,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "KI",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499002,
-      "data_revision": 1361442541,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "KP",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391415469,
-      "data_revision": 1381749762,
+      "latest_seen_revision": 1392534873,
+      "data_revision": 1391307596,
       "consecutive_runs": 1
     },
     {
       "passport": "KR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489735,
+      "reason": "failed",
+      "latest_seen_revision": 1391839619,
       "data_revision": 1389045308,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "LA",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391414804,
-      "data_revision": 1377527148,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "LI",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391495604,
-      "data_revision": 1389069203,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "LK",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391488449,
-      "data_revision": 1379019565,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "LT",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391495833,
-      "data_revision": 1379323807,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "LU",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391496003,
-      "data_revision": 1389069215,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "LV",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391495447,
-      "data_revision": 1389069201,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "MC",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391496960,
-      "data_revision": 1389069229,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "ME",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391496751,
-      "data_revision": 1388555481,
       "consecutive_runs": 2
-    },
-    {
-      "passport": "MH",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499120,
-      "data_revision": 1369115214,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "MK",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497078,
-      "data_revision": 1383975342,
-      "consecutive_runs": 3
-    },
-    {
-      "passport": "MM",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391415077,
-      "data_revision": 1378397559,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "MT",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391496119,
-      "data_revision": 1389069225,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "NL",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391493419,
-      "data_revision": 1389063308,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "NO",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497264,
-      "data_revision": 1389069782,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "NP",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391415224,
-      "data_revision": 1366720570,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "NR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499354,
-      "data_revision": 1388429695,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "PG",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391500667,
-      "data_revision": 1388402399,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "PL",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497410,
-      "data_revision": 1389887332,
-      "consecutive_runs": 1
     },
     {
       "passport": "PS",
       "reason": "cooling_off",
-      "latest_seen_revision": 1391500802,
+      "latest_seen_revision": 1392661208,
       "data_revision": 1389868830,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "PT",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497526,
-      "data_revision": 1389069793,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "PW",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499489,
-      "data_revision": 1356516042,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "RS",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497865,
-      "data_revision": 1387963917,
       "consecutive_runs": 2
     },
     {
-      "passport": "SB",
+      "passport": "RU",
       "reason": "cooling_off",
-      "latest_seen_revision": 1391499878,
-      "data_revision": 1348380394,
+      "latest_seen_revision": 1392541454,
+      "data_revision": 1390678011,
       "consecutive_runs": 1
     },
     {
-      "passport": "SE",
+      "passport": "UA",
       "reason": "cooling_off",
-      "latest_seen_revision": 1391498390,
-      "data_revision": 1389069803,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "SG",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391491196,
-      "data_revision": 1388694210,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "SK",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497966,
-      "data_revision": 1374272143,
-      "consecutive_runs": 2
-    },
-    {
-      "passport": "SM",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391497698,
-      "data_revision": 1345971488,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "SR",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391488955,
-      "data_revision": 1349391699,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "SV",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391488826,
-      "data_revision": 1356522784,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "SY",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391488587,
-      "data_revision": 1380599360,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "TJ",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391488713,
-      "data_revision": 1380598862,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "TO",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499973,
-      "data_revision": 1348380252,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "TV",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391500109,
-      "data_revision": 1382770469,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "VA",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391501029,
-      "data_revision": 1389659454,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "VN",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489192,
-      "data_revision": 1386928547,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "VU",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391500405,
-      "data_revision": 1388537060,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "WS",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391499615,
-      "data_revision": 1353014257,
-      "consecutive_runs": 1
-    },
-    {
-      "passport": "XK",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391495326,
-      "data_revision": 1376371465,
-      "consecutive_runs": 2
-    },
-    {
-      "passport": "YE",
-      "reason": "cooling_off",
-      "latest_seen_revision": 1391489302,
-      "data_revision": 1379877710,
+      "latest_seen_revision": 1392565648,
+      "data_revision": 1388117748,
       "consecutive_runs": 1
     }
   ]

@@ -1,0 +1,42 @@
+{
+  "JP": {
+    "AZ|": {
+      "held_status": "visa_free",
+      "published_status": "visa_on_arrival",
+      "first_seen": "2026-12-21"
+    }
+  },
+  "LT": {
+    "LS|": {
+      "held_status": "visa_free",
+      "published_status": "evisa",
+      "first_seen": "2026-12-21"
+    },
+    "NI|": {
+      "held_status": "visa_free",
+      "published_status": "evisa",
+      "first_seen": "2026-12-21"
+    }
+  },
+  "MK": {
+    "ZM|": {
+      "held_status": "visa_free",
+      "published_status": "visa_on_arrival",
+      "first_seen": "2026-12-21"
+    }
+  },
+  "PG": {
+    "AE|": {
+      "held_status": "visa_free",
+      "published_status": "visa_required",
+      "first_seen": "2026-12-21"
+    }
+  },
+  "XK": {
+    "GI|": {
+      "held_status": "visa_free",
+      "published_status": "visa_required",
+      "first_seen": "2026-12-21"
+    }
+  }
+}

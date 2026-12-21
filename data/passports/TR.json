@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Turkish_citizens",
   "source_revision": "1391138288",
   "source_timestamp": "2026-12-12T16:21:50Z",
-  "generated_at": "2026-12-14T21:02:33.438608+00:00",
+  "generated_at": "2026-12-21T11:58:38.758895+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -1746,7 +1746,7 @@
       "destination": "MX",
       "destination_name": "Mexico",
       "area": null,
-      "status": "special",
+      "status": "eta",
       "alternative_statuses": [],
       "allowed_stay_days": 180,
       "allowed_stay_raw": "180 days",

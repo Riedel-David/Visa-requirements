@@ -3,9 +3,9 @@
   "passport": "EG",
   "source_title": "Visa requirements for Egyptian citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-  "source_revision": "1381707003",
-  "source_timestamp": "2026-10-24T07:27:23Z",
-  "generated_at": "2026-11-11T14:50:10.776921+00:00",
+  "source_revision": "1391602442",
+  "source_timestamp": "2026-12-15T05:25:17Z",
+  "generated_at": "2026-12-21T11:56:30.704429+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "No border checkpoints in Andorra, but visitor must travel to France or Spain before reach Andorra, thus Schengen visa is required",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -35,7 +35,7 @@
       "notes": "May apply using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -49,7 +49,7 @@
       "notes": "e-Visa : Visitors must arrive at Kabul International (KBL).\nVisa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -77,7 +77,7 @@
       "notes": "Holders of a valid visa issued by the UK, US or Canada do not require a visa.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -91,7 +91,7 @@
       "notes": "Visa free anytime of year for valid visa holders or residents of Schengen member states, the UK and US for stays up to 90 days within 180 days period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -105,7 +105,7 @@
       "notes": "May apply for an e-visa or visa on arrival only if holding a valid visa or valid permanent resident permit (resident card) issued by Australia, Belarus, Canada, Gulf Cooperation Council countries, Japan, New Zealand, Russia, Singapore, South Korea, European Union / Schengen Area member states, United Kingdom or United States; or alternatively by invitation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -133,7 +133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -147,7 +147,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -175,7 +175,7 @@
       "notes": "May apply online (Online Visitor e600 visa) but must provide biometrics in person.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -203,7 +203,7 @@
       "notes": "Visa on Arrival for holders of a valid UAE residence permit.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -217,7 +217,7 @@
       "notes": "Visa required unless holder of a valid US or a multiple-entry Schengen visa, or is an EU, non-EU Schengen or US permanent resident.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -245,7 +245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -259,7 +259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -275,7 +275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -289,7 +289,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -305,7 +305,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -319,7 +319,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -333,7 +333,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -347,7 +347,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -361,7 +361,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -375,7 +375,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -389,7 +389,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -403,7 +403,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -417,7 +417,7 @@
       "notes": "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.\nThe Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023, to August 31, 2027, the SDF is US$100.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -431,7 +431,7 @@
       "notes": "1 month: 300 Botswana Pula, 3 months: 500 Botswana Pula.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -445,7 +445,7 @@
       "notes": "Nationals of Egypt with a normal passport can enter for a maximum of 30 days with a multiple-entry visa issued by Switzerland or an EEA Member State which has been used but is still valid. They must arrive at and depart from Brest (BTQ), Gomel (GME), Grodno (GNA), Minsk (MSQ), Mogilev (MVQ) or Vitebsk (VTB) and their passport must be valid for at least 90 days longer than the duration of stay. They cannot arrive from or transit through Russian Fed.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -459,7 +459,7 @@
       "notes": "Visa not required for U.S. permanent residents.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -473,7 +473,7 @@
       "notes": "US permanent residents (Green card) holders can enter visa free",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -487,7 +487,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -501,7 +501,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -515,7 +515,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -529,7 +529,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -543,7 +543,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -557,7 +557,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -571,7 +571,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -585,7 +585,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -599,7 +599,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -613,7 +613,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -627,7 +627,7 @@
       "notes": "Visa not required for U.S. permanent residents.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -641,7 +641,7 @@
       "notes": "Can be extended up to 90 days with a fee.\nMust be obtained prior to arrival from airline, Cuban embassy, or reputable third party.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -655,7 +655,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -669,7 +669,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -683,7 +683,7 @@
       "notes": "Visa required unless holding a valid two or multiple entry Schengen visa, or a residence permit issued by an EU member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -697,7 +697,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -711,7 +711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -725,7 +725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -739,7 +739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -753,7 +753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -767,7 +767,7 @@
       "notes": "Visa not required for U.S. permanent residents but visitors must buy tourist card for US$10 at the airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -781,7 +781,7 @@
       "notes": "Visitors on tours organized to some southern regions by an approved travel agency may obtain a visa on arrival for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -795,7 +795,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -809,7 +809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -823,7 +823,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -837,7 +837,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -851,7 +851,7 @@
       "notes": "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.\ne-Visa holders must arrive via Addis Ababa Bole International Airport.\ne-Visa is available for 30 or 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -865,7 +865,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -879,7 +879,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -893,7 +893,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -907,7 +907,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -921,7 +921,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -935,7 +935,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -949,7 +949,7 @@
       "notes": "Includes overseas departments of Guadeloupe and Martinique and overseas collectivities of Saint Barthélemy and Saint Martin.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -963,7 +963,7 @@
       "notes": "e-Visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -977,7 +977,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -991,7 +991,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1005,7 +1005,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1019,7 +1019,7 @@
       "notes": "Visa not required for holders of a valid EU, non-EU Schengen, UK, US and GCC visa or residence permit for stays up 90 days in any 180-day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1033,21 +1033,21 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
       "destination": "GH",
       "destination_name": "Ghana",
       "area": null,
-      "status": "visa_on_arrival",
+      "status": "eta",
       "alternative_statuses": [],
       "allowed_stay_days": 60,
       "allowed_stay_raw": "60 days",
-      "notes": "Gratis visa issued on arrival free of charge.",
+      "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1061,7 +1061,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1075,7 +1075,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1089,7 +1089,7 @@
       "notes": "Note: Tourists and others travelling on last minute bookings will be allowed entry but will be required to submit their passport to the Department of Immigration in Banjul within 48 Hours to be issued a proper visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1103,7 +1103,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1117,7 +1117,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1131,7 +1131,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1145,7 +1145,7 @@
       "notes": "Pre-arrival permit from the Commissioner required (72 hours/1 month for 110/160 pounds sterling).",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1159,7 +1159,7 @@
       "notes": "Visa not required for holders of a valid U.S. visa and U.S. permanent residents for stays of up to 90 days within 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1173,7 +1173,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1187,7 +1187,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1201,7 +1201,7 @@
       "notes": "Guyana calls this a ‘Visa on Arrival’, but like an eVisa, the application must be made before travelling. Tourists with an approval letter from the Ministry of Home Affairs of Guyana can also obtain a visa on arrival for a stay of up to 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1215,7 +1215,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1229,7 +1229,7 @@
       "notes": "Visa not required for holders of a valid U.S. visa and U.S. permanent residents for stays of up to 90 days within 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1243,7 +1243,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1257,7 +1257,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1271,7 +1271,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1285,7 +1285,7 @@
       "notes": "Travelers arriving at Jakarta's Soekarno-Hatta International Airport (CGK), Bali's Ngurah Rai International Airport (DPS), Surabaya's Juanda International Airport (SUB), or Batam seaports must complete the ‘All Indonesia’ arrival form online within 3 days of arrival.\nravelers arriving at all other Indonesian airports and ports of entry must complete the separate health and customs declarations online within 3 days of arrival.\nFrom October 1, 2025, travelers arriving at all ports of entry will be required to complete the ‘All Indonesia’arrival form online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1299,7 +1299,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1313,7 +1313,7 @@
       "notes": "Visa not required for up to 14 days if entering through Taba and visiting up to Beersheba only.\nOtherwise, a confirmation from the Israeli government is required before a visa is issued.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1327,7 +1327,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1341,7 +1341,7 @@
       "notes": "Special permit required.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1355,7 +1355,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1369,7 +1369,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1383,7 +1383,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1397,7 +1397,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1411,7 +1411,7 @@
       "notes": "Visa not required for U.S. permanent residents.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1425,7 +1425,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1439,7 +1439,7 @@
       "notes": "Eligible for an e-Visa if residing in one these countries : Australia, Brazil, Cambodia, Canada, India, Saudi Arabia, Singapore, South Africa, Taiwan, United Arab Emirates, United Kingdom, United States.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1453,7 +1453,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1467,7 +1467,7 @@
       "notes": "e-Visa holders must arrive via Manas International Airport or Osh Airport or through land crossings with China (at Irkeshtam and Torugart), Kazakhstan (at Ak-jol, Ak-Tilek, Chaldybar, Chon-Kapka), Tajikistan (at Bor-Dobo, Kulundu, Kyzyl-Bel) and Uzbekistan (at Dostuk).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1483,7 +1483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1497,7 +1497,7 @@
       "notes": "90 days within any 12-month period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1511,7 +1511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1553,7 +1553,7 @@
       "notes": "Multiple-Entry Visa may be granted to persons who entered South Korea 4 or more times within the last 2 years, or 10 or more visits in total (one of those 10 visits should be within the last 2 years).\nMay apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1567,7 +1567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1581,7 +1581,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1595,7 +1595,7 @@
       "notes": "e-Visa can be issued only if there is a valid invitation from the Kazakhstan side.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1611,7 +1611,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1625,7 +1625,7 @@
       "notes": "Visa requirements include a copy of a reservation in a 3 to 5 star hotel or private residential address with telephone number in Lebanon, at least US$2,000 in cash, a non-refundable return or circle trip ticket, and no Israeli stamps, visas, or seals on passport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1639,7 +1639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1653,7 +1653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1669,7 +1669,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1683,7 +1683,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1697,7 +1697,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1711,7 +1711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1725,7 +1725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1739,7 +1739,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1755,7 +1755,7 @@
       "notes": "Visa not required for male nationals aged under 18 or older than 45 and all females.\nPersons with passports indication previous travel to Israel will be denied entry to Libya.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1769,7 +1769,7 @@
       "notes": "Holders of a visa or residence permit from European Union, United States of America, Australia, Canada, United Kingdom, Japan, Norway, New Zealand and Switzerland valid for 90 days (or 180 days for residence permits) on application, can apply for an eVisa for 30 days. Passport must also be valid for 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1783,7 +1783,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1797,7 +1797,7 @@
       "notes": "Citizens holding a residence permit or a valid visa issued by one of the member states of the European Union or one of the parties to the Schengen Agreement can apply for an electronic visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1811,7 +1811,7 @@
       "notes": "Visa is required unless holder of a valid Schengen, Australia, Japan, Canada, New Zealand, Ireland, US or UK visa. Visit for up to 30 days, but not exceeding the expiry of the visa.\nHolders of residence permits from a Schengen member state, Australia, Japan, Canada, New Zealand, Ireland, US or UK and AEPC Business Travel Card holders may visit Montenegro for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1827,7 +1827,7 @@
       "notes": "For stays of 61 to 90 days, the visa fee is US$59.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1841,7 +1841,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1855,7 +1855,7 @@
       "notes": "Visa required unless holding a valid two or multiple entry Schengen visa, or a residence permit issued by an EU member state.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1869,7 +1869,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1883,7 +1883,7 @@
       "notes": "e-Visa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.\ne-Visa is available for tourism only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1897,7 +1897,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1911,7 +1911,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1925,7 +1925,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1939,7 +1939,7 @@
       "notes": "Available at Nouakchott–Oumtounsy International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1953,7 +1953,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1967,7 +1967,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1981,7 +1981,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -1995,7 +1995,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2009,7 +2009,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2023,7 +2023,7 @@
       "notes": "Visa is not required for holders of a valid multiple-entry visa of Canada, US, UK or a Schengen State and/or hold Permanent residency in Canada, Schengen State, Japan, UK, or the US\nEntry may be refused by immigration officials for individuals who were previously denied a US visa, even if holding a valid Mexican visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2037,7 +2037,7 @@
       "notes": "Travelers must complete the Malaysia Digital Arrival Card (MDAC) online before traveling to Malaysia. Travelers can apply for the online Malaysia Digital Arrival Card (MDAC) within 3 days before their arrival.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2053,7 +2053,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2067,7 +2067,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2081,7 +2081,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2095,7 +2095,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2109,7 +2109,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2123,7 +2123,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2137,7 +2137,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2151,7 +2151,7 @@
       "notes": "Includes Bonaire, Sint Eustatius and Saba.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2165,7 +2165,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2181,7 +2181,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2195,7 +2195,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2209,7 +2209,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2223,7 +2223,7 @@
       "notes": "Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2237,7 +2237,7 @@
       "notes": "To obtain an e-Visa, they are required to be either residents or have a valid entry visa for one of the following countries (the United States of America, Canada, Australia, The United Kingdom, Schengen Agreement countries, Japan), or to be residents of one of the countries of The GCC countries and its profession are among the professions that benefit from the resident visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2251,7 +2251,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2265,7 +2265,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2279,7 +2279,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2293,7 +2293,7 @@
       "notes": "Visitors may apply for a visa online under the \"Tourist - Own Itinerary\" category.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2307,7 +2307,7 @@
       "notes": "Available in single entry (valid for 3 months) or multiple entry (valid for 6 months or 1 year).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2321,7 +2321,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2335,7 +2335,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2349,7 +2349,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2363,7 +2363,7 @@
       "notes": "14 days visa-free and landing fee US$35 or tax of US$5 if not going ashore.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2377,7 +2377,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2391,7 +2391,7 @@
       "notes": "Arrival by sea to Gaza Strip not allowed.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2405,7 +2405,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2419,7 +2419,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2433,7 +2433,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2447,7 +2447,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2461,7 +2461,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2475,7 +2475,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2489,7 +2489,7 @@
       "notes": "90 days within any 180-day period. Transfers allowed.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2503,7 +2503,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2517,7 +2517,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2531,7 +2531,7 @@
       "notes": "e-Visa available for all Egyptian passport holders. Known as \"Stop Over Visa\", is valid for 4 days, and can be obtained when booking with FlyNas or SAUDIA (Saudi Arabian Airlines).\nVisa on arrival for holders of a valid Schengen, UK or USA visa and UK, US or EU permanent residents.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2545,7 +2545,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2559,7 +2559,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2573,7 +2573,7 @@
       "notes": "Only men between 18 and 49 years require a visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2587,7 +2587,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2601,7 +2601,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2615,7 +2615,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2629,7 +2629,7 @@
       "notes": "From May 2015, the Ascension Island Government does not issue entry visas including e-Visas to nationals of Egypt.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2643,7 +2643,7 @@
       "notes": "Permission to land required for 15/30 pounds sterling (yacht/ship passenger) for Tristan da Cunha Island or 20 pounds sterling for Gough Island, Inaccessible Island or Nightingale Islands.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2657,7 +2657,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2671,7 +2671,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2687,7 +2687,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2701,7 +2701,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2715,7 +2715,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2729,7 +2729,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2743,7 +2743,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2757,7 +2757,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2771,7 +2771,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2785,7 +2785,7 @@
       "notes": "Visa waiver if visitor holds a valid visa issued by Canada, the United States or a Schengen member states",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2799,7 +2799,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2813,7 +2813,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2827,7 +2827,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2841,7 +2841,7 @@
       "notes": "Holders of a valid visa issued by Canada, United Kingdom or the USA do not required a visa for a maximum stay of 90 days.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2855,7 +2855,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2869,7 +2869,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2883,7 +2883,7 @@
       "notes": "Starting from October 8, 2024, the Royal Thai Embassy in Cairo has expanded its online eVisa to include nationals of Egypt, Sudan, Djibouti, and Eritrea",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2899,7 +2899,7 @@
       "notes": "Citizens of Egypt can obtain a visa upon arrival for a maximum of 45 days if they arrive at Dushanbe (DYU).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2913,7 +2913,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2927,7 +2927,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2941,7 +2941,7 @@
       "notes": "Eligible for a visa on arrival for a maximum stay of 10 days if having a letter of invitation issued by a company registered in Turkmenistan and approved by the Ministry of Foreign Affairs\nWhen transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is US$20.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2955,7 +2955,7 @@
       "notes": "Travelers traveling as a group of 10 or more people can obtain a visa on arrival.\nTravelers must have a return/onward ticket and a confirmed hotel reservation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2969,7 +2969,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2983,7 +2983,7 @@
       "notes": "Visa required unless a valid Schengen, US, UK or Ireland visa or residence permit. They can obtain a 30-day single-entry e-visa, provided that they have and that they travel to Turkey on Turkish Airlines or Egypt Air.\nEgyptians under 20 or over 45 years old can obtain e-visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -2997,7 +2997,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3011,7 +3011,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3025,7 +3025,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3041,7 +3041,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3055,7 +3055,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3069,7 +3069,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3083,7 +3083,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3097,7 +3097,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3111,7 +3111,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3125,7 +3125,7 @@
       "notes": "The Vatican City is de facto within the Schengen zone.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3139,7 +3139,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3153,7 +3153,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3167,7 +3167,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3181,7 +3181,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3195,7 +3195,7 @@
       "notes": "Phú Quốc - visa exemption for up to 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3209,7 +3209,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3223,7 +3223,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3237,7 +3237,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3251,7 +3251,7 @@
       "notes": "Tourists from all countries (except Georgia) can visit Abkhazia for a period not exceeding 24 hours as part of an organized tourist group.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3265,7 +3265,7 @@
       "notes": "Visa required unless holder of a valid biometric residence permit issued by one of the Schengen member states or a valid multi-entry Schengen Visa, a holder of a valid Laissez-Passer issued by United Nations Organizations, NATO, OSCE, Council of Europe or European Union a holder of a valid travel documents issued by EU Member and Schengen States, United States of America, Canada, Australia and Japan based on the 1951 Convention on Refugee Status or the 1954 Convention on the Status of Stateless Persons, as well as holders of valid travel documents for foreigners (max. 15 days stay)\nHolders of diplomatic and service passports issued by Egypt shall be allowed to enter, transit or stay up to 15 days in the territory of the Republic of Kosovo.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3279,7 +3279,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3293,7 +3293,7 @@
       "notes": "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3307,7 +3307,7 @@
       "notes": "30 days for 30 USDs, payable on arrival.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3321,7 +3321,7 @@
       "notes": "Registration required after 24h.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3335,7 +3335,7 @@
       "notes": "Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3349,7 +3349,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3363,7 +3363,7 @@
       "notes": "e-Visa holders must arrive via O. R. Tambo International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3377,7 +3377,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     },
     {
       "passport": "EG",
@@ -3393,7 +3393,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Egyptian_citizens",
-      "source_revision": "1381707003"
+      "source_revision": "1391602442"
     }
   ]
 }

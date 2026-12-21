@@ -3,9 +3,9 @@
   "passport": "ER",
   "source_title": "Visa requirements for Eritrean citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-  "source_revision": "1390903970",
-  "source_timestamp": "2026-12-11T10:46:10Z",
-  "generated_at": "2026-12-14T21:01:15.431928+00:00",
+  "source_revision": "1392469420",
+  "source_timestamp": "2026-12-20T02:20:29Z",
+  "generated_at": "2026-12-21T11:56:33.721826+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -35,21 +35,21 @@
       "notes": "May apply online.\nMay apply also using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
       "destination": "AF",
       "destination_name": "Afghanistan",
       "area": null,
-      "status": "visa_required",
+      "status": "evisa",
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
       "notes": "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.\ne-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -63,7 +63,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -77,7 +77,7 @@
       "notes": "Holders of a valid visa issued by the United Kingdom do not require a visa.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -91,7 +91,7 @@
       "notes": "Visa is not required for Holders of a valid multiple-entry Schengen, UK or US visa has been previously used once or residence permit of Schengen, UK, US or UAE 10 years.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -119,7 +119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -133,7 +133,7 @@
       "notes": "The AVE (High Speed Travel) is open to Eritrean citizens holding valid, current ordinary passports traveling to Argentina for tourism. To do so, they must hold a valid category B2/J/B1/O/P (P1-P2-P3)/E/H-1B visa issued by the United States of America.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -147,7 +147,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -175,7 +175,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -217,7 +217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -245,7 +245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -259,7 +259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -273,7 +273,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -287,7 +287,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -301,7 +301,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -315,7 +315,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -329,7 +329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -343,7 +343,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -357,7 +357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -371,7 +371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -385,7 +385,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -399,7 +399,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -413,7 +413,7 @@
       "notes": "Visa fee is 40 USD per person and visa application may be processed within 5 business days with duration of stay of 90 days.\ne-Visa applicant is also subject to pay Sustainable Development Fee",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -427,7 +427,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -441,7 +441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -455,7 +455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -469,7 +469,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -483,7 +483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -497,7 +497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -511,7 +511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -525,7 +525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -539,7 +539,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -553,7 +553,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -567,7 +567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -581,7 +581,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -595,7 +595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -609,7 +609,7 @@
       "notes": "May apply online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -623,7 +623,7 @@
       "notes": "Holders of a valid multiple-entry visa of any member state of the Schengen Area, Canada, or the United States may enter Cost Rica without a visa for maximum stay of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -637,7 +637,7 @@
       "notes": "Tourist card must be obtained in advance via travel agency, airline or at the embassy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -651,7 +651,7 @@
       "notes": "Requirement to register online 5 days before arrival",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -665,7 +665,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -679,7 +679,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -693,7 +693,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -707,7 +707,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -721,7 +721,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -735,7 +735,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -749,7 +749,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -763,7 +763,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -777,7 +777,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -791,7 +791,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -805,7 +805,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -819,7 +819,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -833,7 +833,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -849,7 +849,7 @@
       "notes": "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.\ne-Visa holders must arrive via Addis Ababa Bole International Airport.\ne-Visa is available for 30 or 90 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -863,7 +863,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -877,7 +877,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -891,7 +891,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -905,7 +905,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -919,7 +919,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -933,7 +933,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -947,7 +947,7 @@
       "notes": "Includes overseas departments of Guadeloupe and Martinique and overseas collectivities of Saint Barthélemy and Saint Martin.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -961,7 +961,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -975,7 +975,7 @@
       "notes": "Effective December 10, 2026, UK visitor visas are suspended for citizens of Eritrea, with limited exceptions.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -989,7 +989,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1003,7 +1003,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1017,7 +1017,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1031,21 +1031,21 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
       "destination": "GH",
       "destination_name": "Ghana",
       "area": null,
-      "status": "visa_on_arrival",
+      "status": "eta",
       "alternative_statuses": [],
       "allowed_stay_days": 30,
       "allowed_stay_raw": "30 days",
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1059,7 +1059,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1073,7 +1073,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1087,7 +1087,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1101,7 +1101,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1115,7 +1115,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1129,7 +1129,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1143,7 +1143,7 @@
       "notes": "Pre-arrival permit from the Commissioner required (72 hours/1 month for 110/160 pounds sterling).",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1157,7 +1157,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1171,7 +1171,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1187,7 +1187,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1201,7 +1201,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1215,7 +1215,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1229,7 +1229,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1243,7 +1243,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1257,7 +1257,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1271,7 +1271,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1285,7 +1285,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1299,7 +1299,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1313,7 +1313,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1327,7 +1327,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1341,7 +1341,7 @@
       "notes": "Special permit required.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1355,7 +1355,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1371,7 +1371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1385,7 +1385,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1399,7 +1399,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1413,7 +1413,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1427,7 +1427,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1441,7 +1441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1455,7 +1455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1469,7 +1469,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1485,7 +1485,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1499,7 +1499,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1513,7 +1513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1527,7 +1527,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1541,7 +1541,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1555,7 +1555,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1569,7 +1569,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1583,7 +1583,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1597,7 +1597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1613,7 +1613,7 @@
       "notes": "18 of the 33 border crossings are only open to regular visa holders.\ne-Visa may be used to enter Laos through the Luang Prabang, Pakse and Vientiane international airports, 3 Thai-Lao Friendship Bridges, in Boten (road and railroad), and in Vientiane (at Khamsavath railway station).\nVisa on arrival is available at the Luang Prabang, Pakse and Vientiane international airports, 4 Thai-Lao Friendship Bridges and 7 border crossings.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1627,7 +1627,7 @@
       "notes": "In addition to a visa, an approval should be obtained from the Immigration department of the General Directorate of General Security (La Surete Generale).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1641,7 +1641,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1655,7 +1655,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1671,7 +1671,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1685,7 +1685,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1699,7 +1699,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1713,7 +1713,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1727,7 +1727,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1741,7 +1741,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1755,7 +1755,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1769,7 +1769,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1783,7 +1783,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1797,7 +1797,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1811,7 +1811,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1827,7 +1827,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1841,7 +1841,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1855,7 +1855,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1869,7 +1869,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1883,7 +1883,7 @@
       "notes": "eVisa holders must arrive via Yangon, Nay Pyi Taw or Mandalay airports or via land border crossings with Thailand — Tachileik, Myawaddy and Kawthaung or India — Rih Khaw Dar and Tamu.\neVisa is available for tourism only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1897,7 +1897,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1911,7 +1911,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1925,7 +1925,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1939,7 +1939,7 @@
       "notes": "Available at Nouakchott–Oumtounsy International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1953,7 +1953,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1967,7 +1967,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1981,7 +1981,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -1995,7 +1995,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2009,7 +2009,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2023,7 +2023,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2037,7 +2037,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2051,7 +2051,7 @@
       "notes": "Visa on arrival if holding a printed confirmation from the Immigration Authority (SENAMI) Headquarters in Maputo, indicating that a visa has been approved before departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2067,7 +2067,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2081,7 +2081,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2095,7 +2095,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2109,7 +2109,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2123,7 +2123,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2137,7 +2137,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2151,7 +2151,7 @@
       "notes": "Includes Bonaire, Sint Eustatius and Saba.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2165,7 +2165,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2181,7 +2181,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2195,7 +2195,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2209,7 +2209,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2223,7 +2223,7 @@
       "notes": "Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2237,7 +2237,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2251,7 +2251,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2265,7 +2265,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2279,7 +2279,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2293,7 +2293,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2307,7 +2307,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2321,7 +2321,7 @@
       "notes": "Online Visa eligible.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2335,7 +2335,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2349,7 +2349,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2363,7 +2363,7 @@
       "notes": "14 days visa free and landing fee US$35 or tax of US$5 if not going ashore.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2377,7 +2377,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2391,7 +2391,7 @@
       "notes": "Arrival by sea to Gaza Strip not allowed.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2405,7 +2405,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2419,7 +2419,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2433,7 +2433,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2447,7 +2447,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2461,7 +2461,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2475,7 +2475,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2489,7 +2489,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2503,7 +2503,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2517,7 +2517,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2531,7 +2531,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2545,7 +2545,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2559,7 +2559,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2573,7 +2573,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2587,7 +2587,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2601,7 +2601,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2615,7 +2615,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2629,7 +2629,7 @@
       "notes": "3 months within any year period",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2643,7 +2643,7 @@
       "notes": "Permission to land required for 15/30 pounds sterling (yacht/ship passenger) for Tristan da Cunha Island or 20 pounds sterling for Gough Island, Inaccessible Island or Nightingale Islands.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2657,7 +2657,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2671,7 +2671,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2685,7 +2685,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2699,7 +2699,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2713,7 +2713,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2727,7 +2727,7 @@
       "notes": "All visitors must have an approved Electronic Visa (eTAS) before the start of their journey.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2741,7 +2741,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2755,7 +2755,7 @@
       "notes": "Obtainable online\nPrinted visa authorization must be presented at the time of travel",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2769,7 +2769,7 @@
       "notes": "Visa is obtained online.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2783,7 +2783,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2797,7 +2797,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2811,7 +2811,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2825,7 +2825,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2839,7 +2839,7 @@
       "notes": "Holders of a valid visa issued by Canada, United Kingdom or the USA do not required a visa for a maximum stay of 90 days.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2853,7 +2853,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2867,7 +2867,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2881,7 +2881,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2895,7 +2895,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2909,7 +2909,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2923,7 +2923,7 @@
       "notes": "At Presidente Nicolau Lobato International Airport or the Dili Sea Port only.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2937,7 +2937,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2951,7 +2951,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2965,7 +2965,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2979,7 +2979,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -2993,7 +2993,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3007,7 +3007,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3021,7 +3021,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3035,7 +3035,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3049,7 +3049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3063,7 +3063,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3077,7 +3077,7 @@
       "notes": "Effective June 9, 2025, U.S. visas will no longer be issued to citizens of 12 countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3091,7 +3091,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3105,7 +3105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3119,7 +3119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3133,7 +3133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3147,7 +3147,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3161,7 +3161,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3175,7 +3175,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3189,7 +3189,7 @@
       "notes": "Visa free for 30 days when visiting Phú Quốc",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3203,7 +3203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3217,7 +3217,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3231,7 +3231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3245,7 +3245,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3259,7 +3259,7 @@
       "notes": "Do not need a visa a holder of a valid biometric residence permit issued by one of the Schengen member states or a valid multi-entry Schengen Visa, a holder of a valid Laissez-Passer issued by United Nations Organizations, NATO, OSCE, Council of Europe or European Union a holder of a valid travel documents issued by EU Member and Schengen States, United States of America, Canada, Australia and Japan based on the 1951 Convention on Refugee Status or the 1954 Convention on the Status of Stateless Persons, as well as holders of valid travel documents for foreigners (max. 15 days stay)",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3273,7 +3273,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3287,7 +3287,7 @@
       "notes": "Multiple entry visa to Russia and three day prior notification are required to enter South Ossetia.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3301,7 +3301,7 @@
       "notes": "30 days for 30 US dollars, payable on arrival.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3315,7 +3315,7 @@
       "notes": "Registration required after 24h.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3329,7 +3329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3343,7 +3343,7 @@
       "notes": null,
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3357,7 +3357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3373,7 +3373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     },
     {
       "passport": "ER",
@@ -3387,7 +3387,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Eritrean_citizens",
-      "source_revision": "1390903970"
+      "source_revision": "1392469420"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "passport": "LA",
   "source_title": "Visa requirements for Laotian citizens",
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-  "source_revision": "1377527148",
-  "source_timestamp": "2026-09-29T21:34:52Z",
-  "generated_at": "2026-10-30T10:52:38.312793+00:00",
+  "source_revision": "1392151436",
+  "source_timestamp": "2026-12-18T00:43:57Z",
+  "generated_at": "2026-12-21T11:57:11.647588+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -21,7 +21,7 @@
       "notes": "There are no visa requirements for entry into Andorra, but it can only be accessed by passing through France or Spain. A multiple entry visa is required to re-enter either France or Spain when leaving Andorra.\nAll visitors can stay for 3 months.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -35,7 +35,7 @@
       "notes": "May apply using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -49,7 +49,7 @@
       "notes": "Visa is not required in case born in Afghanistan or can proof that one of their parents is a national of Afghanistan or born in Afghanistan.\ne-Visa : Visitors must arrive at Kabul International (KBL).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -63,7 +63,7 @@
       "notes": "Holders of a visa or residency issued by Canada, USA, United Kingdom or a Schengen Member State can obtain a visa upon arrival that costs USD100 for a maximum of 30 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -77,7 +77,7 @@
       "notes": "Visa is not required for Holders of a valid multiple-entry Schengen, UK or US visa has been previously used once or residence permit of Ireland, Schengen, UK, US or UAE 10 years.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -91,7 +91,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -105,7 +105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -119,7 +119,7 @@
       "notes": "The AVE (High Speed Travel) is open to Laotian citizens holding valid, current ordinary passports traveling to Argentina for tourism. To do so, they must hold a valid category B2/J/B1/O/P (P1-P2-P3)/E/H-1B visa issued by the United States of America.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -133,7 +133,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -147,7 +147,7 @@
       "notes": "May apply online (Online Visitor e600 visa).",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -161,7 +161,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -175,7 +175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -189,7 +189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -203,7 +203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -217,7 +217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -231,7 +231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -245,7 +245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -261,7 +261,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -275,7 +275,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -289,7 +289,7 @@
       "notes": "Must have an international vaccination certificate.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -303,7 +303,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -317,7 +317,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -331,7 +331,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -345,7 +345,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -359,7 +359,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -373,7 +373,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -387,7 +387,7 @@
       "notes": "For a maximum total stay of 90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -401,7 +401,7 @@
       "notes": "Visa is not required for holders of a valid multiple-entry visa or permanent residence of Canada, Schengen or US.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -415,7 +415,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -429,7 +429,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -443,7 +443,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -457,7 +457,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -471,7 +471,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -485,7 +485,7 @@
       "notes": "e-Visa holders must arrive via Port Bouet Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -499,7 +499,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -513,7 +513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -524,10 +524,10 @@
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
-      "notes": null,
+      "notes": "30-day visa-free stay in Hainan.\n* From 1 February 2027, may also enter or leave via Guangzhou Baiyun International Airport and take a domestic flight to or from Hainan within 24 hours.\n24-hour visa-free transit to a third country or region at most international airports.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -541,7 +541,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -555,7 +555,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -569,7 +569,7 @@
       "notes": "Can be extended up to 90 days with a fee.\nTourist card must be obtained in advance via travel agency, airline or at the embassy.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -583,7 +583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -597,7 +597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -611,7 +611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -625,7 +625,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -639,7 +639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -653,7 +653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -667,7 +667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -681,7 +681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -695,7 +695,7 @@
       "notes": "Visa Issuance for passengers with a boarding authorization traveling as tourists to cities in the south of Algeria (Timimoun, Ghardaia, Ilizi, Djanet or Tamanraset) can obtain a visa on arrival for a maximum of 30 days. They must have: a return/onward ticket, a hotel reservation confirmation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -709,7 +709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -723,7 +723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -737,7 +737,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -751,7 +751,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -765,7 +765,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -779,7 +779,7 @@
       "notes": "e-Visa holders must arrive via Addis Ababa Bole International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -793,7 +793,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -807,7 +807,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -821,7 +821,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -835,7 +835,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -849,7 +849,7 @@
       "notes": "e-Visa holders must arrive via Libreville International Airport.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -863,7 +863,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -877,7 +877,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -891,21 +891,21 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
       "destination": "GH",
       "destination_name": "Ghana",
       "area": null,
-      "status": "visa_required",
+      "status": "evisa",
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": null,
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -919,7 +919,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -933,7 +933,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -947,7 +947,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -961,7 +961,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -975,7 +975,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -989,7 +989,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1003,7 +1003,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1017,7 +1017,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1031,7 +1031,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1045,7 +1045,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1059,7 +1059,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1073,7 +1073,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1087,7 +1087,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1101,7 +1101,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1115,7 +1115,7 @@
       "notes": "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.\nAn Indian e-Tourist Visa may only be obtained twice within 1 calendar year.\nForeigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1129,7 +1129,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1143,7 +1143,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1157,7 +1157,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1171,7 +1171,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1185,7 +1185,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1199,7 +1199,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1213,7 +1213,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1227,7 +1227,7 @@
       "notes": "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.\neTA fee is 32.50 USD.\nProof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).\nYellow fever vaccination certificate is required if coming from endemic countries.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1241,7 +1241,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1255,7 +1255,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1269,7 +1269,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1283,7 +1283,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1297,7 +1297,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1311,7 +1311,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1325,7 +1325,7 @@
       "notes": "Laotian citizens may visit Jeju Island for stays up to 30 days without obtaining a visa.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1341,7 +1341,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1355,7 +1355,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1369,7 +1369,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1383,7 +1383,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1397,7 +1397,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1413,7 +1413,7 @@
       "notes": "Sri Lanka introduced an ETA valid for 30 days.\n/ 30 days",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1427,7 +1427,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1441,7 +1441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1455,7 +1455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1469,7 +1469,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1483,7 +1483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1497,7 +1497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1511,7 +1511,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1525,7 +1525,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1539,7 +1539,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1553,7 +1553,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1567,7 +1567,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1581,7 +1581,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1595,7 +1595,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1609,7 +1609,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1623,7 +1623,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1637,7 +1637,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1651,7 +1651,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1665,7 +1665,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1679,7 +1679,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1693,7 +1693,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1709,7 +1709,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1723,7 +1723,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1737,7 +1737,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1753,7 +1753,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1767,7 +1767,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1781,7 +1781,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1795,7 +1795,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1809,7 +1809,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1823,7 +1823,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1837,7 +1837,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1853,7 +1853,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1867,7 +1867,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1881,7 +1881,7 @@
       "notes": "Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1895,7 +1895,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1909,7 +1909,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1923,7 +1923,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1937,7 +1937,7 @@
       "notes": "Visitors may apply for a visa online under the \"Tourist - Own Itinerary\" category.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1951,7 +1951,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1965,7 +1965,7 @@
       "notes": "Online Visa eligible.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1979,7 +1979,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -1993,7 +1993,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2007,7 +2007,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2021,7 +2021,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2035,7 +2035,7 @@
       "notes": "Travelers can apply for a visa on the Hayya website.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2049,7 +2049,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2063,7 +2063,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2077,7 +2077,7 @@
       "notes": "For a maximum total stay of 90 days within any 180 day period.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2091,7 +2091,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2105,7 +2105,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2119,7 +2119,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2133,7 +2133,7 @@
       "notes": "Application can be submitted up to 30 days before travel.\nVisitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.\nYellow fever vaccination certificate is required if coming from endemic countries.\nPayment of the fee (EUR 10) by credit or debit card.\nValid for one journey only and it expires once exit the country.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2147,7 +2147,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2161,7 +2161,7 @@
       "notes": "Visa for Laotian citizens visiting Sweden within the Schengen Area is applicable for a processing time of 15 days.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2175,7 +2175,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2189,7 +2189,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2203,7 +2203,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2217,7 +2217,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2231,7 +2231,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2245,7 +2245,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2259,7 +2259,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2273,7 +2273,7 @@
       "notes": "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.\nMultiple entry e-Visa is also available.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2287,7 +2287,7 @@
       "notes": "Obtainable online.\nPrinted visa authorization must be presented at the time of travel.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2301,7 +2301,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2315,7 +2315,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2329,7 +2329,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2343,7 +2343,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2357,7 +2357,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2371,7 +2371,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2385,7 +2385,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2399,7 +2399,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2413,7 +2413,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2427,7 +2427,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2441,7 +2441,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2455,7 +2455,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2469,7 +2469,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2483,7 +2483,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2497,7 +2497,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2513,7 +2513,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2527,7 +2527,7 @@
       "notes": "e-Visa (30 days) is currently suspended.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2541,7 +2541,7 @@
       "notes": "Up to 24-month multiple entry is available for applicants who are able to provide the right documentation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2555,7 +2555,7 @@
       "notes": "Effective June 9, 2025, no new immigrant visas will be issued to nationals of the seven countries, and no B-1, B-2, B-1/B-2, F, M, or J nonimmigrant visas will be issued, with certain exemptions.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2569,7 +2569,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2583,7 +2583,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2597,7 +2597,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2611,7 +2611,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2625,7 +2625,7 @@
       "notes": "Introduction of Electronic Visa System for Tourist and Business Travelers.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2639,7 +2639,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2653,7 +2653,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2667,7 +2667,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2681,7 +2681,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2695,7 +2695,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2711,7 +2711,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     },
     {
       "passport": "LA",
@@ -2725,7 +2725,7 @@
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Laotian_citizens",
-      "source_revision": "1377527148"
+      "source_revision": "1392151436"
     }
   ]
 }
