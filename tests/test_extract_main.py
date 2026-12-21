@@ -528,3 +528,82 @@ def test_area_debris_hyphen_and_numeric_sort_key():
     assert clean.clean_area('Flag of Sabah.svg Sabah') == 'Sabah'
     assert clean.clean_area('Guinea Guinea-Bissau') == 'Guinea Guinea-Bissau'
     assert clean.clean('{{sort|4}}{{no|Visa required}}', {}, []) == 'Visa required'
+
+
+_STANDARD_TABLE = """{| class="wikitable"
+! Country !! Visa requirement !! Allowed stay !! Notes
+|-
+%s
+|}"""
+
+
+def _parse_standard(rows, transcl):
+    result = extract_main.ParseResult()
+    extract_main._parse_table_rows(
+        _STANDARD_TABLE % rows, 'XK', 'Test', False, transcl, 'url', 'rev', result
+    )
+    return result
+
+
+def test_stay_word_in_status_cell_becomes_stay_and_status_stays_special(transcl):
+    rows = "|-\n| [[Svalbard]]\n| {{free|Unlimited stay}}\n| \n| note"
+    result = _parse_standard(rows, transcl)
+    rec = result.records[0]
+    assert rec['status'] == 'special'
+    assert rec['allowed_stay_raw'] == 'Unlimited stay'
+    assert rec['allowed_stay_days'] is None
+    assert rec['notes'] != 'Unlimited stay' and 'Unlimited stay' not in (rec['notes'] or '').split('\n')
+    assert result.unmapped_statuses == []
+
+    result = _parse_standard("|-\n| [[United States]]\n| {{free|Indefinite}}\n| \n| n", transcl)
+    rec = result.records[0]
+    assert (rec['status'], rec['allowed_stay_raw']) == ('special', 'Indefinite')
+    assert result.unmapped_statuses == []
+
+
+def test_day_count_in_status_cell_becomes_stay_and_status_stays_special(transcl):
+    result = _parse_standard("|-\n| {{flag|Kosovo}}\n| 90 days; ID card valid.", transcl)
+    rec = result.records[0]
+    assert rec['status'] == 'special'
+    assert rec['allowed_stay_days'] == 90
+    assert rec['allowed_stay_raw'] == '90 days; ID card valid.'
+    assert rec['notes'] == 'ID card valid.'
+    assert result.unmapped_statuses == []
+
+
+def test_stay_in_status_cell_does_not_override_a_real_stay_cell(transcl):
+    result = _parse_standard("|-\n| [[Svalbard]]\n| Indefinite\n| 30 days\n| n", transcl)
+    rec = result.records[0]
+    assert rec['allowed_stay_days'] == 30
+    assert rec['allowed_stay_raw'] == '30 days'
+    # not used as the stay, so it must still be reported
+    assert [u['raw_status'] for u in result.unmapped_statuses] == ['Indefinite']
+
+
+def test_mapped_status_row_is_unchanged_by_stay_in_status_handling(transcl):
+    result = _parse_standard("|-\n| [[France]]\n| {{free|Visa not required}}\n| 90 days\n| n", transcl)
+    rec = result.records[0]
+    assert (rec['status'], rec['allowed_stay_days'], rec['allowed_stay_raw']) == ('visa_free', 90, '90 days')
+
+
+def test_status_phrase_with_a_duration_still_reaches_unmapped_statuses(transcl):
+    for text in ('eVisa 90 days', 'Visa required for 30 days', 'Visa not required 30 days',
+                 '90 days visa on arrival', '30 days eVisa', '14 days visa free',
+                 '90 days; visa on arrival', '30 days; eVisa',
+                 '30 days', '3 months', '0 days'):
+        result = _parse_standard(f"|-\n| [[France]]\n| {text}\n| \n| n", transcl)
+        rec = result.records[0]
+        assert rec['allowed_stay_days'] is None and rec['allowed_stay_raw'] is None
+        assert [u['raw_status'] for u in result.unmapped_statuses] == [text]
+
+
+def test_status_in_stay_table_indefinite_stays_unmapped_and_reported(transcl):
+    # Table is detected as status-in-stay from its first row; the second row holds 'Indefinite'.
+    table = _GERMAN_STYLE_TABLE.format(stay="Visa required").replace(
+        "|}", "|-\n| [[Spain]] || || Indefinite\n|}"
+    )
+    result = extract_main.ParseResult()
+    extract_main._parse_table_rows(table, 'DE', 'Test', False, transcl, 'url', 'rev', result)
+    spain = [r for r in result.records if r['destination'] == 'ES']
+    assert [(r['status'], r['allowed_stay_raw']) for r in spain] == [('special', None)]
+    assert [u['raw_status'] for u in result.unmapped_statuses] == ['Indefinite']
