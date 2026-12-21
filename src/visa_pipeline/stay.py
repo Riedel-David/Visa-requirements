@@ -14,6 +14,20 @@ Examples:
 """
 import re
 
+# Whole-cell stay values that sometimes land in the status column. Deliberately restricted
+# to cells seen in the source: a bare duration ('30 days') may be a shifted column and must
+# stay reported as unmapped. New shapes must be added here explicitly.
+STAY_WORDS = frozenset({'indefinite', 'unlimited stay'})
+_KNOWN_STAY_CELL = re.compile(r'^\d+\s*days;\s*ID card valid\.?$', re.IGNORECASE)
+
+
+def is_stay_value(text: str) -> bool:
+    """True if a cleaned cell is one of the known stay cells (see STAY_WORDS, _KNOWN_STAY_CELL)."""
+    if not text or not text.strip():
+        return False
+    text = text.strip()
+    return text.lower() in STAY_WORDS or bool(_KNOWN_STAY_CELL.match(text))
+
 
 def parse_stay(text: str) -> tuple[int | None, str | None]:
     """Parse stay duration into (days, extra_note).

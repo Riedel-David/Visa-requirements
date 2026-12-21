@@ -40,9 +40,14 @@ def clean(text: str, transclusions: dict[str, str] | None = None, warnings: list
     wikicode = mwparserfromhell.parse(text)
 
     # Remove all <ref> tags
-    for tag in wikicode.ifilter_tags():
+    # Materialise first: removal mutates the tree. A <ref> nested in another <ref> (malformed
+    # source) is already gone once its parent is removed, so a failed remove is fine.
+    for tag in list(wikicode.ifilter_tags()):
         if tag.tag.lower() in ('ref', 'sup'):
-            wikicode.remove(tag)
+            try:
+                wikicode.remove(tag)
+            except ValueError:
+                pass
 
     # Process templates - collect replacements first to avoid iterator invalidation
     replacements = []
