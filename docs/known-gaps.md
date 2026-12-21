@@ -23,9 +23,17 @@ record as "unknown", never as "visa required".
   and we do not guess.
 - **Restricted zones** (for example Russia): rows for restricted areas carry the section name
   as `area`.
-- **Unmapped statuses stay `special`** (about 70 distinct texts, reported in every run
-  report): multi-line cells, "Visa not ...", stay-in-status values and the like. Decide per
-  case only if a consumer needs one; add it to `status.py`, never a one-off patch.
+- **Unmapped statuses stay `special`** (about 30 distinct texts, reported in every run
+  report): multi-line cells, "Visa not" (truncated), "Visitor permit", "Invitation required",
+  "Conditional visa waiver", "Admission refused / Travel illegal under Israeli law" and the
+  like. Decided on 2026-12-21 to leave these as `special`: one status would misstate them.
+  Decide per case only if a consumer needs one; add it to `status.py`, never a one-off patch.
+- **Stay value in the status cell**: only three exact texts are read as the stay
+  (`Indefinite`, `Unlimited stay`, `<N> days; ID card valid`). The row stays `special`, the
+  text goes to `allowed_stay_raw` (days only for the last one), and it is not reported. Any
+  other stay-looking text in the status cell (for example a bare `30 days`) is deliberately
+  still reported as unmapped, because it may be a shifted column. Not applied in tables where
+  the status is inside the stay cell, nor when a real stay cell has a value.
 - **Nagorno-Karabakh** (as a destination, for example from `JO`) stays unmapped on purpose:
   disputed and no ISO code.
 - **Armenia to Kosovo**: Wikipedia contradicts itself (main table says visa required,
