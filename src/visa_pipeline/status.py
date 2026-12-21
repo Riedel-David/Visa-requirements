@@ -44,6 +44,7 @@ STATUS_MAP = {
     # Visa-free entry
     'visa not required': 'visa_free',
     'visa not required (conditional)': 'visa_free',
+    'visa not required (conditionally)': 'visa_free',
     'visa not required(conditional)': 'visa_free',
     'not required': 'visa_free',
     'visa-free': 'visa_free',
@@ -51,6 +52,8 @@ STATUS_MAP = {
     'visa free with payment': 'visa_free',
     'no visa required': 'visa_free',
     'freedom of movement': 'visa_free',
+    'freedom of movement (mainland denmark)': 'visa_free',
+    'freedom of movement (in mainland denmark)': 'visa_free',
     'visa not required (ease)': 'visa_free',
     'id card valid': 'visa_free',
     'id card': 'visa_free',
@@ -93,6 +96,7 @@ STATUS_MAP = {
     'electronic travel authorization (eta)': 'eta',
     'electronic travel authorization (aevm)': 'eta',
     'electronic travel authority (eta)': 'eta',
+    'eta (electronic travel authorization)': 'eta',
     'new zealand electronic travel authority (nzeta)': 'eta',
     'seychelles electronic border system': 'eta',
     'ease': 'eta',
@@ -102,6 +106,7 @@ STATUS_MAP = {
     'evisa': 'evisa',
     'e-visa': 'evisa',
     'online visa': 'evisa',
+    'online visa application': 'evisa',
     'electronic visa': 'evisa',
     'visa online': 'evisa',
     'e-tourist visa': 'evisa',
@@ -147,6 +152,7 @@ STATUS_MAP = {
     # Visa required (must obtain in advance)
     'required': 'visa_required',
     'visa required': 'visa_required',
+    'visa required (conditional eta)': 'visa_required',
     'visa necessary': 'visa_required',
     'visa is required': 'visa_required',
     'vesa required': 'visa_required',  # source typo
@@ -200,6 +206,7 @@ STATUS_MAP = {
     'travel restricted': 'special',
     'undefined': 'special',
     'visa regime undefined': 'special',
+    'visa regime undefine': 'special',  # truncated source text; its note reads "Undefined visa regime"
     'organized trips': 'special',  # Only via organized tours
     'visa restricted': 'special',
     'partial visa restrictions': 'special',
@@ -222,11 +229,17 @@ STATUS_ORDER = ['visa_free', 'visa_on_arrival', 'eta', 'evisa', 'visa_required',
 
 
 def normalize_status(text: str) -> str:
-    """Normalize status text for lookup: lowercase, strip, compress whitespace, normalize apostrophes, strip trailing periods."""
+    """Normalize status text for lookup: lowercase, strip, compress whitespace, normalize apostrophes, strip trailing periods.
+
+    Also drops trailing "}" characters that have no opening "{" in the text: a
+    source typo such as "{{Optional|eVisa}}}" leaves one behind. Balanced braces stay.
+    """
     # Map curly apostrophes to straight apostrophes
     text = text.replace('‘', "'").replace('’', "'")
     # Strip trailing periods
     text = text.rstrip('.')
+    while text.endswith('}') and text.count('}') > text.count('{'):
+        text = text[:-1].rstrip('.')
     return ' '.join(text.lower().split())
 
 
