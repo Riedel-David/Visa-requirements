@@ -71,7 +71,8 @@ added to `unmapped_statuses`. Never guess.
   mapped, the row is skipped and listed in `unmapped_destinations`.
 - `area`: null for whole-country rows. Set for sub-national rows (e.g. "Tibet Autonomous Region",
   "Brest and Grodno"). For those rows, `destination` is the sovereign's code.
-- `allowed_stay_days`: int or null. `allowed_stay_raw`: cleaned cell text or null.
+- `allowed_stay_days`: int or null. `allowed_stay_raw`: cleaned cell text or null. On a few `special` rows it holds the
+  status cell's text instead, when that text is a stay value (see `known-gaps.md`).
 - Unique key within a passport: `(destination, area)`. Duplicates: keep the first, add a warning.
 
 ## Per-passport file `data/passports/<ISO2>.json`
