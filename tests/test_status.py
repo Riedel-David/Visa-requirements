@@ -272,3 +272,53 @@ def test_electronic_authorization_system_from_template_cell():
     from visa_pipeline import clean
     text = clean.clean('{{yes2|Electronic Authorization System}}', {}, [])
     assert status.parse_status(text) == ("eta", [])
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("Visa not required (Conditionally)", ("visa_free", [])),
+    ("Freedom of movement (mainland Denmark)", ("visa_free", [])),
+    ("Freedom of movement (in mainland Denmark)", ("visa_free", [])),
+    ("ETA (Electronic travel authorization)", ("eta", [])),
+    ("Online Visa application", ("evisa", [])),
+    ("Visa required (Conditional eTA)", ("visa_required", [])),
+    ("Visa required (conditional eTA)", ("visa_required", [])),
+    ("Visa regime undefine", ("special", [])),
+    # Stray trailing "}" from a malformed source cell
+    ("Visa regime undefined}", ("special", [])),
+    ("eVisa / Visa on arrival}", ("visa_on_arrival", ["evisa"])),
+    ("Visa not required}", ("visa_free", [])),
+])
+def test_wording_variants(text, expected):
+    assert status.parse_status(text) == expected
+
+
+def test_visa_regime_variants_are_in_table():
+    # In STATUS_MAP as 'special' so they are not reported as unmapped
+    for text in ("Visa regime undefine", "Visa regime undefined}"):
+        assert status.normalize_status(text) in status.STATUS_MAP
+
+
+def test_trailing_brace_only_stripped_when_unbalanced():
+    assert status.normalize_status("Visa not required}") == "visa not required"
+    assert status.normalize_status("Visa not required}}") == "visa not required"
+    assert status.normalize_status("{x} Visa") == "{x} visa"
+    assert status.normalize_status("Visa {a}") == "visa {a}"
+
+
+@pytest.mark.parametrize("text", [
+    "Visa not",
+    "Visitor permit",
+    "Visitor Permit",
+    "Admission refused / Travel illegal under Israeli law",
+    "Conditional visa waiver",
+    "Invitation required",
+    "Travel Certificate required",
+    "Online Visitor visa (e600) required (if arriving from outside of the Australian Mainland)",
+    "Home Return Permit travel (Freedom of movement)",
+    "PAP/RAP",
+    "AVE",
+])
+def test_deliberately_unmapped_texts_stay_unmapped(text):
+    # Decision pins (2026-12-21): update on purpose if one of these gets mapped later.
+    assert status.parse_status(text) == ("special", [])
+    assert status.normalize_status(text) not in status.STATUS_MAP
