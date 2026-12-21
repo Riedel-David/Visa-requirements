@@ -528,3 +528,9 @@ def test_area_debris_hyphen_and_numeric_sort_key():
     assert clean.clean_area('Flag of Sabah.svg Sabah') == 'Sabah'
     assert clean.clean_area('Guinea Guinea-Bissau') == 'Guinea Guinea-Bissau'
     assert clean.clean('{{sort|4}}{{no|Visa required}}', {}, []) == 'Visa required'
+
+
+def test_clean_nested_ref_does_not_raise():
+    from visa_pipeline import clean
+    text = 'Visa on arrival<ref>{{cite web | url=<ref>{{cite web | url=https://x.example/faq | title=FAQ}}</ref>}}</ref>'
+    assert clean.clean(text, {}, []) == 'Visa on arrival'
