@@ -319,5 +319,6 @@ def test_trailing_brace_only_stripped_when_unbalanced():
     "AVE",
 ])
 def test_deliberately_unmapped_texts_stay_unmapped(text):
+    # Decision pins (2026-12-21): update on purpose if one of these gets mapped later.
     assert status.parse_status(text) == ("special", [])
     assert status.normalize_status(text) not in status.STATUS_MAP

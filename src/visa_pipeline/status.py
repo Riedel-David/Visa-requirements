@@ -152,7 +152,7 @@ STATUS_MAP = {
     # Visa required (must obtain in advance)
     'required': 'visa_required',
     'visa required': 'visa_required',
-    'visa required (conditional eta)': 'visa_required',
+    'visa required (conditional eta)': 'visa_required',  # visa by default; eTA only for some travellers, so the stricter status
     'visa necessary': 'visa_required',
     'visa is required': 'visa_required',
     'vesa required': 'visa_required',  # source typo
