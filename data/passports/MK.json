@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_citizens_of_North_Macedonia",
   "source_revision": "1391497078",
   "source_timestamp": "2026-12-14T17:17:00Z",
-  "generated_at": "2026-12-21T11:58:52.745426+00:00",
+  "generated_at": "2026-12-28T13:20:10.749582+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -2718,16 +2718,14 @@
       "destination": "ZM",
       "destination_name": "Zambia",
       "area": null,
-      "status": "visa_on_arrival",
-      "alternative_statuses": [
-        "evisa"
-      ],
+      "status": "visa_free",
+      "alternative_statuses": [],
       "allowed_stay_days": 90,
       "allowed_stay_raw": "90 days",
       "notes": null,
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_citizens_of_North_Macedonia",
-      "source_revision": "1383975342"
+      "source_revision": "1391497078"
     },
     {
       "passport": "MK",

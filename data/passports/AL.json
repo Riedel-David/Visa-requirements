@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens",
   "source_revision": "1389698703",
   "source_timestamp": "2026-12-05T04:20:12Z",
-  "generated_at": "2026-12-07T15:33:47.481493+00:00",
+  "generated_at": "2026-12-28T13:16:53.748007+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -3584,9 +3584,9 @@
       "area": null,
       "status": "special",
       "alternative_statuses": [],
-      "allowed_stay_days": null,
-      "allowed_stay_raw": null,
-      "notes": null,
+      "allowed_stay_days": 90,
+      "allowed_stay_raw": "90 days; ID card valid.",
+      "notes": "ID card valid.",
       "is_territory_or_restricted": true,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Albanian_citizens",
       "source_revision": "1389698703"

@@ -1,37 +1,12 @@
 {
-  "BI": {
-    "reason": "cooling_off",
-    "consecutive_runs": 2,
-    "latest_seen_revision": 1392547255
-  },
-  "CA": {
-    "reason": "cooling_off",
-    "consecutive_runs": 2,
-    "latest_seen_revision": 1392539561
-  },
-  "CO": {
+  "CN": {
     "reason": "cooling_off",
     "consecutive_runs": 1,
-    "latest_seen_revision": 1392534873
+    "latest_seen_revision": 1393638338
   },
-  "KR": {
+  "GE": {
     "reason": "failed",
-    "consecutive_runs": 2,
-    "latest_seen_revision": 1391839619
-  },
-  "PS": {
-    "reason": "cooling_off",
-    "consecutive_runs": 2,
-    "latest_seen_revision": 1392661208
-  },
-  "RU": {
-    "reason": "cooling_off",
     "consecutive_runs": 1,
-    "latest_seen_revision": 1392541454
-  },
-  "UA": {
-    "reason": "cooling_off",
-    "consecutive_runs": 1,
-    "latest_seen_revision": 1392565648
+    "latest_seen_revision": 1392788968
   }
 }

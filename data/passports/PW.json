@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palauan_citizens",
   "source_revision": "1391499489",
   "source_timestamp": "2026-12-14T17:35:41Z",
-  "generated_at": "2026-12-21T11:57:50.719509+00:00",
+  "generated_at": "2026-12-28T13:19:05.753806+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -3097,7 +3097,7 @@
       "status": "special",
       "alternative_statuses": [],
       "allowed_stay_days": null,
-      "allowed_stay_raw": null,
+      "allowed_stay_raw": "Indefinite",
       "notes": "Under the Compact of Free Association visa exemption applies:\n* To citizens by birth\n* Former citizens of the Trust Territory of the Pacific Islands who were citizens in 1986\n* Naturalized spouses, children and naturalized citizens who are residents for at least 5 years and does not apply to those who obtained passports through passport investment",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Palauan_citizens",

@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
   "source_revision": "1392151571",
   "source_timestamp": "2026-12-18T00:45:02Z",
-  "generated_at": "2026-12-21T11:57:52.745184+00:00",
+  "generated_at": "2026-12-28T13:19:08.782240+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -28,14 +28,14 @@
       "destination": "AE",
       "destination_name": "United Arab Emirates",
       "area": null,
-      "status": "visa_required",
+      "status": "visa_free",
       "alternative_statuses": [],
-      "allowed_stay_days": null,
-      "allowed_stay_raw": null,
+      "allowed_stay_days": 90,
+      "allowed_stay_raw": "90 days",
       "notes": "May apply using 'Smart service'.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Papua_New_Guinean_citizens",
-      "source_revision": "1388402399"
+      "source_revision": "1392151571"
     },
     {
       "passport": "PG",

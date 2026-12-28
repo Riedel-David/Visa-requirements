@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Polish_citizens",
   "source_revision": "1391497410",
   "source_timestamp": "2026-12-14T17:19:26Z",
-  "generated_at": "2026-12-21T11:57:56.885412+00:00",
+  "generated_at": "2026-12-28T13:19:12.866086+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -834,7 +834,7 @@
       "destination": "DK",
       "destination_name": "Denmark",
       "area": null,
-      "status": "special",
+      "status": "visa_free",
       "alternative_statuses": [],
       "allowed_stay_days": null,
       "allowed_stay_raw": "Unlimited stay",

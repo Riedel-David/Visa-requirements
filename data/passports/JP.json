@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Japanese_citizens",
   "source_revision": "1391839329",
   "source_timestamp": "2026-12-16T07:01:12Z",
-  "generated_at": "2026-12-21T11:57:03.833190+00:00",
+  "generated_at": "2026-12-28T13:18:18.806020+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -238,16 +238,14 @@
       "destination": "AZ",
       "destination_name": "Azerbaijan",
       "area": null,
-      "status": "visa_on_arrival",
-      "alternative_statuses": [
-        "evisa"
-      ],
+      "status": "visa_free",
+      "alternative_statuses": [],
       "allowed_stay_days": 30,
       "allowed_stay_raw": "30 days",
-      "notes": "Upon arrival at the any international airport, visitors can obtain visa through a kiosk.\ne-Visa fee is free.",
+      "notes": "As of 1 July 2026 to 30 June 2027, temporary visa-free for South Korean and Japanese.\nUpon arrival at the any international airport, visitors can obtain visa through a kiosk.\ne-Visa fee is free.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Japanese_citizens",
-      "source_revision": "1389062280"
+      "source_revision": "1391839329"
     },
     {
       "passport": "JP",

@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_German_citizens",
   "source_revision": "1387768171",
   "source_timestamp": "2026-11-25T10:10:38Z",
-  "generated_at": "2026-12-07T15:34:54.278870+00:00",
+  "generated_at": "2026-12-28T13:17:57.909796+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -1654,7 +1654,7 @@
       "alternative_statuses": [],
       "allowed_stay_days": 30,
       "allowed_stay_raw": "30 days",
-      "notes": "Passengers who have already made an application, at least 2 days before arrival, at the Iranian Ministry of Foreign Affair's e-Visa website and present the submission notification at the airport's visa desk may obtain a visa on arrival.",
+      "notes": "Visa applications with status ''waiting for verification'' are not accepted. Travelers must have a printed e-visa confirmation.",
       "is_territory_or_restricted": false,
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_German_citizens",
       "source_revision": "1387768171"

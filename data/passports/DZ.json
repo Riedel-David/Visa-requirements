@@ -5,7 +5,7 @@
   "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Algerian_citizens",
   "source_revision": "1391072630",
   "source_timestamp": "2026-12-12T05:24:39Z",
-  "generated_at": "2026-12-14T21:00:42.445883+00:00",
+  "generated_at": "2026-12-28T13:16:54.752314+00:00",
   "license": "CC BY-SA 4.0",
   "attribution": "Derived from Wikipedia (see LICENSE-DATA.md)",
   "records": [
@@ -1042,7 +1042,7 @@
       "destination": "GH",
       "destination_name": "Ghana",
       "area": null,
-      "status": "special",
+      "status": "eta",
       "alternative_statuses": [],
       "allowed_stay_days": 30,
       "allowed_stay_raw": "30 days",
