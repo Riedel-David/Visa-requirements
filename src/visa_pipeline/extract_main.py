@@ -90,7 +90,7 @@ def _is_territory_section(heading: str) -> bool:
     return any(re.search(pattern, heading_lower) for pattern in patterns)
 
 
-def _find_all_territory_sections(sections: list[dict], main_section_start: int) -> list[dict]:
+def _find_all_territory_sections(sections: list[dict], main_section_start: int | None) -> list[dict]:
     """Find all territory-related sections.
 
     Returns (in page order) every section that is a descendant of the main
@@ -705,25 +705,43 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
     sections = _extract_section_hierarchy(wikitext)
     lines = wikitext.split('\n')
 
-    # Find the main "Visa requirements" section (level 2 or 3, exact or containing match)
-    # Skip "map" sections which typically just contain images
-    # Try multiple sections until we find one with tables
-    main_section = None
-    for section in sections:
-        heading_normalized = _normalize_heading(section['heading'])
-        # Accept level 2 or 3 sections that contain "visa requirements" but not "map"
-        if (section['level'] in (2, 3) and
-                'visa requirements' in heading_normalized and
-                'map' not in heading_normalized):
-            # Check if this section has tables in its direct content
-            direct_content = _get_section_direct_content(section, sections, lines)
-            if _find_tables(direct_content):
-                main_section = section
-                break
+    def is_map(section: dict) -> bool:
+        return 'map' in _normalize_heading(section['heading'])
+
+    def own_content(section: dict) -> str:
+        if not is_map(section):
+            return _get_section_direct_content(section, sections, lines)
+        # A map section stops at the next heading of any depth: with the main
+        # heading gone, level 4 territory sections can follow it directly.
+        end = next((s['start_line'] for s in sections
+                    if s['start_line'] > section['start_line']), len(lines))
+        return '\n'.join(lines[section['start_line']:end])
+
+    def yields_rows(section: dict) -> bool:
+        scratch = ParseResult()
+        for table_text in _find_tables(own_content(section)):
+            _parse_table_rows(table_text, passport, 'Visa requirements', False,
+                              transclusions, source_url, source_revision, scratch)
+        return bool(scratch.records)
+
+    # Find the main table's section: a level 2 or 3 "visa requirements" heading with
+    # a table of its own. A "map" section normally holds only images and is the
+    # fallback, for when an edit removes the "Visa requirements" heading.
+    candidates = [
+        section for section in sections
+        if section['level'] in (2, 3)
+        and 'visa requirements' in _normalize_heading(section['heading'])
+        and _find_tables(own_content(section))
+    ]
+    main_section = next((s for s in candidates if not is_map(s)), None)
+    fallback = main_section is None
+    if fallback:
+        # A legend or key table is not enough: the table must hold country rows
+        main_section = next((s for s in candidates if yields_rows(s)), None)
 
     # Parse main table (direct content of main section only, not descendants)
     if main_section:
-        main_direct_content = _get_section_direct_content(main_section, sections, lines)
+        main_direct_content = own_content(main_section)
 
         # Extract tables from main section's direct content
         for table_text in _find_tables(main_direct_content):
@@ -738,8 +756,10 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
 
     # Find all territory sections
     if main_section:
+        # In the fallback the map section says nothing about which sections
+        # belong to the main one, so only territory headings are followed
         territory_sections = _find_all_territory_sections(
-            sections, main_section['start_line']
+            sections, None if fallback else main_section['start_line']
         )
 
         # Parse tables from each territory section

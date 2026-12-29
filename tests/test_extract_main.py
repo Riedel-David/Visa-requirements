@@ -612,3 +612,61 @@ def test_status_in_stay_table_indefinite_stays_unmapped_and_reported(transcl):
     spain = [r for r in result.records if r['destination'] == 'ES']
     assert [(r['status'], r['allowed_stay_raw']) for r in spain] == [('special', None)]
     assert [u['raw_status'] for u in result.unmapped_statuses] == ['Indefinite']
+
+
+@pytest.mark.parametrize("passport, fixture, heading", [
+    ("DE", "Visa_requirements_for_German_citizens", "==Visa requirements=="),
+    # Level 3 main heading with level 4 territory sections below it
+    ("GB", "Visa_requirements_for_British_citizens", "===Visa requirements==="),
+])
+def test_main_table_found_under_map_heading_when_main_heading_removed(
+        transcl, passport, fixture, heading):
+    wikitext, meta = load_fixture(fixture)
+    lines = wikitext.split('\n')
+    broken = [line for line in lines if line.strip() != heading]
+    assert len(broken) == len(lines) - 1
+
+    def parse(text):
+        return extract_main.parse_page(
+            text, passport=passport, title=meta["title"], revid=meta["revid"],
+            transclusions=transcl,
+        ).records
+
+    assert parse('\n'.join(broken)) == parse(wikitext)
+
+
+_COUNTRY_TABLE = """{{| class="wikitable"
+! Country !! Visa requirement !! Allowed stay
+|-
+| [[{}]] || Visa not required || 90 days
+|}}"""
+_LEGEND_TABLE = """{|
+! Colour !! Meaning
+|-
+| Green || Free
+|}"""
+
+
+def _parse_synthetic(transcl, *parts):
+    return extract_main.parse_page(
+        '\n'.join(parts), passport="DE", title="t", revid=1, transclusions=transcl,
+    ).records
+
+
+def test_map_fallback_ignores_non_territory_subsections(transcl):
+    records = _parse_synthetic(
+        transcl,
+        "==Visa requirements map==", _COUNTRY_TABLE.format("France"),
+        "===Non-visa restrictions===", _COUNTRY_TABLE.format("Japan"),
+    )
+    assert [r['destination'] for r in records] == ['FR']
+
+
+def test_map_fallback_ignores_table_without_country_rows(transcl):
+    records = _parse_synthetic(
+        transcl,
+        "==Visa requirements map==", _LEGEND_TABLE,
+        "==Entry rules==", _COUNTRY_TABLE.format("France"),
+        "==Dependent territories==", _COUNTRY_TABLE.format("Aruba"),
+    )
+    assert records == []
