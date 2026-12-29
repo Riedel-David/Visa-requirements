@@ -705,26 +705,35 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
     sections = _extract_section_hierarchy(wikitext)
     lines = wikitext.split('\n')
 
-    # Find the main "Visa requirements" section (level 2 or 3, exact or containing match)
-    # Skip "map" sections which typically just contain images
-    # Try multiple sections until we find one with tables
-    # Level 2 or 3 "visa requirements" sections that have a table of their own
+    def is_map(section: dict) -> bool:
+        return 'map' in _normalize_heading(section['heading'])
+
+    def own_content(section: dict) -> str:
+        if not is_map(section):
+            return _get_section_direct_content(section, sections, lines)
+        # A map section stops at the next heading of any depth: with the main
+        # heading gone, level 4 territory sections can follow it directly.
+        end = next((s['start_line'] for s in sections
+                    if s['start_line'] > section['start_line']), len(lines))
+        return '\n'.join(lines[section['start_line']:end])
+
+    # Find the main table's section: a level 2 or 3 "visa requirements" heading with
+    # a table of its own. A "map" section normally holds only images and is the
+    # fallback, for when an edit removes the "Visa requirements" heading.
     candidates = [
         section for section in sections
         if section['level'] in (2, 3)
         and 'visa requirements' in _normalize_heading(section['heading'])
-        and _find_tables(_get_section_direct_content(section, sections, lines))
+        and _find_tables(own_content(section))
     ]
-    # Prefer a non-map heading. A "map" section is the fallback: if an edit removes
-    # the "Visa requirements" heading, the main table ends up under the map.
     main_section = next(
-        (s for s in candidates if 'map' not in _normalize_heading(s['heading'])),
+        (s for s in candidates if not is_map(s)),
         candidates[0] if candidates else None,
     )
 
     # Parse main table (direct content of main section only, not descendants)
     if main_section:
-        main_direct_content = _get_section_direct_content(main_section, sections, lines)
+        main_direct_content = own_content(main_section)
 
         # Extract tables from main section's direct content
         for table_text in _find_tables(main_direct_content):

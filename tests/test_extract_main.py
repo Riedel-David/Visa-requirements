@@ -614,16 +614,21 @@ def test_status_in_stay_table_indefinite_stays_unmapped_and_reported(transcl):
     assert [u['raw_status'] for u in result.unmapped_statuses] == ['Indefinite']
 
 
-def test_main_table_found_under_map_heading_when_main_heading_removed(transcl):
-    wikitext, meta = load_fixture("Visa_requirements_for_German_citizens")
+@pytest.mark.parametrize("passport, fixture, heading", [
+    ("DE", "Visa_requirements_for_German_citizens", "==Visa requirements=="),
+    # Level 3 main heading with level 4 territory sections below it
+    ("GB", "Visa_requirements_for_British_citizens", "===Visa requirements==="),
+])
+def test_main_table_found_under_map_heading_when_main_heading_removed(
+        transcl, passport, fixture, heading):
+    wikitext, meta = load_fixture(fixture)
     lines = wikitext.split('\n')
-    broken = [line for line in lines if line.strip() != '==Visa requirements==']
+    broken = [line for line in lines if line.strip() != heading]
     assert len(broken) == len(lines) - 1
-    assert any(line.startswith('==') and 'requirements map' in line.lower() for line in broken)
 
     def parse(text):
         return extract_main.parse_page(
-            text, passport="DE", title=meta["title"], revid=meta["revid"],
+            text, passport=passport, title=meta["title"], revid=meta["revid"],
             transclusions=transcl,
         ).records
 
