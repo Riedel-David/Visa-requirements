@@ -90,7 +90,7 @@ def _is_territory_section(heading: str) -> bool:
     return any(re.search(pattern, heading_lower) for pattern in patterns)
 
 
-def _find_all_territory_sections(sections: list[dict], main_section_start: int) -> list[dict]:
+def _find_all_territory_sections(sections: list[dict], main_section_start: int | None) -> list[dict]:
     """Find all territory-related sections.
 
     Returns (in page order) every section that is a descendant of the main
@@ -717,6 +717,13 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
                     if s['start_line'] > section['start_line']), len(lines))
         return '\n'.join(lines[section['start_line']:end])
 
+    def yields_rows(section: dict) -> bool:
+        scratch = ParseResult()
+        for table_text in _find_tables(own_content(section)):
+            _parse_table_rows(table_text, passport, 'Visa requirements', False,
+                              transclusions, source_url, source_revision, scratch)
+        return bool(scratch.records)
+
     # Find the main table's section: a level 2 or 3 "visa requirements" heading with
     # a table of its own. A "map" section normally holds only images and is the
     # fallback, for when an edit removes the "Visa requirements" heading.
@@ -726,10 +733,11 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
         and 'visa requirements' in _normalize_heading(section['heading'])
         and _find_tables(own_content(section))
     ]
-    main_section = next(
-        (s for s in candidates if not is_map(s)),
-        candidates[0] if candidates else None,
-    )
+    main_section = next((s for s in candidates if not is_map(s)), None)
+    fallback = main_section is None
+    if fallback:
+        # A legend or key table is not enough: the table must hold country rows
+        main_section = next((s for s in candidates if yields_rows(s)), None)
 
     # Parse main table (direct content of main section only, not descendants)
     if main_section:
@@ -748,8 +756,10 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
 
     # Find all territory sections
     if main_section:
+        # In the fallback the map section says nothing about which sections
+        # belong to the main one, so only territory headings are followed
         territory_sections = _find_all_territory_sections(
-            sections, main_section['start_line']
+            sections, None if fallback else main_section['start_line']
         )
 
         # Parse tables from each territory section
