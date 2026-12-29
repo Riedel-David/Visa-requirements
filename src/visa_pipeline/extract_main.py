@@ -708,18 +708,19 @@ def parse_page(wikitext: str, *, passport: str, title: str, revid: int,
     # Find the main "Visa requirements" section (level 2 or 3, exact or containing match)
     # Skip "map" sections which typically just contain images
     # Try multiple sections until we find one with tables
-    main_section = None
-    for section in sections:
-        heading_normalized = _normalize_heading(section['heading'])
-        # Accept level 2 or 3 sections that contain "visa requirements" but not "map"
-        if (section['level'] in (2, 3) and
-                'visa requirements' in heading_normalized and
-                'map' not in heading_normalized):
-            # Check if this section has tables in its direct content
-            direct_content = _get_section_direct_content(section, sections, lines)
-            if _find_tables(direct_content):
-                main_section = section
-                break
+    # Level 2 or 3 "visa requirements" sections that have a table of their own
+    candidates = [
+        section for section in sections
+        if section['level'] in (2, 3)
+        and 'visa requirements' in _normalize_heading(section['heading'])
+        and _find_tables(_get_section_direct_content(section, sections, lines))
+    ]
+    # Prefer a non-map heading. A "map" section is the fallback: if an edit removes
+    # the "Visa requirements" heading, the main table ends up under the map.
+    main_section = next(
+        (s for s in candidates if 'map' not in _normalize_heading(s['heading'])),
+        candidates[0] if candidates else None,
+    )
 
     # Parse main table (direct content of main section only, not descendants)
     if main_section:
