@@ -3,10 +3,5 @@
     "reason": "cooling_off",
     "consecutive_runs": 1,
     "latest_seen_revision": 1393638338
-  },
-  "GE": {
-    "reason": "failed",
-    "consecutive_runs": 1,
-    "latest_seen_revision": 1392788968
   }
 }
