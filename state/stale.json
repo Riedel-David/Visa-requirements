@@ -1,7 +1,32 @@
 {
-  "CN": {
+  "AU": {
     "reason": "cooling_off",
     "consecutive_runs": 1,
-    "latest_seen_revision": 1393638338
+    "latest_seen_revision": 1393777652
+  },
+  "HK": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1393696087
+  },
+  "IN": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1393749998
+  },
+  "KN": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1393711575
+  },
+  "MD": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1393763800
+  },
+  "UA": {
+    "reason": "cooling_off",
+    "consecutive_runs": 1,
+    "latest_seen_revision": 1393758720
   }
 }

@@ -664,7 +664,7 @@
     "timestamp": "2026-12-14T17:17:00Z"
   },
   "_parser": {
-    "fingerprint": "7c2d66be42269c841a3c53a497c1f22314486f32004d53295c9e6e9051a90541"
+    "fingerprint": "7284c0cbc8b780cc6f394929baad149071736ec255016c701347f6da1efc60a5"
   },
   "BS": {
     "revid": 1391490641,
@@ -679,8 +679,8 @@
     "timestamp": "2026-12-23T05:44:31Z"
   },
   "CN": {
-    "revid": 1391730545,
-    "timestamp": "2026-12-15T19:33:37Z"
+    "revid": 1393638338,
+    "timestamp": "2026-12-28T04:13:38Z"
   },
   "HK": {
     "revid": 1391460315,

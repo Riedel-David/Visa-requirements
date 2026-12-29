@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-28T13:20:10.773101+00:00",
+  "generated_at": "2026-12-29T07:38:12.452146+00:00",
   "disclaimer": "Visa data is community-sourced from Wikipedia and may be incomplete, outdated or wrong. Always verify entry requirements with the official embassy or government source of the destination before travelling.",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -334,10 +334,10 @@
       "file": "passports/CN.json",
       "source_title": "Visa requirements for Chinese citizens",
       "source_url": "https://en.wikipedia.org/wiki/Visa_requirements_for_Chinese_citizens",
-      "source_revision": "1391730545",
-      "source_timestamp": "2026-12-15T19:33:37Z",
+      "source_revision": "1393638338",
+      "source_timestamp": "2026-12-28T04:13:38Z",
       "record_count": 243,
-      "last_changed": "2026-12-21T11:56:13.790822+00:00"
+      "last_changed": "2026-12-29T07:35:34.523693+00:00"
     },
     "CO": {
       "file": "passports/CO.json",
